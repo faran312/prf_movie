@@ -1,0 +1,302 @@
+{
+  "schema_version": 2,
+  "large_file_threshold_bytes": 26214400,
+  "policy": "Native projects in Git; local media restored at these exact workspace-relative paths.",
+  "group": "The_Sacrifice_Game",
+  "path_base": "workspace-root",
+  "files": [
+    {
+      "path": "The_Sacrifice_Game/Movie/Aldi Taher - KPU Portrait.jpg",
+      "bytes": 193553,
+      "group": "The_Sacrifice_Game",
+      "role": "source movie/media",
+      "local_only": false,
+      "required_by": [
+        "The_Sacrifice_Game/The Sacrifice Game.fcproj"
+      ],
+      "required_for_editing": true
+    },
+    {
+      "path": "The_Sacrifice_Game/Movie/Bahlil Lahadalia - Indonesia Naik Kelas.jpg",
+      "bytes": 1160803,
+      "group": "The_Sacrifice_Game",
+      "role": "source movie/media",
+      "local_only": false,
+      "required_by": [
+        "The_Sacrifice_Game/The Sacrifice Game.fcproj"
+      ],
+      "required_for_editing": true
+    },
+    {
+      "path": "The_Sacrifice_Game/Movie/Prabowo Subianto - Presidential Oath.jpg",
+      "bytes": 899192,
+      "group": "The_Sacrifice_Game",
+      "role": "source movie/media",
+      "local_only": false,
+      "required_by": [
+        "The_Sacrifice_Game/The Sacrifice Game.fcproj"
+      ],
+      "required_for_editing": true
+    },
+    {
+      "path": "The_Sacrifice_Game/Movie/Raffi Ahmad - LPS Financial Festival.jpg",
+      "bytes": 409222,
+      "group": "The_Sacrifice_Game",
+      "role": "source movie/media",
+      "local_only": false,
+      "required_by": [
+        "The_Sacrifice_Game/The Sacrifice Game.fcproj"
+      ],
+      "required_for_editing": true
+    },
+    {
+      "path": "The_Sacrifice_Game/Movie/movie.mp4",
+      "bytes": 1962361415,
+      "group": "The_Sacrifice_Game",
+      "role": "source movie/media",
+      "local_only": true,
+      "required_by": [
+        "The_Sacrifice_Game/The Sacrifice Game.fcproj"
+      ],
+      "required_for_editing": true
+    },
+    {
+      "path": "The_Sacrifice_Game/Voice-Over/Final/VO OPENING.wav",
+      "bytes": 10531650,
+      "group": "The_Sacrifice_Game",
+      "role": "voice-over media",
+      "local_only": true,
+      "required_by": [
+        "The_Sacrifice_Game/The Sacrifice Game.fcproj"
+      ],
+      "required_for_editing": true
+    },
+    {
+      "path": "The_Sacrifice_Game/Voice-Over/Final/VO PART 1.wav",
+      "bytes": 8512754,
+      "group": "The_Sacrifice_Game",
+      "role": "voice-over media",
+      "local_only": true,
+      "required_by": [
+        "The_Sacrifice_Game/The Sacrifice Game.fcproj"
+      ],
+      "required_for_editing": true
+    },
+    {
+      "path": "The_Sacrifice_Game/Voice-Over/Final/VO PART 2.wav",
+      "bytes": 29075134,
+      "group": "The_Sacrifice_Game",
+      "role": "voice-over media",
+      "local_only": true,
+      "required_by": [
+        "The_Sacrifice_Game/The Sacrifice Game.fcproj"
+      ],
+      "required_for_editing": true
+    },
+    {
+      "path": "The_Sacrifice_Game/Voice-Over/Final/VO PART 3.wav",
+      "bytes": 31715458,
+      "group": "The_Sacrifice_Game",
+      "role": "voice-over media",
+      "local_only": true,
+      "required_by": [
+        "The_Sacrifice_Game/The Sacrifice Game.fcproj"
+      ],
+      "required_for_editing": true
+    },
+    {
+      "path": "The_Sacrifice_Game/Voice-Over/Final/VO PART 4.wav",
+      "bytes": 32294530,
+      "group": "The_Sacrifice_Game",
+      "role": "voice-over media",
+      "local_only": true,
+      "required_by": [
+        "The_Sacrifice_Game/The Sacrifice Game.fcproj"
+      ],
+      "required_for_editing": true
+    },
+    {
+      "path": "The_Sacrifice_Game/Voice-Over/Final/VO PART 5.wav",
+      "bytes": 31736202,
+      "group": "The_Sacrifice_Game",
+      "role": "voice-over media",
+      "local_only": true,
+      "required_by": [
+        "The_Sacrifice_Game/The Sacrifice Game.fcproj"
+      ],
+      "required_for_editing": true
+    },
+    {
+      "path": "The_Sacrifice_Game/Voice-Over/Final/VO PART 6.wav",
+      "bytes": 30517622,
+      "group": "The_Sacrifice_Game",
+      "role": "voice-over media",
+      "local_only": true,
+      "required_by": [
+        "The_Sacrifice_Game/The Sacrifice Game.fcproj"
+      ],
+      "required_for_editing": true
+    },
+    {
+      "path": "The_Sacrifice_Game/Voice-Over/Final/VO PART 7.wav",
+      "bytes": 29606018,
+      "group": "The_Sacrifice_Game",
+      "role": "voice-over media",
+      "local_only": true,
+      "required_by": [
+        "The_Sacrifice_Game/The Sacrifice Game.fcproj"
+      ],
+      "required_for_editing": true
+    },
+    {
+      "path": "The_Sacrifice_Game/Voice-Over/Final/VO PART 8.wav",
+      "bytes": 23657402,
+      "group": "The_Sacrifice_Game",
+      "role": "voice-over media",
+      "local_only": true,
+      "required_by": [
+        "The_Sacrifice_Game/The Sacrifice Game.fcproj"
+      ],
+      "required_for_editing": true
+    },
+    {
+      "path": "The_Sacrifice_Game/Voice-Over/Raw/VO OPENING.m4a",
+      "bytes": 826889,
+      "group": "The_Sacrifice_Game",
+      "role": "voice-over media",
+      "local_only": true,
+      "required_by": [
+        "The_Sacrifice_Game/Voice-Over/The Sacrifice Game - Voice-Over.scraft"
+      ],
+      "required_for_editing": true
+    },
+    {
+      "path": "The_Sacrifice_Game/Voice-Over/Raw/VO PART 1.m4a",
+      "bytes": 642509,
+      "group": "The_Sacrifice_Game",
+      "role": "voice-over media",
+      "local_only": true,
+      "required_by": [
+        "The_Sacrifice_Game/Voice-Over/The Sacrifice Game - Voice-Over.scraft"
+      ],
+      "required_for_editing": true
+    },
+    {
+      "path": "The_Sacrifice_Game/Voice-Over/Raw/VO PART 2.m4a",
+      "bytes": 2470046,
+      "group": "The_Sacrifice_Game",
+      "role": "voice-over media",
+      "local_only": true,
+      "required_by": [
+        "The_Sacrifice_Game/Voice-Over/The Sacrifice Game - Voice-Over.scraft"
+      ],
+      "required_for_editing": true
+    },
+    {
+      "path": "The_Sacrifice_Game/Voice-Over/Raw/VO PART 3.m4a",
+      "bytes": 3511572,
+      "group": "The_Sacrifice_Game",
+      "role": "voice-over media",
+      "local_only": true,
+      "required_by": [
+        "The_Sacrifice_Game/Voice-Over/The Sacrifice Game - Voice-Over.scraft"
+      ],
+      "required_for_editing": true
+    },
+    {
+      "path": "The_Sacrifice_Game/Voice-Over/Raw/VO PART 4.m4a",
+      "bytes": 3536727,
+      "group": "The_Sacrifice_Game",
+      "role": "voice-over media",
+      "local_only": true,
+      "required_by": [
+        "The_Sacrifice_Game/Voice-Over/The Sacrifice Game - Voice-Over.scraft"
+      ],
+      "required_for_editing": true
+    },
+    {
+      "path": "The_Sacrifice_Game/Voice-Over/Raw/VO PART 5.m4a",
+      "bytes": 2925095,
+      "group": "The_Sacrifice_Game",
+      "role": "voice-over media",
+      "local_only": true,
+      "required_by": [
+        "The_Sacrifice_Game/Voice-Over/The Sacrifice Game - Voice-Over.scraft"
+      ],
+      "required_for_editing": true
+    },
+    {
+      "path": "The_Sacrifice_Game/Voice-Over/Raw/VO PART 6.m4a",
+      "bytes": 2444077,
+      "group": "The_Sacrifice_Game",
+      "role": "voice-over media",
+      "local_only": true,
+      "required_by": [
+        "The_Sacrifice_Game/Voice-Over/The Sacrifice Game - Voice-Over.scraft"
+      ],
+      "required_for_editing": true
+    },
+    {
+      "path": "The_Sacrifice_Game/Voice-Over/Raw/VO PART 7.m4a",
+      "bytes": 3186254,
+      "group": "The_Sacrifice_Game",
+      "role": "voice-over media",
+      "local_only": true,
+      "required_by": [
+        "The_Sacrifice_Game/Voice-Over/The Sacrifice Game - Voice-Over.scraft"
+      ],
+      "required_for_editing": true
+    },
+    {
+      "path": "The_Sacrifice_Game/Voice-Over/Raw/VO PART 8.m4a",
+      "bytes": 2189950,
+      "group": "The_Sacrifice_Game",
+      "role": "voice-over media",
+      "local_only": true,
+      "required_by": [
+        "The_Sacrifice_Game/Voice-Over/The Sacrifice Game - Voice-Over.scraft"
+      ],
+      "required_for_editing": true
+    }
+  ],
+  "projects": [
+    {
+      "path": "The_Sacrifice_Game/The Sacrifice Game.fcproj",
+      "bytes": 537308,
+      "dependencies": [
+        "The_Sacrifice_Game/Movie/Aldi Taher - KPU Portrait.jpg",
+        "The_Sacrifice_Game/Movie/Bahlil Lahadalia - Indonesia Naik Kelas.jpg",
+        "The_Sacrifice_Game/Movie/Prabowo Subianto - Presidential Oath.jpg",
+        "The_Sacrifice_Game/Movie/Raffi Ahmad - LPS Financial Festival.jpg",
+        "The_Sacrifice_Game/Movie/movie.mp4",
+        "The_Sacrifice_Game/Voice-Over/Final/VO OPENING.wav",
+        "The_Sacrifice_Game/Voice-Over/Final/VO PART 1.wav",
+        "The_Sacrifice_Game/Voice-Over/Final/VO PART 2.wav",
+        "The_Sacrifice_Game/Voice-Over/Final/VO PART 3.wav",
+        "The_Sacrifice_Game/Voice-Over/Final/VO PART 4.wav",
+        "The_Sacrifice_Game/Voice-Over/Final/VO PART 5.wav",
+        "The_Sacrifice_Game/Voice-Over/Final/VO PART 6.wav",
+        "The_Sacrifice_Game/Voice-Over/Final/VO PART 7.wav",
+        "The_Sacrifice_Game/Voice-Over/Final/VO PART 8.wav"
+      ],
+      "media_storage": "linked"
+    },
+    {
+      "path": "The_Sacrifice_Game/Voice-Over/The Sacrifice Game - Voice-Over.scraft",
+      "bytes": 446986,
+      "dependencies": [
+        "The_Sacrifice_Game/Voice-Over/Raw/VO OPENING.m4a",
+        "The_Sacrifice_Game/Voice-Over/Raw/VO PART 1.m4a",
+        "The_Sacrifice_Game/Voice-Over/Raw/VO PART 2.m4a",
+        "The_Sacrifice_Game/Voice-Over/Raw/VO PART 3.m4a",
+        "The_Sacrifice_Game/Voice-Over/Raw/VO PART 4.m4a",
+        "The_Sacrifice_Game/Voice-Over/Raw/VO PART 5.m4a",
+        "The_Sacrifice_Game/Voice-Over/Raw/VO PART 6.m4a",
+        "The_Sacrifice_Game/Voice-Over/Raw/VO PART 7.m4a",
+        "The_Sacrifice_Game/Voice-Over/Raw/VO PART 8.m4a"
+      ],
+      "media_storage": "linked"
+    }
+  ],
+  "external_references": []
+}

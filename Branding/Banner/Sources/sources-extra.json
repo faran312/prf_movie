@@ -1,0 +1,31 @@
+[
+  {
+    "name": "chucky",
+    "page": "https://en.wikipedia.org/wiki/Chucky_%28character%29",
+    "image": "https://upload.wikimedia.org/wikipedia/en/3/38/Chucky_Appearance_%28TV_Series%29.jpeg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled"
+  },
+  {
+    "name": "pinhead",
+    "page": "https://en.wikipedia.org/wiki/Pinhead_%28Hellraiser%29",
+    "image": "https://upload.wikimedia.org/wikipedia/en/f/fa/Hr3-pinhead2.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled"
+  },
+  {
+    "name": "billy",
+    "page": "https://en.wikipedia.org/wiki/Billy_the_Puppet",
+    "image": "https://upload.wikimedia.org/wikipedia/en/6/63/Saw_billy.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled"
+  },
+  {
+    "name": "leatherface",
+    "page": "https://en.wikipedia.org/wiki/Leatherface",
+    "image": "https://upload.wikimedia.org/wikipedia/en/9/94/Leatherface%2C_The_Texas_Chain_Saw_Massacre%2C_1974%2C_Colorized.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled"
+  },
+  {
+    "name": "jason",
+    "error": "HTTP Error 429: Too many requests (76af2b0)"
+  },
+  {
+    "name": "ghostface",
+    "page": "https://en.wikipedia.org/wiki/Ghostface_%28Scream%29",
+    "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/9/99/Question_book-new.svg/60px-Question_book-new.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail"
+  }
+]

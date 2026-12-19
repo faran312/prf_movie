@@ -1,0 +1,66 @@
+# Local configuration, credentials, environments, and caches
+/.codex/
+/.agents/
+/.aws/
+/.tools/
+/.venv/
+/venv/
+node_modules/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.cache/
+.env
+.env.*
+!.env.example
+*.log
+*.lock
+*.tmp
+*.temp
+*.bak
+.DS_Store
+._*
+Thumbs.db
+desktop.ini
+
+# Generated recovery copies; canonical native projects remain versioned.
+**/Auto-Save/
+
+# Heavy media is exchanged separately; each film/group owns media/manifest.json.
+*.[mM][pP]4
+*.[mM][kK][vV]
+*.[mM][oO][vV]
+*.[aA][vV][iI]
+*.[wW][eE][bB][mM]
+*.[mM]4[vV]
+*.[mM][pP][gG]
+*.[mM][pP][eE][gG]
+*.[mM][tT][sS]
+*.[mM]2[tT][sS]
+*.[mM][xX][fF]
+*.[wW][aA][vV]
+*.[wW][aA][vV][eE]
+*.[mM]4[aA]
+*.[mM][pP]3
+*.[aA][aA][cC]
+*.[fF][lL][aA][cC]
+*.[aA][iI][fF]
+*.[aA][iI][fF][fF]
+*.[oO][gG][gG]
+*.[oO][pP][uU][sS]
+*.[zZ][iI][pP]
+*.[rR][aA][rR]
+*.7[zZ]
+*.[tT][aA][rR]
+*.[gG][zZ]
+
+# Machine-specific reports and optional local media exchange bundle.
+**/media/STATUS.md
+**/media/local/
+
+# Native working projects are intentionally NOT ignored:
+# .fcproj (FilmCraft), .scraft (SoundCraft), .pcraft (PhotoCraft).
+# Images, subtitles, scripts, workflows, and source code remain in Git by default.
+
+# BEGIN GENERATED LARGE FILES
+# END GENERATED LARGE FILES

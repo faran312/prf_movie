@@ -1,0 +1,479 @@
+{
+  "schema_version": 2,
+  "large_file_threshold_bytes": 26214400,
+  "policy": "Native projects in Git; local media restored at these exact workspace-relative paths.",
+  "group": "Breeder_2026",
+  "path_base": "workspace-root",
+  "files": [
+    {
+      "path": "Breeder_2026/Final/Breeder 2026 - Full HD 1080p High Bitrate.mp4",
+      "bytes": 5839934646,
+      "group": "Breeder_2026",
+      "role": "delivery",
+      "local_only": true,
+      "required_by": [],
+      "required_for_editing": false
+    },
+    {
+      "path": "Breeder_2026/Final/Breeder 2026 - Full HD 1080p.mp4",
+      "bytes": 1003779623,
+      "group": "Breeder_2026",
+      "role": "delivery",
+      "local_only": true,
+      "required_by": [],
+      "required_for_editing": false
+    },
+    {
+      "path": "Breeder_2026/Final/Breeder 2026 - Full.mp4",
+      "bytes": 1784576742,
+      "group": "Breeder_2026",
+      "role": "delivery",
+      "local_only": true,
+      "required_by": [],
+      "required_for_editing": false
+    },
+    {
+      "path": "Breeder_2026/Images/Closing/dadan.jpg",
+      "bytes": 231858,
+      "group": "Breeder_2026",
+      "role": "asset/archive",
+      "local_only": false,
+      "required_by": [
+        "Breeder_2026/Breeder 2026.fcproj"
+      ],
+      "required_for_editing": true
+    },
+    {
+      "path": "Breeder_2026/Images/Closing/harvey.jpg",
+      "bytes": 57272,
+      "group": "Breeder_2026",
+      "role": "asset/archive",
+      "local_only": false,
+      "required_by": [
+        "Breeder_2026/Breeder 2026.fcproj"
+      ],
+      "required_for_editing": true
+    },
+    {
+      "path": "Breeder_2026/Images/Closing/malang-alternate.jpg",
+      "bytes": 33334,
+      "group": "Breeder_2026",
+      "role": "asset/archive",
+      "local_only": false,
+      "required_by": [
+        "Breeder_2026/Breeder 2026.fcproj"
+      ],
+      "required_for_editing": true
+    },
+    {
+      "path": "Breeder_2026/Images/Closing/rafael.jpg",
+      "bytes": 112273,
+      "group": "Breeder_2026",
+      "role": "asset/archive",
+      "local_only": false,
+      "required_by": [
+        "Breeder_2026/Breeder 2026.fcproj"
+      ],
+      "required_for_editing": true
+    },
+    {
+      "path": "Breeder_2026/Movie/Anak Anjing - Asusila.jpg",
+      "bytes": 64062,
+      "group": "Breeder_2026",
+      "role": "source movie/media",
+      "local_only": false,
+      "required_by": [
+        "Breeder_2026/Breeder 2026.fcproj"
+      ],
+      "required_for_editing": true
+    },
+    {
+      "path": "Breeder_2026/Movie/Breeder.2026.1080p.WEBRip.x264.AAC5.1-[YTS.GG - YTS.BZ].mp4",
+      "bytes": 1949204070,
+      "group": "Breeder_2026",
+      "role": "source movie/media",
+      "local_only": true,
+      "required_by": [
+        "Breeder_2026/Breeder 2026.fcproj"
+      ],
+      "required_for_editing": true
+    },
+    {
+      "path": "Breeder_2026/Movie/DramatisStake Out - Alex Jones _ Xander Jones.mp3",
+      "bytes": 7354029,
+      "group": "Breeder_2026",
+      "role": "source movie/media",
+      "local_only": true,
+      "required_by": [
+        "Breeder_2026/Breeder 2026.fcproj"
+      ],
+      "required_for_editing": true
+    },
+    {
+      "path": "Breeder_2026/Movie/Gaan heavy brass sound crisis SOS (830925).m4a",
+      "bytes": 96120,
+      "group": "Breeder_2026",
+      "role": "source movie/media",
+      "local_only": true,
+      "required_by": [
+        "Breeder_2026/Breeder 2026.fcproj"
+      ],
+      "required_for_editing": true
+    },
+    {
+      "path": "Breeder_2026/Voice-Over/Audio Files/VO BREEDER CLOSING.wav",
+      "bytes": 15104604,
+      "group": "Breeder_2026",
+      "role": "voice-over media",
+      "local_only": true,
+      "required_by": [
+        "Breeder_2026/Voice-Over/Breeder 2026 - Voice-Over.scraft"
+      ],
+      "required_for_editing": true
+    },
+    {
+      "path": "Breeder_2026/Voice-Over/Audio Files/VO BREEDER OPENING.wav",
+      "bytes": 10071260,
+      "group": "Breeder_2026",
+      "role": "voice-over media",
+      "local_only": true,
+      "required_by": [
+        "Breeder_2026/Voice-Over/Breeder 2026 - Voice-Over.scraft"
+      ],
+      "required_for_editing": true
+    },
+    {
+      "path": "Breeder_2026/Voice-Over/Audio Files/VO BREEDER PART 1.wav",
+      "bytes": 12469788,
+      "group": "Breeder_2026",
+      "role": "voice-over media",
+      "local_only": true,
+      "required_by": [
+        "Breeder_2026/Voice-Over/Breeder 2026 - Voice-Over.scraft"
+      ],
+      "required_for_editing": true
+    },
+    {
+      "path": "Breeder_2026/Voice-Over/Audio Files/VO BREEDER PART 2.wav",
+      "bytes": 33530472,
+      "group": "Breeder_2026",
+      "role": "voice-over media",
+      "local_only": true,
+      "required_by": [
+        "Breeder_2026/Voice-Over/Breeder 2026 - Voice-Over.scraft"
+      ],
+      "required_for_editing": true
+    },
+    {
+      "path": "Breeder_2026/Voice-Over/Audio Files/VO BREEDER PART 3.wav",
+      "bytes": 34631656,
+      "group": "Breeder_2026",
+      "role": "voice-over media",
+      "local_only": true,
+      "required_by": [
+        "Breeder_2026/Voice-Over/Breeder 2026 - Voice-Over.scraft"
+      ],
+      "required_for_editing": true
+    },
+    {
+      "path": "Breeder_2026/Voice-Over/Audio Files/VO BREEDER PART 4.wav",
+      "bytes": 48568088,
+      "group": "Breeder_2026",
+      "role": "voice-over media",
+      "local_only": true,
+      "required_by": [
+        "Breeder_2026/Voice-Over/Breeder 2026 - Voice-Over.scraft"
+      ],
+      "required_for_editing": true
+    },
+    {
+      "path": "Breeder_2026/Voice-Over/Audio Files/VO BREEDER PART 5.wav",
+      "bytes": 51755724,
+      "group": "Breeder_2026",
+      "role": "voice-over media",
+      "local_only": true,
+      "required_by": [
+        "Breeder_2026/Voice-Over/Breeder 2026 - Voice-Over.scraft"
+      ],
+      "required_for_editing": true
+    },
+    {
+      "path": "Breeder_2026/Voice-Over/Audio Files/VO BREEDER PART 6.wav",
+      "bytes": 65950732,
+      "group": "Breeder_2026",
+      "role": "voice-over media",
+      "local_only": true,
+      "required_by": [
+        "Breeder_2026/Voice-Over/Breeder 2026 - Voice-Over.scraft"
+      ],
+      "required_for_editing": true
+    },
+    {
+      "path": "Breeder_2026/Voice-Over/Audio Files/VO BREEDER PART 7.wav",
+      "bytes": 44497724,
+      "group": "Breeder_2026",
+      "role": "voice-over media",
+      "local_only": true,
+      "required_by": [
+        "Breeder_2026/Voice-Over/Breeder 2026 - Voice-Over.scraft"
+      ],
+      "required_for_editing": true
+    },
+    {
+      "path": "Breeder_2026/Voice-Over/Audio Files/VO BREEDER PART 8.wav",
+      "bytes": 22870844,
+      "group": "Breeder_2026",
+      "role": "voice-over media",
+      "local_only": true,
+      "required_by": [
+        "Breeder_2026/Voice-Over/Breeder 2026 - Voice-Over.scraft"
+      ],
+      "required_for_editing": true
+    },
+    {
+      "path": "Breeder_2026/Voice-Over/Final/VO CLOSING.wav",
+      "bytes": 9242842,
+      "group": "Breeder_2026",
+      "role": "voice-over media",
+      "local_only": true,
+      "required_by": [
+        "Breeder_2026/Breeder 2026.fcproj"
+      ],
+      "required_for_editing": true
+    },
+    {
+      "path": "Breeder_2026/Voice-Over/Final/VO OPENING.wav",
+      "bytes": 7797842,
+      "group": "Breeder_2026",
+      "role": "voice-over media",
+      "local_only": true,
+      "required_by": [
+        "Breeder_2026/Breeder 2026.fcproj"
+      ],
+      "required_for_editing": true
+    },
+    {
+      "path": "Breeder_2026/Voice-Over/Final/VO PART 1.wav",
+      "bytes": 10959758,
+      "group": "Breeder_2026",
+      "role": "voice-over media",
+      "local_only": true,
+      "required_by": [
+        "Breeder_2026/Breeder 2026.fcproj"
+      ],
+      "required_for_editing": true
+    },
+    {
+      "path": "Breeder_2026/Voice-Over/Final/VO PART 2.wav",
+      "bytes": 31968714,
+      "group": "Breeder_2026",
+      "role": "voice-over media",
+      "local_only": true,
+      "required_by": [
+        "Breeder_2026/Breeder 2026.fcproj"
+      ],
+      "required_for_editing": true
+    },
+    {
+      "path": "Breeder_2026/Voice-Over/Final/VO PART 3.wav",
+      "bytes": 32086886,
+      "group": "Breeder_2026",
+      "role": "voice-over media",
+      "local_only": true,
+      "required_by": [
+        "Breeder_2026/Breeder 2026.fcproj"
+      ],
+      "required_for_editing": true
+    },
+    {
+      "path": "Breeder_2026/Voice-Over/Final/VO PART 4.wav",
+      "bytes": 31962990,
+      "group": "Breeder_2026",
+      "role": "voice-over media",
+      "local_only": true,
+      "required_by": [
+        "Breeder_2026/Breeder 2026.fcproj"
+      ],
+      "required_for_editing": true
+    },
+    {
+      "path": "Breeder_2026/Voice-Over/Final/VO PART 5.wav",
+      "bytes": 29614354,
+      "group": "Breeder_2026",
+      "role": "voice-over media",
+      "local_only": true,
+      "required_by": [
+        "Breeder_2026/Breeder 2026.fcproj"
+      ],
+      "required_for_editing": true
+    },
+    {
+      "path": "Breeder_2026/Voice-Over/Final/VO PART 6.wav",
+      "bytes": 33487138,
+      "group": "Breeder_2026",
+      "role": "voice-over media",
+      "local_only": true,
+      "required_by": [
+        "Breeder_2026/Breeder 2026.fcproj"
+      ],
+      "required_for_editing": true
+    },
+    {
+      "path": "Breeder_2026/Voice-Over/Final/VO PART 7.wav",
+      "bytes": 30994050,
+      "group": "Breeder_2026",
+      "role": "voice-over media",
+      "local_only": true,
+      "required_by": [
+        "Breeder_2026/Breeder 2026.fcproj"
+      ],
+      "required_for_editing": true
+    },
+    {
+      "path": "Breeder_2026/Voice-Over/Final/VO PART 8.wav",
+      "bytes": 17730466,
+      "group": "Breeder_2026",
+      "role": "voice-over media",
+      "local_only": true,
+      "required_by": [
+        "Breeder_2026/Breeder 2026.fcproj"
+      ],
+      "required_for_editing": true
+    },
+    {
+      "path": "Breeder_2026/Voice-Over/Raw/VO BREEDER CLOSING.m4a",
+      "bytes": 961599,
+      "group": "Breeder_2026",
+      "role": "voice-over media",
+      "local_only": true,
+      "required_by": [],
+      "required_for_editing": false
+    },
+    {
+      "path": "Breeder_2026/Voice-Over/Raw/VO BREEDER OPENING.m4a",
+      "bytes": 642506,
+      "group": "Breeder_2026",
+      "role": "voice-over media",
+      "local_only": true,
+      "required_by": [],
+      "required_for_editing": false
+    },
+    {
+      "path": "Breeder_2026/Voice-Over/Raw/VO BREEDER PART 1.m4a",
+      "bytes": 794572,
+      "group": "Breeder_2026",
+      "role": "voice-over media",
+      "local_only": true,
+      "required_by": [],
+      "required_for_editing": false
+    },
+    {
+      "path": "Breeder_2026/Voice-Over/Raw/VO BREEDER PART 2.m4a",
+      "bytes": 2129748,
+      "group": "Breeder_2026",
+      "role": "voice-over media",
+      "local_only": true,
+      "required_by": [],
+      "required_for_editing": false
+    },
+    {
+      "path": "Breeder_2026/Voice-Over/Raw/VO BREEDER PART 3.m4a",
+      "bytes": 2199582,
+      "group": "Breeder_2026",
+      "role": "voice-over media",
+      "local_only": true,
+      "required_by": [],
+      "required_for_editing": false
+    },
+    {
+      "path": "Breeder_2026/Voice-Over/Raw/VO BREEDER PART 4.m4a",
+      "bytes": 3083164,
+      "group": "Breeder_2026",
+      "role": "voice-over media",
+      "local_only": true,
+      "required_by": [],
+      "required_for_editing": false
+    },
+    {
+      "path": "Breeder_2026/Voice-Over/Raw/VO BREEDER PART 5.m4a",
+      "bytes": 3285178,
+      "group": "Breeder_2026",
+      "role": "voice-over media",
+      "local_only": true,
+      "required_by": [],
+      "required_for_editing": false
+    },
+    {
+      "path": "Breeder_2026/Voice-Over/Raw/VO BREEDER PART 6.m4a",
+      "bytes": 4185102,
+      "group": "Breeder_2026",
+      "role": "voice-over media",
+      "local_only": true,
+      "required_by": [],
+      "required_for_editing": false
+    },
+    {
+      "path": "Breeder_2026/Voice-Over/Raw/VO BREEDER PART 7.m4a",
+      "bytes": 2825041,
+      "group": "Breeder_2026",
+      "role": "voice-over media",
+      "local_only": true,
+      "required_by": [],
+      "required_for_editing": false
+    },
+    {
+      "path": "Breeder_2026/Voice-Over/Raw/VO BREEDER PART 8.m4a",
+      "bytes": 1453988,
+      "group": "Breeder_2026",
+      "role": "voice-over media",
+      "local_only": true,
+      "required_by": [],
+      "required_for_editing": false
+    }
+  ],
+  "projects": [
+    {
+      "path": "Breeder_2026/Breeder 2026.fcproj",
+      "bytes": 643340,
+      "dependencies": [
+        "Breeder_2026/Images/Closing/dadan.jpg",
+        "Breeder_2026/Images/Closing/harvey.jpg",
+        "Breeder_2026/Images/Closing/malang-alternate.jpg",
+        "Breeder_2026/Images/Closing/rafael.jpg",
+        "Breeder_2026/Movie/Anak Anjing - Asusila.jpg",
+        "Breeder_2026/Movie/Breeder.2026.1080p.WEBRip.x264.AAC5.1-[YTS.GG - YTS.BZ].mp4",
+        "Breeder_2026/Movie/DramatisStake Out - Alex Jones _ Xander Jones.mp3",
+        "Breeder_2026/Movie/Gaan heavy brass sound crisis SOS (830925).m4a",
+        "Breeder_2026/Voice-Over/Final/VO CLOSING.wav",
+        "Breeder_2026/Voice-Over/Final/VO OPENING.wav",
+        "Breeder_2026/Voice-Over/Final/VO PART 1.wav",
+        "Breeder_2026/Voice-Over/Final/VO PART 2.wav",
+        "Breeder_2026/Voice-Over/Final/VO PART 3.wav",
+        "Breeder_2026/Voice-Over/Final/VO PART 4.wav",
+        "Breeder_2026/Voice-Over/Final/VO PART 5.wav",
+        "Breeder_2026/Voice-Over/Final/VO PART 6.wav",
+        "Breeder_2026/Voice-Over/Final/VO PART 7.wav",
+        "Breeder_2026/Voice-Over/Final/VO PART 8.wav"
+      ],
+      "media_storage": "linked"
+    },
+    {
+      "path": "Breeder_2026/Voice-Over/Breeder 2026 - Voice-Over.scraft",
+      "bytes": 465702,
+      "dependencies": [
+        "Breeder_2026/Voice-Over/Audio Files/VO BREEDER CLOSING.wav",
+        "Breeder_2026/Voice-Over/Audio Files/VO BREEDER OPENING.wav",
+        "Breeder_2026/Voice-Over/Audio Files/VO BREEDER PART 1.wav",
+        "Breeder_2026/Voice-Over/Audio Files/VO BREEDER PART 2.wav",
+        "Breeder_2026/Voice-Over/Audio Files/VO BREEDER PART 3.wav",
+        "Breeder_2026/Voice-Over/Audio Files/VO BREEDER PART 4.wav",
+        "Breeder_2026/Voice-Over/Audio Files/VO BREEDER PART 5.wav",
+        "Breeder_2026/Voice-Over/Audio Files/VO BREEDER PART 6.wav",
+        "Breeder_2026/Voice-Over/Audio Files/VO BREEDER PART 7.wav",
+        "Breeder_2026/Voice-Over/Audio Files/VO BREEDER PART 8.wav"
+      ],
+      "media_storage": "linked"
+    }
+  ],
+  "external_references": []
+}

@@ -1,0 +1,18 @@
+* text=auto
+*.md text eol=lf
+*.py text eol=lf
+*.json text eol=lf
+*.ps1 text eol=lf
+*.sh text eol=lf
+
+# Preserve native project bytes and prevent unsafe automatic project merges.
+*.fcproj binary
+*.scraft binary
+*.pcraft binary
+
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.docx binary
+*.pdf binary

@@ -1,0 +1,131 @@
+{
+  "status": "verified",
+  "bytes": 5839934646,
+  "size_GB_decimal": 5.839934646,
+  "maximum_bytes": null,
+  "video_frames": 36777,
+  "timeline_seconds": 1533.907375,
+  "streams": {
+    "container": "mov,mp4,m4a,3gp,3g2,mj2",
+    "video_codec": "h264",
+    "profile": "High",
+    "pixel_format": "yuv420p",
+    "dimensions": [
+      1920,
+      1080
+    ],
+    "frame_rate": "24000/1001",
+    "video_bitrate": 29942054,
+    "audio_codec": "aac",
+    "audio_sample_rate": 48000,
+    "audio_layout": "stereo",
+    "audio_bitrate": 511904,
+    "container_seconds": 1533.909
+  },
+  "audio_samples": 73627632,
+  "peak_dbfs": -1.8159565578146264,
+  "vo_correlations": [
+    {
+      "section": "Opening",
+      "correlation": 0.9981470108032227
+    },
+    {
+      "section": "Part 1",
+      "correlation": 0.9999987483024597
+    },
+    {
+      "section": "Part 2",
+      "correlation": 0.9999978542327881
+    },
+    {
+      "section": "Part 3",
+      "correlation": 0.9999986886978149
+    },
+    {
+      "section": "Part 4",
+      "correlation": 0.9999982118606567
+    },
+    {
+      "section": "Part 5",
+      "correlation": 0.9999973773956299
+    },
+    {
+      "section": "Part 6",
+      "correlation": 0.9999986290931702
+    },
+    {
+      "section": "Part 7",
+      "correlation": 0.9999980330467224
+    },
+    {
+      "section": "Part 8",
+      "correlation": 0.9999985098838806
+    },
+    {
+      "section": "Closing",
+      "correlation": 0.9960636496543884
+    }
+  ],
+  "first_frame_mean_rgb": 5.119264403292181,
+  "last_frame_mean_rgb": 0.0,
+  "last_100ms_audio_rms": 0.00040589238051325083,
+  "contact_frame_numbers": [
+    240,
+    1847,
+    3756,
+    8324,
+    12913,
+    17480,
+    21843,
+    26877,
+    31827,
+    35611,
+    9054,
+    24958,
+    36326,
+    36351,
+    36386,
+    36411
+  ],
+  "offline_media": [],
+  "warnings": [],
+  "sha256": "323da0372059c40a1cdd2389a5066b5300538c4a61174112c9deae0b10a8cd8a",
+  "published_path": "D:\\Youtube\\prf_movie\\Breeder_2026\\Final\\Breeder 2026 - Full HD 1080p High Bitrate.mp4",
+  "quality_mode": "VBR1Pass 30 Mbps target, 45 Mbps maximum, Main master +4 dB via FilmCraft CLI",
+  "final_audio_measurement": {
+    "integrated_lufs": -16.525329276545097,
+    "sample_peak_dbfs": -1.8159565578146264,
+    "estimated_true_peak_dbtp_4x": -1.2066932667181391,
+    "method": "full decoded final AAC, BS1770 K weighting/400ms relative and absolute gating, 4x oversampling with overlap"
+  },
+  "contact_sheet_reviewed": true,
+  "export_method": "official FilmCraft CLI 0.21.1 only",
+  "settings": {
+    "format": "h264",
+    "audioCodec": "aac",
+    "width": 1920,
+    "height": 1080,
+    "bitrateMode": "vbr1Pass",
+    "hardwareEncoding": "off",
+    "h264Profile": "high",
+    "burnCaptions": true,
+    "audio": true,
+    "sequence": 90,
+    "wait": true,
+    "settings": {
+      "audio": {
+        "codec": "aac",
+        "bitrate_kbps": 512,
+        "sample_rate": 48000,
+        "channels": 2
+      },
+      "scaling": "scaleToFit",
+      "fieldOrder": "progressive",
+      "keyframeDistance": 12,
+      "maxBitrateKbps": 45000,
+      "maxRenderQuality": true
+    },
+    "bitrateKbps": 30000
+  },
+  "completed_at": "2026-12-18T15:07:28.058746"
+}

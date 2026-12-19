@@ -1,0 +1,97 @@
+{
+  "status": "verified",
+  "bytes": 1784576742,
+  "size_GB_decimal": 1.784576742,
+  "maximum_bytes": 2000000000,
+  "video_frames": 36777,
+  "timeline_seconds": 1533.907375,
+  "streams": {
+    "container": "mov,mp4,m4a,3gp,3g2,mj2",
+    "video_codec": "h264",
+    "profile": "High",
+    "pixel_format": "yuv420p",
+    "dimensions": [
+      1920,
+      804
+    ],
+    "frame_rate": "24000/1001",
+    "video_bitrate": 8983783,
+    "audio_codec": "aac",
+    "audio_sample_rate": 48000,
+    "audio_layout": "stereo",
+    "audio_bitrate": 319933,
+    "container_seconds": 1533.909
+  },
+  "audio_samples": 73627632,
+  "peak_dbfs": -5.654014502336118,
+  "vo_correlations": [
+    {
+      "section": "Opening",
+      "correlation": 0.9981132745742798
+    },
+    {
+      "section": "Part 1",
+      "correlation": 0.9999272227287292
+    },
+    {
+      "section": "Part 2",
+      "correlation": 0.9998857378959656
+    },
+    {
+      "section": "Part 3",
+      "correlation": 0.9999508857727051
+    },
+    {
+      "section": "Part 4",
+      "correlation": 0.9999059438705444
+    },
+    {
+      "section": "Part 5",
+      "correlation": 0.9998444318771362
+    },
+    {
+      "section": "Part 6",
+      "correlation": 0.9999387264251709
+    },
+    {
+      "section": "Part 7",
+      "correlation": 0.9999129772186279
+    },
+    {
+      "section": "Part 8",
+      "correlation": 0.9999191761016846
+    },
+    {
+      "section": "Closing",
+      "correlation": 0.995963454246521
+    }
+  ],
+  "first_frame_mean_rgb": 6.8835946137368715,
+  "last_frame_mean_rgb": 0.0,
+  "last_100ms_audio_rms": 0.00025586297851987183,
+  "contact_frame_numbers": [
+    240,
+    1847,
+    3756,
+    8324,
+    12913,
+    17480,
+    21843,
+    26877,
+    31827,
+    35611,
+    9054,
+    24958,
+    36326,
+    36351,
+    36386,
+    36411
+  ],
+  "offline_media": [],
+  "warnings": [],
+  "sha256": "b8f9c88979ae0389dcf332df2357867b78e1bd3e29b39054a4218a3654cea711",
+  "published_path": "D:\\Youtube\\prf_movie\\Breeder_2026\\Final\\Breeder 2026 - Full.mp4",
+  "published_at": "2026-12-18T10:18:07.974593",
+  "contact_sheet_reviewed": true,
+  "native_cli_version": "0.21.1"
+}

@@ -1,0 +1,2869 @@
+{
+  "root": "D:\\Youtube\\prf_movie",
+  "created_at": "2026-12-19T08:14:31",
+  "status": "completed",
+  "candidates": [
+    {
+      "path": ".DS_Store",
+      "bytes": 8196,
+      "mtime": 1797495422.0,
+      "reason": "macOS Finder directory cache",
+      "absolute_path": "D:\\Youtube\\prf_movie\\.DS_Store"
+    },
+    {
+      "path": "._.codex",
+      "bytes": 4096,
+      "mtime": 1797495616.0,
+      "reason": "macOS AppleDouble metadata sidecar",
+      "absolute_path": "D:\\Youtube\\prf_movie\\._.codex"
+    },
+    {
+      "path": "._.DS_Store",
+      "bytes": 4096,
+      "mtime": 1797495616.0,
+      "reason": "macOS AppleDouble metadata sidecar",
+      "absolute_path": "D:\\Youtube\\prf_movie\\._.DS_Store"
+    },
+    {
+      "path": "._package.json",
+      "bytes": 4096,
+      "mtime": 1797495616.0,
+      "reason": "macOS AppleDouble metadata sidecar",
+      "absolute_path": "D:\\Youtube\\prf_movie\\._package.json"
+    },
+    {
+      "path": "._Reference",
+      "bytes": 4096,
+      "mtime": 1797495766.0,
+      "reason": "macOS AppleDouble metadata sidecar",
+      "absolute_path": "D:\\Youtube\\prf_movie\\._Reference"
+    },
+    {
+      "path": "._The_Sacrifice_Game",
+      "bytes": 4096,
+      "mtime": 1797497536.0,
+      "reason": "macOS AppleDouble metadata sidecar",
+      "absolute_path": "D:\\Youtube\\prf_movie\\._The_Sacrifice_Game"
+    },
+    {
+      "path": "debug.log",
+      "bytes": 1056,
+      "mtime": 1797540151.8842497,
+      "reason": "Stale diagnostic/build log older than 24 hours",
+      "absolute_path": "D:\\Youtube\\prf_movie\\debug.log"
+    },
+    {
+      "path": "Breeder_2026\\exports\\Breeder 2026 - 1080p YouTube Audio.rendering.mp4",
+      "bytes": 991215789,
+      "mtime": 1797576868.5743313,
+      "reason": "Known cancelled/interrupted or unpublished staging export; no native/JSON dependency",
+      "absolute_path": "D:\\Youtube\\prf_movie\\Breeder_2026\\exports\\Breeder 2026 - 1080p YouTube Audio.rendering.mp4"
+    },
+    {
+      "path": "Breeder_2026\\exports\\Breeder 2026 - Full.interrupted.mp4",
+      "bytes": 719880073,
+      "mtime": 1797544428.031005,
+      "reason": "Known cancelled/interrupted or unpublished staging export; no native/JSON dependency",
+      "absolute_path": "D:\\Youtube\\prf_movie\\Breeder_2026\\exports\\Breeder 2026 - Full.interrupted.mp4"
+    },
+    {
+      "path": "Breeder_2026\\exports\\Breeder 2026 - YouTube Audio CLI.rendering.mp4",
+      "bytes": 65456821,
+      "mtime": 1797577191.79816,
+      "reason": "Known cancelled/interrupted or unpublished staging export; no native/JSON dependency",
+      "absolute_path": "D:\\Youtube\\prf_movie\\Breeder_2026\\exports\\Breeder 2026 - YouTube Audio CLI.rendering.mp4"
+    },
+    {
+      "path": "output\\banner\\art-v3-cutout.log",
+      "bytes": 304,
+      "mtime": 1797521796.227344,
+      "reason": "Stale diagnostic/build log older than 24 hours",
+      "absolute_path": "D:\\Youtube\\prf_movie\\output\\banner\\art-v3-cutout.log"
+    },
+    {
+      "path": "output\\banner\\billy-cutout.log",
+      "bytes": 304,
+      "mtime": 1797521475.7809021,
+      "reason": "Stale diagnostic/build log older than 24 hours",
+      "absolute_path": "D:\\Youtube\\prf_movie\\output\\banner\\billy-cutout.log"
+    },
+    {
+      "path": "output\\banner\\build-log.txt",
+      "bytes": 48671,
+      "mtime": 1797521203.5630045,
+      "reason": "Stale diagnostic/build log older than 24 hours",
+      "absolute_path": "D:\\Youtube\\prf_movie\\output\\banner\\build-log.txt"
+    },
+    {
+      "path": "output\\banner\\build-v2.log",
+      "bytes": 4195,
+      "mtime": 1797521486.8440037,
+      "reason": "Stale diagnostic/build log older than 24 hours",
+      "absolute_path": "D:\\Youtube\\prf_movie\\output\\banner\\build-v2.log"
+    },
+    {
+      "path": "output\\banner\\build-v3.log",
+      "bytes": 5577,
+      "mtime": 1797521802.4429119,
+      "reason": "Stale diagnostic/build log older than 24 hours",
+      "absolute_path": "D:\\Youtube\\prf_movie\\output\\banner\\build-v3.log"
+    },
+    {
+      "path": "output\\banner\\build-v4.log",
+      "bytes": 4915,
+      "mtime": 1797521928.8353112,
+      "reason": "Stale diagnostic/build log older than 24 hours",
+      "absolute_path": "D:\\Youtube\\prf_movie\\output\\banner\\build-v4.log"
+    },
+    {
+      "path": "output\\banner\\candyman-v3-cutout.log",
+      "bytes": 304,
+      "mtime": 1797521796.7032535,
+      "reason": "Stale diagnostic/build log older than 24 hours",
+      "absolute_path": "D:\\Youtube\\prf_movie\\output\\banner\\candyman-v3-cutout.log"
+    },
+    {
+      "path": "output\\banner\\chucky-cutout.log",
+      "bytes": 304,
+      "mtime": 1797521475.2837508,
+      "reason": "Stale diagnostic/build log older than 24 hours",
+      "absolute_path": "D:\\Youtube\\prf_movie\\output\\banner\\chucky-cutout.log"
+    },
+    {
+      "path": "output\\banner\\freddy-cutout.log",
+      "bytes": 304,
+      "mtime": 1797521474.6400652,
+      "reason": "Stale diagnostic/build log older than 24 hours",
+      "absolute_path": "D:\\Youtube\\prf_movie\\output\\banner\\freddy-cutout.log"
+    },
+    {
+      "path": "output\\banner\\hannibal-cutout.log",
+      "bytes": 304,
+      "mtime": 1797521474.8972745,
+      "reason": "Stale diagnostic/build log older than 24 hours",
+      "absolute_path": "D:\\Youtube\\prf_movie\\output\\banner\\hannibal-cutout.log"
+    },
+    {
+      "path": "output\\banner\\jason-v3-cutout.log",
+      "bytes": 304,
+      "mtime": 1797521796.9076464,
+      "reason": "Stale diagnostic/build log older than 24 hours",
+      "absolute_path": "D:\\Youtube\\prf_movie\\output\\banner\\jason-v3-cutout.log"
+    },
+    {
+      "path": "output\\banner\\leatherface-cutout.log",
+      "bytes": 304,
+      "mtime": 1797521475.949091,
+      "reason": "Stale diagnostic/build log older than 24 hours",
+      "absolute_path": "D:\\Youtube\\prf_movie\\output\\banner\\leatherface-cutout.log"
+    },
+    {
+      "path": "output\\banner\\myers-cutout.log",
+      "bytes": 304,
+      "mtime": 1797521475.0275297,
+      "reason": "Stale diagnostic/build log older than 24 hours",
+      "absolute_path": "D:\\Youtube\\prf_movie\\output\\banner\\myers-cutout.log"
+    },
+    {
+      "path": "output\\banner\\norman-v3-cutout.log",
+      "bytes": 304,
+      "mtime": 1797521797.1159575,
+      "reason": "Stale diagnostic/build log older than 24 hours",
+      "absolute_path": "D:\\Youtube\\prf_movie\\output\\banner\\norman-v3-cutout.log"
+    },
+    {
+      "path": "output\\banner\\pennywise-cutout.log",
+      "bytes": 307,
+      "mtime": 1797521475.1558394,
+      "reason": "Stale diagnostic/build log older than 24 hours",
+      "absolute_path": "D:\\Youtube\\prf_movie\\output\\banner\\pennywise-cutout.log"
+    },
+    {
+      "path": "output\\banner\\pinhead-cutout.log",
+      "bytes": 304,
+      "mtime": 1797521475.4878235,
+      "reason": "Stale diagnostic/build log older than 24 hours",
+      "absolute_path": "D:\\Youtube\\prf_movie\\output\\banner\\pinhead-cutout.log"
+    },
+    {
+      "path": "output\\banner\\regan-v3-cutout.log",
+      "bytes": 304,
+      "mtime": 1797521796.5937307,
+      "reason": "Stale diagnostic/build log older than 24 hours",
+      "absolute_path": "D:\\Youtube\\prf_movie\\output\\banner\\regan-v3-cutout.log"
+    },
+    {
+      "path": "output\\banner\\sadako-v3-cutout.log",
+      "bytes": 307,
+      "mtime": 1797521796.468212,
+      "reason": "Stale diagnostic/build log older than 24 hours",
+      "absolute_path": "D:\\Youtube\\prf_movie\\output\\banner\\sadako-v3-cutout.log"
+    },
+    {
+      "path": "output\\banner\\assets\\annabelle-v3.html",
+      "bytes": 198677,
+      "mtime": 1797521578.082849,
+      "reason": "Cached web response used during banner asset collection; no native/JSON dependency",
+      "absolute_path": "D:\\Youtube\\prf_movie\\output\\banner\\assets\\annabelle-v3.html"
+    },
+    {
+      "path": "output\\banner\\assets\\art-v3.html",
+      "bytes": 238501,
+      "mtime": 1797521578.082849,
+      "reason": "Cached web response used during banner asset collection; no native/JSON dependency",
+      "absolute_path": "D:\\Youtube\\prf_movie\\output\\banner\\assets\\art-v3.html"
+    },
+    {
+      "path": "output\\banner\\assets\\billy.html",
+      "bytes": 196176,
+      "mtime": 1797521324.111728,
+      "reason": "Cached web response used during banner asset collection; no native/JSON dependency",
+      "absolute_path": "D:\\Youtube\\prf_movie\\output\\banner\\assets\\billy.html"
+    },
+    {
+      "path": "output\\banner\\assets\\candyman-v3.html",
+      "bytes": 195592,
+      "mtime": 1797521618.2056217,
+      "reason": "Cached web response used during banner asset collection; no native/JSON dependency",
+      "absolute_path": "D:\\Youtube\\prf_movie\\output\\banner\\assets\\candyman-v3.html"
+    },
+    {
+      "path": "output\\banner\\assets\\chucky.html",
+      "bytes": 278238,
+      "mtime": 1797521322.8289454,
+      "reason": "Cached web response used during banner asset collection; no native/JSON dependency",
+      "absolute_path": "D:\\Youtube\\prf_movie\\output\\banner\\assets\\chucky.html"
+    },
+    {
+      "path": "output\\banner\\assets\\ghostface.html",
+      "bytes": 461161,
+      "mtime": 1797521324.884803,
+      "reason": "Cached web response used during banner asset collection; no native/JSON dependency",
+      "absolute_path": "D:\\Youtube\\prf_movie\\output\\banner\\assets\\ghostface.html"
+    },
+    {
+      "path": "output\\banner\\assets\\jason-v3.html",
+      "bytes": 666509,
+      "mtime": 1797521618.969276,
+      "reason": "Cached web response used during banner asset collection; no native/JSON dependency",
+      "absolute_path": "D:\\Youtube\\prf_movie\\output\\banner\\assets\\jason-v3.html"
+    },
+    {
+      "path": "output\\banner\\assets\\jason.html",
+      "bytes": 693177,
+      "mtime": 1797521324.934335,
+      "reason": "Cached web response used during banner asset collection; no native/JSON dependency",
+      "absolute_path": "D:\\Youtube\\prf_movie\\output\\banner\\assets\\jason.html"
+    },
+    {
+      "path": "output\\banner\\assets\\leatherface.html",
+      "bytes": 1271093,
+      "mtime": 1797521323.987709,
+      "reason": "Cached web response used during banner asset collection; no native/JSON dependency",
+      "absolute_path": "D:\\Youtube\\prf_movie\\output\\banner\\assets\\leatherface.html"
+    },
+    {
+      "path": "output\\banner\\assets\\norman-v3.html",
+      "bytes": 271614,
+      "mtime": 1797521579.8735275,
+      "reason": "Cached web response used during banner asset collection; no native/JSON dependency",
+      "absolute_path": "D:\\Youtube\\prf_movie\\output\\banner\\assets\\norman-v3.html"
+    },
+    {
+      "path": "output\\banner\\assets\\nun-v3.html",
+      "bytes": 329129,
+      "mtime": 1797521619.8955057,
+      "reason": "Cached web response used during banner asset collection; no native/JSON dependency",
+      "absolute_path": "D:\\Youtube\\prf_movie\\output\\banner\\assets\\nun-v3.html"
+    },
+    {
+      "path": "output\\banner\\assets\\orlock-v3.html",
+      "bytes": 391415,
+      "mtime": 1797521620.7796693,
+      "reason": "Cached web response used during banner asset collection; no native/JSON dependency",
+      "absolute_path": "D:\\Youtube\\prf_movie\\output\\banner\\assets\\orlock-v3.html"
+    },
+    {
+      "path": "output\\banner\\assets\\pinhead.html",
+      "bytes": 382694,
+      "mtime": 1797521322.8684552,
+      "reason": "Cached web response used during banner asset collection; no native/JSON dependency",
+      "absolute_path": "D:\\Youtube\\prf_movie\\output\\banner\\assets\\pinhead.html"
+    },
+    {
+      "path": "output\\banner\\assets\\regan-v3.html",
+      "bytes": 119423,
+      "mtime": 1797521617.6460817,
+      "reason": "Cached web response used during banner asset collection; no native/JSON dependency",
+      "absolute_path": "D:\\Youtube\\prf_movie\\output\\banner\\assets\\regan-v3.html"
+    },
+    {
+      "path": "output\\banner\\assets\\sadako-v3.html",
+      "bytes": 223506,
+      "mtime": 1797521579.0786977,
+      "reason": "Cached web response used during banner asset collection; no native/JSON dependency",
+      "absolute_path": "D:\\Youtube\\prf_movie\\output\\banner\\assets\\sadako-v3.html"
+    },
+    {
+      "path": "Reference\\._IQ7",
+      "bytes": 4096,
+      "mtime": 1797495766.0,
+      "reason": "macOS AppleDouble metadata sidecar",
+      "absolute_path": "D:\\Youtube\\prf_movie\\Reference\\._IQ7"
+    },
+    {
+      "path": "Reference\\IQ7\\._FILM ZOMBIE TERBARU 2026 \u203c\ufe0f [N-DArSZye8I].mkv",
+      "bytes": 4096,
+      "mtime": 1797495762.0,
+      "reason": "macOS AppleDouble metadata sidecar",
+      "absolute_path": "D:\\Youtube\\prf_movie\\Reference\\IQ7\\._FILM ZOMBIE TERBARU 2026 \u203c\ufe0f [N-DArSZye8I].mkv"
+    },
+    {
+      "path": "Reference\\IQ7\\._IQ7 Video Breakdown and Edit Plan.md",
+      "bytes": 4096,
+      "mtime": 1797495616.0,
+      "reason": "macOS AppleDouble metadata sidecar",
+      "absolute_path": "D:\\Youtube\\prf_movie\\Reference\\IQ7\\._IQ7 Video Breakdown and Edit Plan.md"
+    },
+    {
+      "path": "Reference\\IQ7\\._SEMUA ORANG TIBA-TIBA TERJEBAK DI DALAM RUMAH \u203c\ufe0f [jS0wqCM3j2Y].mkv",
+      "bytes": 4096,
+      "mtime": 1797495676.0,
+      "reason": "macOS AppleDouble metadata sidecar",
+      "absolute_path": "D:\\Youtube\\prf_movie\\Reference\\IQ7\\._SEMUA ORANG TIBA-TIBA TERJEBAK DI DALAM RUMAH \u203c\ufe0f [jS0wqCM3j2Y].mkv"
+    },
+    {
+      "path": "The_Sacrifice_Game\\.DS_Store",
+      "bytes": 14340,
+      "mtime": 1797339188.0,
+      "reason": "macOS Finder directory cache",
+      "absolute_path": "D:\\Youtube\\prf_movie\\The_Sacrifice_Game\\.DS_Store"
+    },
+    {
+      "path": "The_Sacrifice_Game\\._..filmcraft-setup-97djjgcm.fcproj.lock",
+      "bytes": 4096,
+      "mtime": 1797497536.0,
+      "reason": "macOS AppleDouble metadata sidecar",
+      "absolute_path": "D:\\Youtube\\prf_movie\\The_Sacrifice_Game\\._..filmcraft-setup-97djjgcm.fcproj.lock"
+    },
+    {
+      "path": "The_Sacrifice_Game\\._.DS_Store",
+      "bytes": 4096,
+      "mtime": 1797496262.0,
+      "reason": "macOS AppleDouble metadata sidecar",
+      "absolute_path": "D:\\Youtube\\prf_movie\\The_Sacrifice_Game\\._.DS_Store"
+    },
+    {
+      "path": "The_Sacrifice_Game\\._Auto-Save",
+      "bytes": 4096,
+      "mtime": 1797497536.0,
+      "reason": "macOS AppleDouble metadata sidecar",
+      "absolute_path": "D:\\Youtube\\prf_movie\\The_Sacrifice_Game\\._Auto-Save"
+    },
+    {
+      "path": "The_Sacrifice_Game\\._exports",
+      "bytes": 4096,
+      "mtime": 1797497536.0,
+      "reason": "macOS AppleDouble metadata sidecar",
+      "absolute_path": "D:\\Youtube\\prf_movie\\The_Sacrifice_Game\\._exports"
+    },
+    {
+      "path": "The_Sacrifice_Game\\._FILM_RECAP_WORKFLOW.md",
+      "bytes": 4096,
+      "mtime": 1797497536.0,
+      "reason": "macOS AppleDouble metadata sidecar",
+      "absolute_path": "D:\\Youtube\\prf_movie\\The_Sacrifice_Game\\._FILM_RECAP_WORKFLOW.md"
+    },
+    {
+      "path": "The_Sacrifice_Game\\._Script",
+      "bytes": 4096,
+      "mtime": 1797496262.0,
+      "reason": "macOS AppleDouble metadata sidecar",
+      "absolute_path": "D:\\Youtube\\prf_movie\\The_Sacrifice_Game\\._Script"
+    },
+    {
+      "path": "The_Sacrifice_Game\\._The Sacrifice Game.fcproj",
+      "bytes": 4096,
+      "mtime": 1797496262.0,
+      "reason": "macOS AppleDouble metadata sidecar",
+      "absolute_path": "D:\\Youtube\\prf_movie\\The_Sacrifice_Game\\._The Sacrifice Game.fcproj"
+    },
+    {
+      "path": "The_Sacrifice_Game\\._Voice-Over",
+      "bytes": 4096,
+      "mtime": 1797495828.0,
+      "reason": "macOS AppleDouble metadata sidecar",
+      "absolute_path": "D:\\Youtube\\prf_movie\\The_Sacrifice_Game\\._Voice-Over"
+    },
+    {
+      "path": "The_Sacrifice_Game\\Auto-Save\\._The Sacrifice Game-2026-12-14_08-28-44-1797211724.fcproj",
+      "bytes": 4096,
+      "mtime": 1797497536.0,
+      "reason": "macOS AppleDouble metadata sidecar",
+      "absolute_path": "D:\\Youtube\\prf_movie\\The_Sacrifice_Game\\Auto-Save\\._The Sacrifice Game-2026-12-14_08-28-44-1797211724.fcproj"
+    },
+    {
+      "path": "The_Sacrifice_Game\\exports\\.DS_Store",
+      "bytes": 8196,
+      "mtime": 1797339220.0,
+      "reason": "macOS Finder directory cache",
+      "absolute_path": "D:\\Youtube\\prf_movie\\The_Sacrifice_Game\\exports\\.DS_Store"
+    },
+    {
+      "path": "The_Sacrifice_Game\\exports\\._.DS_Store",
+      "bytes": 4096,
+      "mtime": 1797496264.0,
+      "reason": "macOS AppleDouble metadata sidecar",
+      "absolute_path": "D:\\Youtube\\prf_movie\\The_Sacrifice_Game\\exports\\._.DS_Store"
+    },
+    {
+      "path": "The_Sacrifice_Game\\exports\\._capcut",
+      "bytes": 4096,
+      "mtime": 1797497536.0,
+      "reason": "macOS AppleDouble metadata sidecar",
+      "absolute_path": "D:\\Youtube\\prf_movie\\The_Sacrifice_Game\\exports\\._capcut"
+    },
+    {
+      "path": "The_Sacrifice_Game\\exports\\capcut\\._asset_credits.json",
+      "bytes": 4096,
+      "mtime": 1797496266.0,
+      "reason": "macOS AppleDouble metadata sidecar",
+      "absolute_path": "D:\\Youtube\\prf_movie\\The_Sacrifice_Game\\exports\\capcut\\._asset_credits.json"
+    },
+    {
+      "path": "The_Sacrifice_Game\\exports\\capcut\\._CapCut Installer Fix.zip",
+      "bytes": 4096,
+      "mtime": 1797497068.0,
+      "reason": "macOS AppleDouble metadata sidecar",
+      "absolute_path": "D:\\Youtube\\prf_movie\\The_Sacrifice_Game\\exports\\capcut\\._CapCut Installer Fix.zip"
+    },
+    {
+      "path": "The_Sacrifice_Game\\exports\\capcut\\._chapter_positions.json",
+      "bytes": 4096,
+      "mtime": 1797496264.0,
+      "reason": "macOS AppleDouble metadata sidecar",
+      "absolute_path": "D:\\Youtube\\prf_movie\\The_Sacrifice_Game\\exports\\capcut\\._chapter_positions.json"
+    },
+    {
+      "path": "The_Sacrifice_Game\\exports\\capcut\\._clip_mapping.json",
+      "bytes": 4096,
+      "mtime": 1797496266.0,
+      "reason": "macOS AppleDouble metadata sidecar",
+      "absolute_path": "D:\\Youtube\\prf_movie\\The_Sacrifice_Game\\exports\\capcut\\._clip_mapping.json"
+    },
+    {
+      "path": "The_Sacrifice_Game\\exports\\capcut\\._conversion_report.json",
+      "bytes": 4096,
+      "mtime": 1797496264.0,
+      "reason": "macOS AppleDouble metadata sidecar",
+      "absolute_path": "D:\\Youtube\\prf_movie\\The_Sacrifice_Game\\exports\\capcut\\._conversion_report.json"
+    },
+    {
+      "path": "The_Sacrifice_Game\\exports\\capcut\\._convert_filmcraft.py",
+      "bytes": 4096,
+      "mtime": 1797496264.0,
+      "reason": "macOS AppleDouble metadata sidecar",
+      "absolute_path": "D:\\Youtube\\prf_movie\\The_Sacrifice_Game\\exports\\capcut\\._convert_filmcraft.py"
+    },
+    {
+      "path": "The_Sacrifice_Game\\exports\\capcut\\._Indonesian Film Dialogue.srt",
+      "bytes": 4096,
+      "mtime": 1797496264.0,
+      "reason": "macOS AppleDouble metadata sidecar",
+      "absolute_path": "D:\\Youtube\\prf_movie\\The_Sacrifice_Game\\exports\\capcut\\._Indonesian Film Dialogue.srt"
+    },
+    {
+      "path": "The_Sacrifice_Game\\exports\\capcut\\._Install-Mac.command",
+      "bytes": 4096,
+      "mtime": 1797496266.0,
+      "reason": "macOS AppleDouble metadata sidecar",
+      "absolute_path": "D:\\Youtube\\prf_movie\\The_Sacrifice_Game\\exports\\capcut\\._Install-Mac.command"
+    },
+    {
+      "path": "The_Sacrifice_Game\\exports\\capcut\\._Install-Windows.bat",
+      "bytes": 4096,
+      "mtime": 1797497068.0,
+      "reason": "macOS AppleDouble metadata sidecar",
+      "absolute_path": "D:\\Youtube\\prf_movie\\The_Sacrifice_Game\\exports\\capcut\\._Install-Windows.bat"
+    },
+    {
+      "path": "The_Sacrifice_Game\\exports\\capcut\\._install_capcut_project.py",
+      "bytes": 4096,
+      "mtime": 1797496264.0,
+      "reason": "macOS AppleDouble metadata sidecar",
+      "absolute_path": "D:\\Youtube\\prf_movie\\The_Sacrifice_Game\\exports\\capcut\\._install_capcut_project.py"
+    },
+    {
+      "path": "The_Sacrifice_Game\\exports\\capcut\\._package_manifest.json",
+      "bytes": 4096,
+      "mtime": 1797496264.0,
+      "reason": "macOS AppleDouble metadata sidecar",
+      "absolute_path": "D:\\Youtube\\prf_movie\\The_Sacrifice_Game\\exports\\capcut\\._package_manifest.json"
+    },
+    {
+      "path": "The_Sacrifice_Game\\exports\\capcut\\._README.md",
+      "bytes": 4096,
+      "mtime": 1797496266.0,
+      "reason": "macOS AppleDouble metadata sidecar",
+      "absolute_path": "D:\\Youtube\\prf_movie\\The_Sacrifice_Game\\exports\\capcut\\._README.md"
+    },
+    {
+      "path": "The_Sacrifice_Game\\exports\\capcut\\._requirements-conversion.txt",
+      "bytes": 4096,
+      "mtime": 1797496264.0,
+      "reason": "macOS AppleDouble metadata sidecar",
+      "absolute_path": "D:\\Youtube\\prf_movie\\The_Sacrifice_Game\\exports\\capcut\\._requirements-conversion.txt"
+    },
+    {
+      "path": "The_Sacrifice_Game\\exports\\capcut\\._SHA256SUMS.txt",
+      "bytes": 4096,
+      "mtime": 1797497068.0,
+      "reason": "macOS AppleDouble metadata sidecar",
+      "absolute_path": "D:\\Youtube\\prf_movie\\The_Sacrifice_Game\\exports\\capcut\\._SHA256SUMS.txt"
+    },
+    {
+      "path": "The_Sacrifice_Game\\exports\\capcut\\._test_installer.py",
+      "bytes": 4096,
+      "mtime": 1797496264.0,
+      "reason": "macOS AppleDouble metadata sidecar",
+      "absolute_path": "D:\\Youtube\\prf_movie\\The_Sacrifice_Game\\exports\\capcut\\._test_installer.py"
+    },
+    {
+      "path": "The_Sacrifice_Game\\exports\\capcut\\._The Sacrifice Game - CapCut Portable.zip",
+      "bytes": 4096,
+      "mtime": 1797497534.0,
+      "reason": "macOS AppleDouble metadata sidecar",
+      "absolute_path": "D:\\Youtube\\prf_movie\\The_Sacrifice_Game\\exports\\capcut\\._The Sacrifice Game - CapCut Portable.zip"
+    },
+    {
+      "path": "The_Sacrifice_Game\\exports\\capcut\\._The Sacrifice Game - Main Edit",
+      "bytes": 4096,
+      "mtime": 1797497068.0,
+      "reason": "macOS AppleDouble metadata sidecar",
+      "absolute_path": "D:\\Youtube\\prf_movie\\The_Sacrifice_Game\\exports\\capcut\\._The Sacrifice Game - Main Edit"
+    },
+    {
+      "path": "The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\._draft_content.json",
+      "bytes": 4096,
+      "mtime": 1797497068.0,
+      "reason": "macOS AppleDouble metadata sidecar",
+      "absolute_path": "D:\\Youtube\\prf_movie\\The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\._draft_content.json"
+    },
+    {
+      "path": "The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\._draft_cover.jpg",
+      "bytes": 4096,
+      "mtime": 1797497068.0,
+      "reason": "macOS AppleDouble metadata sidecar",
+      "absolute_path": "D:\\Youtube\\prf_movie\\The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\._draft_cover.jpg"
+    },
+    {
+      "path": "The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\._draft_info.json",
+      "bytes": 4096,
+      "mtime": 1797497068.0,
+      "reason": "macOS AppleDouble metadata sidecar",
+      "absolute_path": "D:\\Youtube\\prf_movie\\The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\._draft_info.json"
+    },
+    {
+      "path": "The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\._draft_meta_info.json",
+      "bytes": 4096,
+      "mtime": 1797497066.0,
+      "reason": "macOS AppleDouble metadata sidecar",
+      "absolute_path": "D:\\Youtube\\prf_movie\\The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\._draft_meta_info.json"
+    },
+    {
+      "path": "The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\._Resources",
+      "bytes": 4096,
+      "mtime": 1797497066.0,
+      "reason": "macOS AppleDouble metadata sidecar",
+      "absolute_path": "D:\\Youtube\\prf_movie\\The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\._Resources"
+    },
+    {
+      "path": "The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\._Audio",
+      "bytes": 4096,
+      "mtime": 1797497058.0,
+      "reason": "macOS AppleDouble metadata sidecar",
+      "absolute_path": "D:\\Youtube\\prf_movie\\The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\._Audio"
+    },
+    {
+      "path": "The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\._Graphics",
+      "bytes": 4096,
+      "mtime": 1797497066.0,
+      "reason": "macOS AppleDouble metadata sidecar",
+      "absolute_path": "D:\\Youtube\\prf_movie\\The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\._Graphics"
+    },
+    {
+      "path": "The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\._Originals",
+      "bytes": 4096,
+      "mtime": 1797496768.0,
+      "reason": "macOS AppleDouble metadata sidecar",
+      "absolute_path": "D:\\Youtube\\prf_movie\\The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\._Originals"
+    },
+    {
+      "path": "The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\._Video",
+      "bytes": 4096,
+      "mtime": 1797496700.0,
+      "reason": "macOS AppleDouble metadata sidecar",
+      "absolute_path": "D:\\Youtube\\prf_movie\\The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\._Video"
+    },
+    {
+      "path": "The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Audio\\._Film-Ambience.wav",
+      "bytes": 4096,
+      "mtime": 1797496868.0,
+      "reason": "macOS AppleDouble metadata sidecar",
+      "absolute_path": "D:\\Youtube\\prf_movie\\The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Audio\\._Film-Ambience.wav"
+    },
+    {
+      "path": "The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Audio\\._Film-Dialogue.wav",
+      "bytes": 4096,
+      "mtime": 1797496968.0,
+      "reason": "macOS AppleDouble metadata sidecar",
+      "absolute_path": "D:\\Youtube\\prf_movie\\The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Audio\\._Film-Dialogue.wav"
+    },
+    {
+      "path": "The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Audio\\._Narration.wav",
+      "bytes": 4096,
+      "mtime": 1797497058.0,
+      "reason": "macOS AppleDouble metadata sidecar",
+      "absolute_path": "D:\\Youtube\\prf_movie\\The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Audio\\._Narration.wav"
+    },
+    {
+      "path": "The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Graphics\\._black.png",
+      "bytes": 4096,
+      "mtime": 1797497064.0,
+      "reason": "macOS AppleDouble metadata sidecar",
+      "absolute_path": "D:\\Youtube\\prf_movie\\The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Graphics\\._black.png"
+    },
+    {
+      "path": "The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Graphics\\._cutaway-609.png",
+      "bytes": 4096,
+      "mtime": 1797497064.0,
+      "reason": "macOS AppleDouble metadata sidecar",
+      "absolute_path": "D:\\Youtube\\prf_movie\\The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Graphics\\._cutaway-609.png"
+    },
+    {
+      "path": "The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Graphics\\._cutaway-610.png",
+      "bytes": 4096,
+      "mtime": 1797497060.0,
+      "reason": "macOS AppleDouble metadata sidecar",
+      "absolute_path": "D:\\Youtube\\prf_movie\\The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Graphics\\._cutaway-610.png"
+    },
+    {
+      "path": "The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Graphics\\._cutaway-612.png",
+      "bytes": 4096,
+      "mtime": 1797497064.0,
+      "reason": "macOS AppleDouble metadata sidecar",
+      "absolute_path": "D:\\Youtube\\prf_movie\\The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Graphics\\._cutaway-612.png"
+    },
+    {
+      "path": "The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Graphics\\._cutaway-615.png",
+      "bytes": 4096,
+      "mtime": 1797497064.0,
+      "reason": "macOS AppleDouble metadata sidecar",
+      "absolute_path": "D:\\Youtube\\prf_movie\\The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Graphics\\._cutaway-615.png"
+    },
+    {
+      "path": "The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Graphics\\._graphic-146.png",
+      "bytes": 4096,
+      "mtime": 1797497066.0,
+      "reason": "macOS AppleDouble metadata sidecar",
+      "absolute_path": "D:\\Youtube\\prf_movie\\The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Graphics\\._graphic-146.png"
+    },
+    {
+      "path": "The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Graphics\\._graphic-148.png",
+      "bytes": 4096,
+      "mtime": 1797497058.0,
+      "reason": "macOS AppleDouble metadata sidecar",
+      "absolute_path": "D:\\Youtube\\prf_movie\\The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Graphics\\._graphic-148.png"
+    },
+    {
+      "path": "The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Graphics\\._graphic-263.png",
+      "bytes": 4096,
+      "mtime": 1797497064.0,
+      "reason": "macOS AppleDouble metadata sidecar",
+      "absolute_path": "D:\\Youtube\\prf_movie\\The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Graphics\\._graphic-263.png"
+    },
+    {
+      "path": "The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Graphics\\._graphic-265.png",
+      "bytes": 4096,
+      "mtime": 1797497064.0,
+      "reason": "macOS AppleDouble metadata sidecar",
+      "absolute_path": "D:\\Youtube\\prf_movie\\The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Graphics\\._graphic-265.png"
+    },
+    {
+      "path": "The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Graphics\\._graphic-424.png",
+      "bytes": 4096,
+      "mtime": 1797497066.0,
+      "reason": "macOS AppleDouble metadata sidecar",
+      "absolute_path": "D:\\Youtube\\prf_movie\\The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Graphics\\._graphic-424.png"
+    },
+    {
+      "path": "The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Graphics\\._graphic-426.png",
+      "bytes": 4096,
+      "mtime": 1797497066.0,
+      "reason": "macOS AppleDouble metadata sidecar",
+      "absolute_path": "D:\\Youtube\\prf_movie\\The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Graphics\\._graphic-426.png"
+    },
+    {
+      "path": "The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Graphics\\._graphic-428.png",
+      "bytes": 4096,
+      "mtime": 1797497060.0,
+      "reason": "macOS AppleDouble metadata sidecar",
+      "absolute_path": "D:\\Youtube\\prf_movie\\The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Graphics\\._graphic-428.png"
+    },
+    {
+      "path": "The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Graphics\\._graphic-430.png",
+      "bytes": 4096,
+      "mtime": 1797497066.0,
+      "reason": "macOS AppleDouble metadata sidecar",
+      "absolute_path": "D:\\Youtube\\prf_movie\\The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Graphics\\._graphic-430.png"
+    },
+    {
+      "path": "The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Graphics\\._graphic-848.png",
+      "bytes": 4096,
+      "mtime": 1797497064.0,
+      "reason": "macOS AppleDouble metadata sidecar",
+      "absolute_path": "D:\\Youtube\\prf_movie\\The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Graphics\\._graphic-848.png"
+    },
+    {
+      "path": "The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Graphics\\._held-frame-654.png",
+      "bytes": 4096,
+      "mtime": 1797497064.0,
+      "reason": "macOS AppleDouble metadata sidecar",
+      "absolute_path": "D:\\Youtube\\prf_movie\\The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Graphics\\._held-frame-654.png"
+    },
+    {
+      "path": "The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Originals\\._Aldi Taher - KPU Portrait.jpg",
+      "bytes": 4096,
+      "mtime": 1797496734.0,
+      "reason": "macOS AppleDouble metadata sidecar",
+      "absolute_path": "D:\\Youtube\\prf_movie\\The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Originals\\._Aldi Taher - KPU Portrait.jpg"
+    },
+    {
+      "path": "The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Originals\\._Bahlil Lahadalia - Indonesia Naik Kelas.jpg",
+      "bytes": 4096,
+      "mtime": 1797496752.0,
+      "reason": "macOS AppleDouble metadata sidecar",
+      "absolute_path": "D:\\Youtube\\prf_movie\\The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Originals\\._Bahlil Lahadalia - Indonesia Naik Kelas.jpg"
+    },
+    {
+      "path": "The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Originals\\._Prabowo Subianto - Presidential Oath.jpg",
+      "bytes": 4096,
+      "mtime": 1797496764.0,
+      "reason": "macOS AppleDouble metadata sidecar",
+      "absolute_path": "D:\\Youtube\\prf_movie\\The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Originals\\._Prabowo Subianto - Presidential Oath.jpg"
+    },
+    {
+      "path": "The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Originals\\._Raffi Ahmad - LPS Financial Festival.jpg",
+      "bytes": 4096,
+      "mtime": 1797496700.0,
+      "reason": "macOS AppleDouble metadata sidecar",
+      "absolute_path": "D:\\Youtube\\prf_movie\\The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Originals\\._Raffi Ahmad - LPS Financial Festival.jpg"
+    },
+    {
+      "path": "The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Originals\\._VO OPENING.wav",
+      "bytes": 4096,
+      "mtime": 1797496758.0,
+      "reason": "macOS AppleDouble metadata sidecar",
+      "absolute_path": "D:\\Youtube\\prf_movie\\The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Originals\\._VO OPENING.wav"
+    },
+    {
+      "path": "The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Originals\\._VO PART 1.wav",
+      "bytes": 4096,
+      "mtime": 1797496704.0,
+      "reason": "macOS AppleDouble metadata sidecar",
+      "absolute_path": "D:\\Youtube\\prf_movie\\The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Originals\\._VO PART 1.wav"
+    },
+    {
+      "path": "The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Originals\\._VO PART 2.wav",
+      "bytes": 4096,
+      "mtime": 1797496720.0,
+      "reason": "macOS AppleDouble metadata sidecar",
+      "absolute_path": "D:\\Youtube\\prf_movie\\The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Originals\\._VO PART 2.wav"
+    },
+    {
+      "path": "The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Originals\\._VO PART 3.wav",
+      "bytes": 4096,
+      "mtime": 1797496708.0,
+      "reason": "macOS AppleDouble metadata sidecar",
+      "absolute_path": "D:\\Youtube\\prf_movie\\The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Originals\\._VO PART 3.wav"
+    },
+    {
+      "path": "The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Originals\\._VO PART 4.wav",
+      "bytes": 4096,
+      "mtime": 1797496748.0,
+      "reason": "macOS AppleDouble metadata sidecar",
+      "absolute_path": "D:\\Youtube\\prf_movie\\The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Originals\\._VO PART 4.wav"
+    },
+    {
+      "path": "The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Originals\\._VO PART 5.wav",
+      "bytes": 4096,
+      "mtime": 1797496742.0,
+      "reason": "macOS AppleDouble metadata sidecar",
+      "absolute_path": "D:\\Youtube\\prf_movie\\The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Originals\\._VO PART 5.wav"
+    },
+    {
+      "path": "The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Originals\\._VO PART 6.wav",
+      "bytes": 4096,
+      "mtime": 1797496724.0,
+      "reason": "macOS AppleDouble metadata sidecar",
+      "absolute_path": "D:\\Youtube\\prf_movie\\The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Originals\\._VO PART 6.wav"
+    },
+    {
+      "path": "The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Originals\\._VO PART 7.wav",
+      "bytes": 4096,
+      "mtime": 1797496732.0,
+      "reason": "macOS AppleDouble metadata sidecar",
+      "absolute_path": "D:\\Youtube\\prf_movie\\The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Originals\\._VO PART 7.wav"
+    },
+    {
+      "path": "The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Originals\\._VO PART 8.wav",
+      "bytes": 4096,
+      "mtime": 1797496762.0,
+      "reason": "macOS AppleDouble metadata sidecar",
+      "absolute_path": "D:\\Youtube\\prf_movie\\The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Originals\\._VO PART 8.wav"
+    },
+    {
+      "path": "The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Video\\._dissolve-299.mov",
+      "bytes": 4096,
+      "mtime": 1797496270.0,
+      "reason": "macOS AppleDouble metadata sidecar",
+      "absolute_path": "D:\\Youtube\\prf_movie\\The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Video\\._dissolve-299.mov"
+    },
+    {
+      "path": "The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Video\\._dissolve-300.mov",
+      "bytes": 4096,
+      "mtime": 1797496268.0,
+      "reason": "macOS AppleDouble metadata sidecar",
+      "absolute_path": "D:\\Youtube\\prf_movie\\The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Video\\._dissolve-300.mov"
+    },
+    {
+      "path": "The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Video\\._dissolve-304.mov",
+      "bytes": 4096,
+      "mtime": 1797496270.0,
+      "reason": "macOS AppleDouble metadata sidecar",
+      "absolute_path": "D:\\Youtube\\prf_movie\\The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Video\\._dissolve-304.mov"
+    },
+    {
+      "path": "The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Video\\._dissolve-305.mov",
+      "bytes": 4096,
+      "mtime": 1797496270.0,
+      "reason": "macOS AppleDouble metadata sidecar",
+      "absolute_path": "D:\\Youtube\\prf_movie\\The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Video\\._dissolve-305.mov"
+    },
+    {
+      "path": "The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Video\\._dissolve-432.mov",
+      "bytes": 4096,
+      "mtime": 1797496266.0,
+      "reason": "macOS AppleDouble metadata sidecar",
+      "absolute_path": "D:\\Youtube\\prf_movie\\The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Video\\._dissolve-432.mov"
+    },
+    {
+      "path": "The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Video\\._dissolve-526.mov",
+      "bytes": 4096,
+      "mtime": 1797496266.0,
+      "reason": "macOS AppleDouble metadata sidecar",
+      "absolute_path": "D:\\Youtube\\prf_movie\\The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Video\\._dissolve-526.mov"
+    },
+    {
+      "path": "The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Video\\._movie.mp4",
+      "bytes": 4096,
+      "mtime": 1797496698.0,
+      "reason": "macOS AppleDouble metadata sidecar",
+      "absolute_path": "D:\\Youtube\\prf_movie\\The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Video\\._movie.mp4"
+    },
+    {
+      "path": "The_Sacrifice_Game\\Movie\\._Aldi Taher - KPU Portrait.jpg",
+      "bytes": 4096,
+      "mtime": 1797495828.0,
+      "reason": "macOS AppleDouble metadata sidecar",
+      "absolute_path": "D:\\Youtube\\prf_movie\\The_Sacrifice_Game\\Movie\\._Aldi Taher - KPU Portrait.jpg"
+    },
+    {
+      "path": "The_Sacrifice_Game\\Movie\\._Bahlil Lahadalia - Indonesia Naik Kelas.jpg",
+      "bytes": 4096,
+      "mtime": 1797495828.0,
+      "reason": "macOS AppleDouble metadata sidecar",
+      "absolute_path": "D:\\Youtube\\prf_movie\\The_Sacrifice_Game\\Movie\\._Bahlil Lahadalia - Indonesia Naik Kelas.jpg"
+    },
+    {
+      "path": "The_Sacrifice_Game\\Movie\\._id.srt",
+      "bytes": 4096,
+      "mtime": 1797495828.0,
+      "reason": "macOS AppleDouble metadata sidecar",
+      "absolute_path": "D:\\Youtube\\prf_movie\\The_Sacrifice_Game\\Movie\\._id.srt"
+    },
+    {
+      "path": "The_Sacrifice_Game\\Movie\\._movie.mp4",
+      "bytes": 4096,
+      "mtime": 1797496262.0,
+      "reason": "macOS AppleDouble metadata sidecar",
+      "absolute_path": "D:\\Youtube\\prf_movie\\The_Sacrifice_Game\\Movie\\._movie.mp4"
+    },
+    {
+      "path": "The_Sacrifice_Game\\Movie\\._Prabowo Subianto - Presidential Oath.jpg",
+      "bytes": 4096,
+      "mtime": 1797495828.0,
+      "reason": "macOS AppleDouble metadata sidecar",
+      "absolute_path": "D:\\Youtube\\prf_movie\\The_Sacrifice_Game\\Movie\\._Prabowo Subianto - Presidential Oath.jpg"
+    },
+    {
+      "path": "The_Sacrifice_Game\\Movie\\._Raffi Ahmad - LPS Financial Festival.jpg",
+      "bytes": 4096,
+      "mtime": 1797495828.0,
+      "reason": "macOS AppleDouble metadata sidecar",
+      "absolute_path": "D:\\Youtube\\prf_movie\\The_Sacrifice_Game\\Movie\\._Raffi Ahmad - LPS Financial Festival.jpg"
+    },
+    {
+      "path": "The_Sacrifice_Game\\Script\\._THE SACRIFICE GAME SKRIP NARASI.docx",
+      "bytes": 4096,
+      "mtime": 1797496262.0,
+      "reason": "macOS AppleDouble metadata sidecar",
+      "absolute_path": "D:\\Youtube\\prf_movie\\The_Sacrifice_Game\\Script\\._THE SACRIFICE GAME SKRIP NARASI.docx"
+    },
+    {
+      "path": "The_Sacrifice_Game\\Script\\._THE SACRIFICE GAME SKRIP NARASI.md",
+      "bytes": 4096,
+      "mtime": 1797496262.0,
+      "reason": "macOS AppleDouble metadata sidecar",
+      "absolute_path": "D:\\Youtube\\prf_movie\\The_Sacrifice_Game\\Script\\._THE SACRIFICE GAME SKRIP NARASI.md"
+    },
+    {
+      "path": "The_Sacrifice_Game\\Voice-Over\\.DS_Store",
+      "bytes": 8196,
+      "mtime": 1797187136.0,
+      "reason": "macOS Finder directory cache",
+      "absolute_path": "D:\\Youtube\\prf_movie\\The_Sacrifice_Game\\Voice-Over\\.DS_Store"
+    },
+    {
+      "path": "The_Sacrifice_Game\\Voice-Over\\._.DS_Store",
+      "bytes": 4096,
+      "mtime": 1797495766.0,
+      "reason": "macOS AppleDouble metadata sidecar",
+      "absolute_path": "D:\\Youtube\\prf_movie\\The_Sacrifice_Game\\Voice-Over\\._.DS_Store"
+    },
+    {
+      "path": "The_Sacrifice_Game\\Voice-Over\\._Final",
+      "bytes": 4096,
+      "mtime": 1797495824.0,
+      "reason": "macOS AppleDouble metadata sidecar",
+      "absolute_path": "D:\\Youtube\\prf_movie\\The_Sacrifice_Game\\Voice-Over\\._Final"
+    },
+    {
+      "path": "The_Sacrifice_Game\\Voice-Over\\._Raw",
+      "bytes": 4096,
+      "mtime": 1797495828.0,
+      "reason": "macOS AppleDouble metadata sidecar",
+      "absolute_path": "D:\\Youtube\\prf_movie\\The_Sacrifice_Game\\Voice-Over\\._Raw"
+    },
+    {
+      "path": "The_Sacrifice_Game\\Voice-Over\\._The Sacrifice Game - Voice-Over.scraft",
+      "bytes": 4096,
+      "mtime": 1797495766.0,
+      "reason": "macOS AppleDouble metadata sidecar",
+      "absolute_path": "D:\\Youtube\\prf_movie\\The_Sacrifice_Game\\Voice-Over\\._The Sacrifice Game - Voice-Over.scraft"
+    },
+    {
+      "path": "The_Sacrifice_Game\\Voice-Over\\._VOICE_OVER_WORKFLOW.md",
+      "bytes": 4096,
+      "mtime": 1797495766.0,
+      "reason": "macOS AppleDouble metadata sidecar",
+      "absolute_path": "D:\\Youtube\\prf_movie\\The_Sacrifice_Game\\Voice-Over\\._VOICE_OVER_WORKFLOW.md"
+    },
+    {
+      "path": "The_Sacrifice_Game\\Voice-Over\\Final\\._VO OPENING.wav",
+      "bytes": 4096,
+      "mtime": 1797495818.0,
+      "reason": "macOS AppleDouble metadata sidecar",
+      "absolute_path": "D:\\Youtube\\prf_movie\\The_Sacrifice_Game\\Voice-Over\\Final\\._VO OPENING.wav"
+    },
+    {
+      "path": "The_Sacrifice_Game\\Voice-Over\\Final\\._VO PART 1.wav",
+      "bytes": 4096,
+      "mtime": 1797495770.0,
+      "reason": "macOS AppleDouble metadata sidecar",
+      "absolute_path": "D:\\Youtube\\prf_movie\\The_Sacrifice_Game\\Voice-Over\\Final\\._VO PART 1.wav"
+    },
+    {
+      "path": "The_Sacrifice_Game\\Voice-Over\\Final\\._VO PART 2.wav",
+      "bytes": 4096,
+      "mtime": 1797495790.0,
+      "reason": "macOS AppleDouble metadata sidecar",
+      "absolute_path": "D:\\Youtube\\prf_movie\\The_Sacrifice_Game\\Voice-Over\\Final\\._VO PART 2.wav"
+    },
+    {
+      "path": "The_Sacrifice_Game\\Voice-Over\\Final\\._VO PART 3.wav",
+      "bytes": 4096,
+      "mtime": 1797495782.0,
+      "reason": "macOS AppleDouble metadata sidecar",
+      "absolute_path": "D:\\Youtube\\prf_movie\\The_Sacrifice_Game\\Voice-Over\\Final\\._VO PART 3.wav"
+    },
+    {
+      "path": "The_Sacrifice_Game\\Voice-Over\\Final\\._VO PART 4.wav",
+      "bytes": 4096,
+      "mtime": 1797495816.0,
+      "reason": "macOS AppleDouble metadata sidecar",
+      "absolute_path": "D:\\Youtube\\prf_movie\\The_Sacrifice_Game\\Voice-Over\\Final\\._VO PART 4.wav"
+    },
+    {
+      "path": "The_Sacrifice_Game\\Voice-Over\\Final\\._VO PART 5.wav",
+      "bytes": 4096,
+      "mtime": 1797495812.0,
+      "reason": "macOS AppleDouble metadata sidecar",
+      "absolute_path": "D:\\Youtube\\prf_movie\\The_Sacrifice_Game\\Voice-Over\\Final\\._VO PART 5.wav"
+    },
+    {
+      "path": "The_Sacrifice_Game\\Voice-Over\\Final\\._VO PART 6.wav",
+      "bytes": 4096,
+      "mtime": 1797495794.0,
+      "reason": "macOS AppleDouble metadata sidecar",
+      "absolute_path": "D:\\Youtube\\prf_movie\\The_Sacrifice_Game\\Voice-Over\\Final\\._VO PART 6.wav"
+    },
+    {
+      "path": "The_Sacrifice_Game\\Voice-Over\\Final\\._VO PART 7.wav",
+      "bytes": 4096,
+      "mtime": 1797495800.0,
+      "reason": "macOS AppleDouble metadata sidecar",
+      "absolute_path": "D:\\Youtube\\prf_movie\\The_Sacrifice_Game\\Voice-Over\\Final\\._VO PART 7.wav"
+    },
+    {
+      "path": "The_Sacrifice_Game\\Voice-Over\\Final\\._VO PART 8.wav",
+      "bytes": 4096,
+      "mtime": 1797495824.0,
+      "reason": "macOS AppleDouble metadata sidecar",
+      "absolute_path": "D:\\Youtube\\prf_movie\\The_Sacrifice_Game\\Voice-Over\\Final\\._VO PART 8.wav"
+    },
+    {
+      "path": "The_Sacrifice_Game\\Voice-Over\\Raw\\._VO OPENING.m4a",
+      "bytes": 4096,
+      "mtime": 1797495828.0,
+      "reason": "macOS AppleDouble metadata sidecar",
+      "absolute_path": "D:\\Youtube\\prf_movie\\The_Sacrifice_Game\\Voice-Over\\Raw\\._VO OPENING.m4a"
+    },
+    {
+      "path": "The_Sacrifice_Game\\Voice-Over\\Raw\\._VO PART 1.m4a",
+      "bytes": 4096,
+      "mtime": 1797495826.0,
+      "reason": "macOS AppleDouble metadata sidecar",
+      "absolute_path": "D:\\Youtube\\prf_movie\\The_Sacrifice_Game\\Voice-Over\\Raw\\._VO PART 1.m4a"
+    },
+    {
+      "path": "The_Sacrifice_Game\\Voice-Over\\Raw\\._VO PART 2.m4a",
+      "bytes": 4096,
+      "mtime": 1797495826.0,
+      "reason": "macOS AppleDouble metadata sidecar",
+      "absolute_path": "D:\\Youtube\\prf_movie\\The_Sacrifice_Game\\Voice-Over\\Raw\\._VO PART 2.m4a"
+    },
+    {
+      "path": "The_Sacrifice_Game\\Voice-Over\\Raw\\._VO PART 3.m4a",
+      "bytes": 4096,
+      "mtime": 1797495826.0,
+      "reason": "macOS AppleDouble metadata sidecar",
+      "absolute_path": "D:\\Youtube\\prf_movie\\The_Sacrifice_Game\\Voice-Over\\Raw\\._VO PART 3.m4a"
+    },
+    {
+      "path": "The_Sacrifice_Game\\Voice-Over\\Raw\\._VO PART 4.m4a",
+      "bytes": 4096,
+      "mtime": 1797495824.0,
+      "reason": "macOS AppleDouble metadata sidecar",
+      "absolute_path": "D:\\Youtube\\prf_movie\\The_Sacrifice_Game\\Voice-Over\\Raw\\._VO PART 4.m4a"
+    },
+    {
+      "path": "The_Sacrifice_Game\\Voice-Over\\Raw\\._VO PART 5.m4a",
+      "bytes": 4096,
+      "mtime": 1797495826.0,
+      "reason": "macOS AppleDouble metadata sidecar",
+      "absolute_path": "D:\\Youtube\\prf_movie\\The_Sacrifice_Game\\Voice-Over\\Raw\\._VO PART 5.m4a"
+    },
+    {
+      "path": "The_Sacrifice_Game\\Voice-Over\\Raw\\._VO PART 6.m4a",
+      "bytes": 4096,
+      "mtime": 1797495824.0,
+      "reason": "macOS AppleDouble metadata sidecar",
+      "absolute_path": "D:\\Youtube\\prf_movie\\The_Sacrifice_Game\\Voice-Over\\Raw\\._VO PART 6.m4a"
+    },
+    {
+      "path": "The_Sacrifice_Game\\Voice-Over\\Raw\\._VO PART 7.m4a",
+      "bytes": 4096,
+      "mtime": 1797495824.0,
+      "reason": "macOS AppleDouble metadata sidecar",
+      "absolute_path": "D:\\Youtube\\prf_movie\\The_Sacrifice_Game\\Voice-Over\\Raw\\._VO PART 7.m4a"
+    },
+    {
+      "path": "The_Sacrifice_Game\\Voice-Over\\Raw\\._VO PART 8.m4a",
+      "bytes": 4096,
+      "mtime": 1797495828.0,
+      "reason": "macOS AppleDouble metadata sidecar",
+      "absolute_path": "D:\\Youtube\\prf_movie\\The_Sacrifice_Game\\Voice-Over\\Raw\\._VO PART 8.m4a"
+    }
+  ],
+  "protected_files": [
+    {
+      "path": "AGENTS.md",
+      "bytes": 2357,
+      "mtime": 1797642599.5122607
+    },
+    {
+      "path": "package.json",
+      "bytes": 409,
+      "mtime": 1797164416.0
+    },
+    {
+      "path": ".codex\\._config.toml",
+      "bytes": 4096,
+      "mtime": 1797495616.0
+    },
+    {
+      "path": ".codex\\config.toml",
+      "bytes": 462,
+      "mtime": 1797500045.0108948
+    },
+    {
+      "path": "Breeder_2026\\.Breeder 2026.fcproj.lock",
+      "bytes": 0,
+      "mtime": 1797510830.2428477
+    },
+    {
+      "path": "Breeder_2026\\Breeder 2026.fcproj",
+      "bytes": 643340,
+      "mtime": 1797576811.0750525,
+      "sha256": "e2da4e799b67fcc5df28a5072a5484d15f2da7cf80929d24b93e362ccbb905ed"
+    },
+    {
+      "path": "Breeder_2026\\FILM_RECAP_WORKFLOW.md",
+      "bytes": 443,
+      "mtime": 1797642041.4489977
+    },
+    {
+      "path": "Breeder_2026\\WORK_LOG.md",
+      "bytes": 69334,
+      "mtime": 1797581248.1076245
+    },
+    {
+      "path": "Breeder_2026\\Auto-Save\\Breeder 2026-2026-12-18_01-06-19-1797530779.fcproj",
+      "bytes": 444783,
+      "mtime": 1797530779.9649048,
+      "sha256": "060c0e7f9a5f90c31295d6759a0a23e4453038144c1892a43b18e5e5c564a452"
+    },
+    {
+      "path": "Breeder_2026\\Auto-Save\\Breeder 2026-2026-12-18_01-11-19-1797531079.fcproj",
+      "bytes": 444993,
+      "mtime": 1797531079.9723675,
+      "sha256": "36a292af950df98aa4b7be25b869422640eadd9ac5fd6c3562a47538df038375"
+    },
+    {
+      "path": "Breeder_2026\\Final\\Breeder 2026 - Full HD 1080p High Bitrate.mp4",
+      "bytes": 5839934646,
+      "mtime": 1797580685.784205
+    },
+    {
+      "path": "Breeder_2026\\Final\\Breeder 2026 - Full HD 1080p.mp4",
+      "bytes": 1003779623,
+      "mtime": 1797575077.219246
+    },
+    {
+      "path": "Breeder_2026\\Final\\Breeder 2026 - Full.mp4",
+      "bytes": 1784576742,
+      "mtime": 1797563722.7828467
+    },
+    {
+      "path": "Breeder_2026\\Final\\Breeder 2026 - Thumbnail.jpg",
+      "bytes": 181138,
+      "mtime": 1797567883.8322086
+    },
+    {
+      "path": "Breeder_2026\\Final\\Thumbnail Breeder - Lebih Cerah.jpg",
+      "bytes": 134296,
+      "mtime": 1797569884.6764922
+    },
+    {
+      "path": "Breeder_2026\\Final\\Thumbnail Breeder - Siluet Hitam.jpg",
+      "bytes": 87777,
+      "mtime": 1797570614.1756375
+    },
+    {
+      "path": "Breeder_2026\\Final\\Thumbnail Breeder - Tanpa Teks.jpg",
+      "bytes": 102799,
+      "mtime": 1797570514.3635685
+    },
+    {
+      "path": "Breeder_2026\\Images\\Closing\\dadan.jpg",
+      "bytes": 231858,
+      "mtime": 1797540172.9695635
+    },
+    {
+      "path": "Breeder_2026\\Images\\Closing\\harvey.jpg",
+      "bytes": 57272,
+      "mtime": 1797540172.3755636
+    },
+    {
+      "path": "Breeder_2026\\Images\\Closing\\malang-alternate.jpg",
+      "bytes": 33334,
+      "mtime": 1797540197.9459276
+    },
+    {
+      "path": "Breeder_2026\\Images\\Closing\\malang.jpg",
+      "bytes": 315173,
+      "mtime": 1797540197.4708338
+    },
+    {
+      "path": "Breeder_2026\\Images\\Closing\\rafael.jpg",
+      "bytes": 112273,
+      "mtime": 1797540171.6091375
+    },
+    {
+      "path": "Breeder_2026\\Images\\Thumbnail\\Breeder 2026 - Thumbnail.png",
+      "bytes": 1885474,
+      "mtime": 1797567859.5769582
+    },
+    {
+      "path": "Breeder_2026\\Images\\Thumbnail\\EXPOSURE_EDIT_PROMPT.md",
+      "bytes": 1676,
+      "mtime": 1797569886.6691878
+    },
+    {
+      "path": "Breeder_2026\\Images\\Thumbnail\\NO_TEXT_PROMPT.md",
+      "bytes": 1226,
+      "mtime": 1797570515.0483677
+    },
+    {
+      "path": "Breeder_2026\\Images\\Thumbnail\\Nursery-reference.png",
+      "bytes": 896204,
+      "mtime": 1797567789.1559308
+    },
+    {
+      "path": "Breeder_2026\\Images\\Thumbnail\\Patti-reference.png",
+      "bytes": 583259,
+      "mtime": 1797567790.1341472
+    },
+    {
+      "path": "Breeder_2026\\Images\\Thumbnail\\SILHOUETTE_PROMPT.md",
+      "bytes": 1655,
+      "mtime": 1797570614.8738809
+    },
+    {
+      "path": "Breeder_2026\\Images\\Thumbnail\\Thumbnail Pengguna - Cerah.png",
+      "bytes": 1775784,
+      "mtime": 1797569861.4997227
+    },
+    {
+      "path": "Breeder_2026\\Images\\Thumbnail\\Thumbnail Siluet Hitam - Cerah.png",
+      "bytes": 1569321,
+      "mtime": 1797570595.883997
+    },
+    {
+      "path": "Breeder_2026\\Images\\Thumbnail\\Thumbnail Tanpa Teks.png",
+      "bytes": 1660673,
+      "mtime": 1797570494.7534945
+    },
+    {
+      "path": "Breeder_2026\\Images\\Thumbnail\\THUMBNAIL_PROMPT.md",
+      "bytes": 2319,
+      "mtime": 1797567885.1783822
+    },
+    {
+      "path": "Breeder_2026\\Movie\\Anak Anjing - Asusila.jpg",
+      "bytes": 64062,
+      "mtime": 1797518166.7170143
+    },
+    {
+      "path": "Breeder_2026\\Movie\\Breeder.2026.1080p.WEBRip.x264.AAC5.1-[YTS.GG - YTS.BZ].mp4",
+      "bytes": 1949204070,
+      "mtime": 1796895730.584061
+    },
+    {
+      "path": "Breeder_2026\\Movie\\Breeder.2026.1080p.WEBRip.x264.AAC5.1-[YTS.GG - YTS.BZ].srt",
+      "bytes": 81564,
+      "mtime": 1796895208.568913
+    },
+    {
+      "path": "Breeder_2026\\Movie\\DramatisStake Out - Alex Jones _ Xander Jones.mp3",
+      "bytes": 7354029,
+      "mtime": 1771126469.0435326
+    },
+    {
+      "path": "Breeder_2026\\Movie\\Gaan heavy brass sound crisis SOS (830925).m4a",
+      "bytes": 96120,
+      "mtime": 1790339181.6757126
+    },
+    {
+      "path": "Breeder_2026\\Script\\BREEDER 2026 - Alur cerita film Skrip.docx",
+      "bytes": 25175,
+      "mtime": 1797477350.7816613
+    },
+    {
+      "path": "Breeder_2026\\Script\\BREEDER 2026 - Alur cerita film Skrip.md",
+      "bytes": 22557,
+      "mtime": 1797498630.01534
+    },
+    {
+      "path": "Breeder_2026\\Script\\CLOSING_EDIT_PLAN.md",
+      "bytes": 2149,
+      "mtime": 1797539632.6897044
+    },
+    {
+      "path": "Breeder_2026\\Script\\CLOSING_PHOTO_INSERTS.md",
+      "bytes": 1570,
+      "mtime": 1797540450.6696136
+    },
+    {
+      "path": "Breeder_2026\\Script\\FINAL_1080_EXPORT_REPORT.json",
+      "bytes": 2758,
+      "mtime": 1797575256.3101034
+    },
+    {
+      "path": "Breeder_2026\\Script\\FINAL_1080_EXPORT_REPORT.md",
+      "bytes": 1475,
+      "mtime": 1797575257.894395
+    },
+    {
+      "path": "Breeder_2026\\Script\\FINAL_EXPORT_REPORT.json",
+      "bytes": 2227,
+      "mtime": 1797563889.5591476
+    },
+    {
+      "path": "Breeder_2026\\Script\\FINAL_EXPORT_REPORT.md",
+      "bytes": 1523,
+      "mtime": 1797563889.5591476
+    },
+    {
+      "path": "Breeder_2026\\Script\\FINAL_HIGH_BITRATE_EXPORT_REPORT.json",
+      "bytes": 3325,
+      "mtime": 1797581248.0593848
+    },
+    {
+      "path": "Breeder_2026\\Script\\FINAL_HIGH_BITRATE_EXPORT_REPORT.md",
+      "bytes": 1876,
+      "mtime": 1797581248.0692956
+    },
+    {
+      "path": "Breeder_2026\\Script\\HIGH_BITRATE_EXPORT_STATUS.md",
+      "bytes": 239,
+      "mtime": 1797581248.0851996
+    },
+    {
+      "path": "Breeder_2026\\Script\\HOOK_EDIT_PLAN.md",
+      "bytes": 4284,
+      "mtime": 1797512319.1299605
+    },
+    {
+      "path": "Breeder_2026\\Script\\MAIN_ASSEMBLY.md",
+      "bytes": 2041,
+      "mtime": 1797541412.540807
+    },
+    {
+      "path": "Breeder_2026\\Script\\MAIN_CLOSING_MUSIC.md",
+      "bytes": 1420,
+      "mtime": 1797541412.5378833
+    },
+    {
+      "path": "Breeder_2026\\Script\\OPENING_EDIT_PLAN.md",
+      "bytes": 2547,
+      "mtime": 1797512319.158953
+    },
+    {
+      "path": "Breeder_2026\\Script\\OPENING_MUSIC_PLAN.md",
+      "bytes": 1820,
+      "mtime": 1797514017.3933325
+    },
+    {
+      "path": "Breeder_2026\\Script\\PART_1_EDIT_PLAN.md",
+      "bytes": 6381,
+      "mtime": 1797515152.0490139
+    },
+    {
+      "path": "Breeder_2026\\Script\\PART_2_EDIT_PLAN.md",
+      "bytes": 9985,
+      "mtime": 1797516522.4189289
+    },
+    {
+      "path": "Breeder_2026\\Script\\PART_3_EDIT_PLAN.md",
+      "bytes": 11816,
+      "mtime": 1797518742.393056
+    },
+    {
+      "path": "Breeder_2026\\Script\\PART_4_EDIT_PLAN.md",
+      "bytes": 9136,
+      "mtime": 1797519794.500289
+    },
+    {
+      "path": "Breeder_2026\\Script\\PART_5_EDIT_PLAN.md",
+      "bytes": 9176,
+      "mtime": 1797521821.7529385
+    },
+    {
+      "path": "Breeder_2026\\Script\\PART_6_EDIT_PLAN.md",
+      "bytes": 15245,
+      "mtime": 1797530493.9333642
+    },
+    {
+      "path": "Breeder_2026\\Script\\PART_6_INSERT_021611.md",
+      "bytes": 4984,
+      "mtime": 1797530493.954233
+    },
+    {
+      "path": "Breeder_2026\\Script\\PART_7_EDIT_PLAN.md",
+      "bytes": 10833,
+      "mtime": 1797533429.3845665
+    },
+    {
+      "path": "Breeder_2026\\Script\\PART_8_BLACK_PAUSES_PATTI_AUDIENCE.md",
+      "bytes": 3288,
+      "mtime": 1797538582.2151632
+    },
+    {
+      "path": "Breeder_2026\\Script\\PART_8_EDIT_PLAN.md",
+      "bytes": 18610,
+      "mtime": 1797538582.212117
+    },
+    {
+      "path": "Breeder_2026\\Script\\PART_8_FREEZER_INSERT_000311.md",
+      "bytes": 3260,
+      "mtime": 1797535395.3274548
+    },
+    {
+      "path": "Breeder_2026\\Script\\PART_8_MANON_REPLACE_014100.md",
+      "bytes": 2268,
+      "mtime": 1797537761.2667825
+    },
+    {
+      "path": "Breeder_2026\\Script\\PART_8_SHOOTOUT_INSERT_011715.md",
+      "bytes": 3567,
+      "mtime": 1797537265.7429826
+    },
+    {
+      "path": "Breeder_2026\\Script\\TITLE_CARD_SOUND_PLAN.md",
+      "bytes": 1895,
+      "mtime": 1797513800.0936651
+    },
+    {
+      "path": "Breeder_2026\\Script\\YOUTUBE_AUDIO_ADJUSTMENT.md",
+      "bytes": 744,
+      "mtime": 1797581248.0814364
+    },
+    {
+      "path": "Breeder_2026\\Voice-Over\\Breeder 2026 - Voice-Over.scraft",
+      "bytes": 465702,
+      "mtime": 1797511208.5752666,
+      "sha256": "4a79e50d6315826f2d754396f3bd8c6f3e16d712099698bb9261f160696d6f18"
+    },
+    {
+      "path": "Breeder_2026\\Voice-Over\\EDIT_LOG.md",
+      "bytes": 22128,
+      "mtime": 1797510227.1223838
+    },
+    {
+      "path": "Breeder_2026\\Voice-Over\\EXPORT_REPORT.md",
+      "bytes": 8027,
+      "mtime": 1797510193.9362779
+    },
+    {
+      "path": "Breeder_2026\\Voice-Over\\VO_REVIEW.md",
+      "bytes": 34370,
+      "mtime": 1797510227.1559725
+    },
+    {
+      "path": "Breeder_2026\\Voice-Over\\WORK_LOG.md",
+      "bytes": 12995,
+      "mtime": 1797510227.0944846
+    },
+    {
+      "path": "Breeder_2026\\Voice-Over\\Audio Files\\VO BREEDER CLOSING.wav",
+      "bytes": 15104604,
+      "mtime": 1797498893.1848652
+    },
+    {
+      "path": "Breeder_2026\\Voice-Over\\Audio Files\\VO BREEDER OPENING.wav",
+      "bytes": 10071260,
+      "mtime": 1797498889.936882
+    },
+    {
+      "path": "Breeder_2026\\Voice-Over\\Audio Files\\VO BREEDER PART 1.wav",
+      "bytes": 12469788,
+      "mtime": 1797498890.0938358
+    },
+    {
+      "path": "Breeder_2026\\Voice-Over\\Audio Files\\VO BREEDER PART 2.wav",
+      "bytes": 33530472,
+      "mtime": 1797498890.4866185
+    },
+    {
+      "path": "Breeder_2026\\Voice-Over\\Audio Files\\VO BREEDER PART 3.wav",
+      "bytes": 34631656,
+      "mtime": 1797498890.8308258
+    },
+    {
+      "path": "Breeder_2026\\Voice-Over\\Audio Files\\VO BREEDER PART 4.wav",
+      "bytes": 48568088,
+      "mtime": 1797498891.270743
+    },
+    {
+      "path": "Breeder_2026\\Voice-Over\\Audio Files\\VO BREEDER PART 5.wav",
+      "bytes": 51755724,
+      "mtime": 1797498891.7522097
+    },
+    {
+      "path": "Breeder_2026\\Voice-Over\\Audio Files\\VO BREEDER PART 6.wav",
+      "bytes": 65950732,
+      "mtime": 1797498892.3296325
+    },
+    {
+      "path": "Breeder_2026\\Voice-Over\\Audio Files\\VO BREEDER PART 7.wav",
+      "bytes": 44497724,
+      "mtime": 1797498892.7444148
+    },
+    {
+      "path": "Breeder_2026\\Voice-Over\\Audio Files\\VO BREEDER PART 8.wav",
+      "bytes": 22870844,
+      "mtime": 1797498892.9964046
+    },
+    {
+      "path": "Breeder_2026\\Voice-Over\\Final\\VO CLOSING.wav",
+      "bytes": 9242842,
+      "mtime": 1797510191.4111323
+    },
+    {
+      "path": "Breeder_2026\\Voice-Over\\Final\\VO OPENING.wav",
+      "bytes": 7797842,
+      "mtime": 1797510187.0187755
+    },
+    {
+      "path": "Breeder_2026\\Voice-Over\\Final\\VO PART 1.wav",
+      "bytes": 10959758,
+      "mtime": 1797510187.2004528
+    },
+    {
+      "path": "Breeder_2026\\Voice-Over\\Final\\VO PART 2.wav",
+      "bytes": 31968714,
+      "mtime": 1797510187.568419
+    },
+    {
+      "path": "Breeder_2026\\Voice-Over\\Final\\VO PART 3.wav",
+      "bytes": 32086886,
+      "mtime": 1797510188.275854
+    },
+    {
+      "path": "Breeder_2026\\Voice-Over\\Final\\VO PART 4.wav",
+      "bytes": 31962990,
+      "mtime": 1797510188.9161339
+    },
+    {
+      "path": "Breeder_2026\\Voice-Over\\Final\\VO PART 5.wav",
+      "bytes": 29614354,
+      "mtime": 1797510189.4787664
+    },
+    {
+      "path": "Breeder_2026\\Voice-Over\\Final\\VO PART 6.wav",
+      "bytes": 33487138,
+      "mtime": 1797510190.0292144
+    },
+    {
+      "path": "Breeder_2026\\Voice-Over\\Final\\VO PART 7.wav",
+      "bytes": 30994050,
+      "mtime": 1797510190.6461205
+    },
+    {
+      "path": "Breeder_2026\\Voice-Over\\Final\\VO PART 8.wav",
+      "bytes": 17730466,
+      "mtime": 1797510191.1322966
+    },
+    {
+      "path": "Breeder_2026\\Voice-Over\\Raw\\VO BREEDER CLOSING.m4a",
+      "bytes": 961599,
+      "mtime": 1797477301.0
+    },
+    {
+      "path": "Breeder_2026\\Voice-Over\\Raw\\VO BREEDER OPENING.m4a",
+      "bytes": 642506,
+      "mtime": 1797432880.0
+    },
+    {
+      "path": "Breeder_2026\\Voice-Over\\Raw\\VO BREEDER PART 1.m4a",
+      "bytes": 794572,
+      "mtime": 1797433237.0
+    },
+    {
+      "path": "Breeder_2026\\Voice-Over\\Raw\\VO BREEDER PART 2.m4a",
+      "bytes": 2129748,
+      "mtime": 1797433839.0
+    },
+    {
+      "path": "Breeder_2026\\Voice-Over\\Raw\\VO BREEDER PART 3.m4a",
+      "bytes": 2199582,
+      "mtime": 1797434753.0
+    },
+    {
+      "path": "Breeder_2026\\Voice-Over\\Raw\\VO BREEDER PART 4.m4a",
+      "bytes": 3083164,
+      "mtime": 1797435645.0
+    },
+    {
+      "path": "Breeder_2026\\Voice-Over\\Raw\\VO BREEDER PART 5.m4a",
+      "bytes": 3285178,
+      "mtime": 1797436499.0
+    },
+    {
+      "path": "Breeder_2026\\Voice-Over\\Raw\\VO BREEDER PART 6.m4a",
+      "bytes": 4185102,
+      "mtime": 1797437290.0
+    },
+    {
+      "path": "Breeder_2026\\Voice-Over\\Raw\\VO BREEDER PART 7.m4a",
+      "bytes": 2825041,
+      "mtime": 1797476603.0
+    },
+    {
+      "path": "Breeder_2026\\Voice-Over\\Raw\\VO BREEDER PART 8.m4a",
+      "bytes": 1453988,
+      "mtime": 1797477044.0
+    },
+    {
+      "path": "Other_Mommy_2026\\Movie\\Other.Mommy.2026.1080p.WEBRip.x264.AAC5.1-[YTS.GG - YTS.BZ].mp4",
+      "bytes": 1864561201,
+      "mtime": 1797583011.5258029
+    },
+    {
+      "path": "Other_Mommy_2026\\Movie\\Other.Mommy.2026.1080p.WEBRip.x264.AAC5.1-[YTS.GG - YTS.BZ].srt",
+      "bytes": 75409,
+      "mtime": 1797582231.376549
+    },
+    {
+      "path": "Other_Mommy_2026\\Script\\OTHER MOMMY 2026 - Alur cerita film Skrip.docx",
+      "bytes": 22465,
+      "mtime": 1797609320.8574145
+    },
+    {
+      "path": "Other_Mommy_2026\\Script\\OTHER MOMMY 2026 - Alur cerita film Skrip.md",
+      "bytes": 22389,
+      "mtime": 1797583091.8842232
+    },
+    {
+      "path": "output\\banner\\assets-preview.jpg",
+      "bytes": 39888,
+      "mtime": 1797521133.3565793
+    },
+    {
+      "path": "output\\banner\\build_banner.py",
+      "bytes": 3976,
+      "mtime": 1797521178.0539627
+    },
+    {
+      "path": "output\\banner\\build_v3.py",
+      "bytes": 6746,
+      "mtime": 1797521795.2081726
+    },
+    {
+      "path": "output\\banner\\build_v4.py",
+      "bytes": 3378,
+      "mtime": 1797521921.9291077
+    },
+    {
+      "path": "output\\banner\\contact-v2.jpg",
+      "bytes": 81246,
+      "mtime": 1797521335.694396
+    },
+    {
+      "path": "output\\banner\\cutouts-preview.jpg",
+      "bytes": 63239,
+      "mtime": 1797521447.0756981
+    },
+    {
+      "path": "output\\banner\\download_assets.py",
+      "bytes": 1115,
+      "mtime": 1797521101.9353254
+    },
+    {
+      "path": "output\\banner\\fetch_v3.py",
+      "bytes": 1464,
+      "mtime": 1797521616.4218633
+    },
+    {
+      "path": "output\\banner\\more_assets.py",
+      "bytes": 1282,
+      "mtime": 1797521321.5764897
+    },
+    {
+      "path": "output\\banner\\norman-preview.jpg",
+      "bytes": 21565,
+      "mtime": 1797521677.2951672
+    },
+    {
+      "path": "output\\banner\\photocraft-command.json",
+      "bytes": 13903,
+      "mtime": 1797521192.4327476
+    },
+    {
+      "path": "output\\banner\\PRF-Movie-15-Character-PNGs.zip",
+      "bytes": 1697511,
+      "mtime": 1797521802.5222838
+    },
+    {
+      "path": "output\\banner\\PRF-Movie-Banner-2048x1152.png",
+      "bytes": 2186924,
+      "mtime": 1797521202.7372131
+    },
+    {
+      "path": "output\\banner\\PRF-Movie-Banner-v2-2048x1152.png",
+      "bytes": 2066628,
+      "mtime": 1797521486.1127005
+    },
+    {
+      "path": "output\\banner\\PRF-Movie-Banner-v2.pcraft",
+      "bytes": 6365508,
+      "mtime": 1797521486.6426911,
+      "sha256": "8db5a90db6c65fea1d7eb100f4dc0e2b0bca08798c4439fa53918f93aa2d883e"
+    },
+    {
+      "path": "output\\banner\\PRF-Movie-Banner-v3-2048x1152.png",
+      "bytes": 2115258,
+      "mtime": 1797521801.4304738
+    },
+    {
+      "path": "output\\banner\\PRF-Movie-Banner-v3.pcraft",
+      "bytes": 6718529,
+      "mtime": 1797521802.0728607,
+      "sha256": "062afb9b6fc987a8ca3150f45fcd66b9775fdc5842103d10a27e7d753f2a9fe5"
+    },
+    {
+      "path": "output\\banner\\PRF-Movie-Banner-v4-2048x1152.png",
+      "bytes": 1302356,
+      "mtime": 1797521928.3759885
+    },
+    {
+      "path": "output\\banner\\PRF-Movie-Banner-v4.pcraft",
+      "bytes": 3364585,
+      "mtime": 1797521928.7012384,
+      "sha256": "a374467417295ee86b67abb01fe956166684053b01f0b6e17ccf39abd8854f8b"
+    },
+    {
+      "path": "output\\banner\\PRF-Movie-Banner.pcraft",
+      "bytes": 7886575,
+      "mtime": 1797521203.3667371,
+      "sha256": "0355735473ef93f3e037c0adb1f1df6de38906f064816a492d78a7a48e867227"
+    },
+    {
+      "path": "output\\banner\\PRF-Movie-Character-PNGs.zip",
+      "bytes": 819512,
+      "mtime": 1797521486.880844
+    },
+    {
+      "path": "output\\banner\\PRF-Movie-v4-Desktop-Preview.png",
+      "bytes": 818067,
+      "mtime": 1797521928.9674773
+    },
+    {
+      "path": "output\\banner\\PRF-Movie-v4-Mobile-Preview.png",
+      "bytes": 549384,
+      "mtime": 1797521929.0320132
+    },
+    {
+      "path": "output\\banner\\revise_banner.py",
+      "bytes": 6748,
+      "mtime": 1797521473.6251476
+    },
+    {
+      "path": "output\\banner\\sources-extra.json",
+      "bytes": 1498,
+      "mtime": 1797521325.1592524
+    },
+    {
+      "path": "output\\banner\\sources-v3.json",
+      "bytes": 1225,
+      "mtime": 1797521621.1784556
+    },
+    {
+      "path": "output\\banner\\sources.json",
+      "bytes": 1641,
+      "mtime": 1797521104.5259671
+    },
+    {
+      "path": "output\\banner\\v3-new-assets.jpg",
+      "bytes": 70316,
+      "mtime": 1797521634.0001154
+    },
+    {
+      "path": "output\\banner\\assets\\annabelle.jpg",
+      "bytes": 99891,
+      "mtime": 1797521578.5923624
+    },
+    {
+      "path": "output\\banner\\assets\\art-v3-layer.png",
+      "bytes": 147934,
+      "mtime": 1797521797.640933
+    },
+    {
+      "path": "output\\banner\\assets\\art-v4-layer.png",
+      "bytes": 52140,
+      "mtime": 1797521924.7073538
+    },
+    {
+      "path": "output\\banner\\assets\\art.jpg",
+      "bytes": 89817,
+      "mtime": 1797521578.5239313
+    },
+    {
+      "path": "output\\banner\\assets\\atmosphere.png",
+      "bytes": 2316041,
+      "mtime": 1797521192.4272096
+    },
+    {
+      "path": "output\\banner\\assets\\billy-v2-layer.png",
+      "bytes": 172278,
+      "mtime": 1797521482.8529665
+    },
+    {
+      "path": "output\\banner\\assets\\billy-v3-layer.png",
+      "bytes": 78285,
+      "mtime": 1797521797.323347
+    },
+    {
+      "path": "output\\banner\\assets\\billy-v4-layer.png",
+      "bytes": 47750,
+      "mtime": 1797521924.5017896
+    },
+    {
+      "path": "output\\banner\\assets\\billy.jpg",
+      "bytes": 14835,
+      "mtime": 1797521324.3694727
+    },
+    {
+      "path": "output\\banner\\assets\\bottom-fade.png",
+      "bytes": 9906,
+      "mtime": 1797521483.0125916
+    },
+    {
+      "path": "output\\banner\\assets\\candyman-v3-layer.png",
+      "bytes": 201575,
+      "mtime": 1797521797.586192
+    },
+    {
+      "path": "output\\banner\\assets\\candyman-v4-layer.png",
+      "bytes": 70485,
+      "mtime": 1797521924.6767192
+    },
+    {
+      "path": "output\\banner\\assets\\candyman.jpg",
+      "bytes": 174525,
+      "mtime": 1797521618.5034463
+    },
+    {
+      "path": "output\\banner\\assets\\chucky-v2-layer.png",
+      "bytes": 270781,
+      "mtime": 1797521482.7894332
+    },
+    {
+      "path": "output\\banner\\assets\\chucky-v3-layer.png",
+      "bytes": 159336,
+      "mtime": 1797521797.5268955
+    },
+    {
+      "path": "output\\banner\\assets\\chucky-v4-layer.png",
+      "bytes": 52306,
+      "mtime": 1797521924.6434076
+    },
+    {
+      "path": "output\\banner\\assets\\chucky.jpg",
+      "bytes": 135652,
+      "mtime": 1797521323.1849096
+    },
+    {
+      "path": "output\\banner\\assets\\freddy-panel.png",
+      "bytes": 424164,
+      "mtime": 1797521180.1567137
+    },
+    {
+      "path": "output\\banner\\assets\\freddy-test-cutout.png",
+      "bytes": 106728,
+      "mtime": 1797521293.2285426
+    },
+    {
+      "path": "output\\banner\\assets\\freddy-v2-layer.png",
+      "bytes": 241300,
+      "mtime": 1797521482.5364056
+    },
+    {
+      "path": "output\\banner\\assets\\freddy-v3-layer.png",
+      "bytes": 157089,
+      "mtime": 1797521797.781544
+    },
+    {
+      "path": "output\\banner\\assets\\freddy-v4-layer.png",
+      "bytes": 54347,
+      "mtime": 1797521924.7953615
+    },
+    {
+      "path": "output\\banner\\assets\\freddy.jpg",
+      "bytes": 16774,
+      "mtime": 1797521104.3261178
+    },
+    {
+      "path": "output\\banner\\assets\\ghostface-v3-layer.png",
+      "bytes": 121351,
+      "mtime": 1797521797.9011998
+    },
+    {
+      "path": "output\\banner\\assets\\ghostface-v4-layer.png",
+      "bytes": 51331,
+      "mtime": 1797521924.861159
+    },
+    {
+      "path": "output\\banner\\assets\\ghostface.jpg",
+      "bytes": 4819,
+      "mtime": 1797521325.142548
+    },
+    {
+      "path": "output\\banner\\assets\\ghostface.png",
+      "bytes": 91097,
+      "mtime": 1797521592.6454434
+    },
+    {
+      "path": "output\\banner\\assets\\hannibal-panel.png",
+      "bytes": 375387,
+      "mtime": 1797521181.3170438
+    },
+    {
+      "path": "output\\banner\\assets\\hannibal-v2-layer.png",
+      "bytes": 151627,
+      "mtime": 1797521482.588435
+    },
+    {
+      "path": "output\\banner\\assets\\hannibal-v3-layer.png",
+      "bytes": 102506,
+      "mtime": 1797521797.9731688
+    },
+    {
+      "path": "output\\banner\\assets\\hannibal-v4-layer.png",
+      "bytes": 45497,
+      "mtime": 1797521924.9285114
+    },
+    {
+      "path": "output\\banner\\assets\\hannibal.jpg",
+      "bytes": 16178,
+      "mtime": 1797521104.3852694
+    },
+    {
+      "path": "output\\banner\\assets\\jason-v3-layer.png",
+      "bytes": 193106,
+      "mtime": 1797521797.839854
+    },
+    {
+      "path": "output\\banner\\assets\\jason-v4-layer.png",
+      "bytes": 72974,
+      "mtime": 1797521924.8286862
+    },
+    {
+      "path": "output\\banner\\assets\\jason.jpg",
+      "bytes": 53788,
+      "mtime": 1797521619.1699448
+    },
+    {
+      "path": "output\\banner\\assets\\leatherface-v2-layer.png",
+      "bytes": 173518,
+      "mtime": 1797521482.3957264
+    },
+    {
+      "path": "output\\banner\\assets\\leatherface-v3-layer.png",
+      "bytes": 164030,
+      "mtime": 1797521797.4850433
+    },
+    {
+      "path": "output\\banner\\assets\\leatherface-v4-layer.png",
+      "bytes": 60570,
+      "mtime": 1797521924.6100845
+    },
+    {
+      "path": "output\\banner\\assets\\leatherface.jpg",
+      "bytes": 107729,
+      "mtime": 1797521324.3694727
+    },
+    {
+      "path": "output\\banner\\assets\\myers-panel.png",
+      "bytes": 287902,
+      "mtime": 1797521183.8671253
+    },
+    {
+      "path": "output\\banner\\assets\\myers-v2-layer.png",
+      "bytes": 170234,
+      "mtime": 1797521482.727288
+    },
+    {
+      "path": "output\\banner\\assets\\myers-v3-layer.png",
+      "bytes": 130941,
+      "mtime": 1797521797.7376826
+    },
+    {
+      "path": "output\\banner\\assets\\myers-v4-layer.png",
+      "bytes": 55650,
+      "mtime": 1797521924.7620332
+    },
+    {
+      "path": "output\\banner\\assets\\myers.jpg",
+      "bytes": 25036,
+      "mtime": 1797521104.3261178
+    },
+    {
+      "path": "output\\banner\\assets\\norman-v3-layer.png",
+      "bytes": 45843,
+      "mtime": 1797521797.285038
+    },
+    {
+      "path": "output\\banner\\assets\\norman-v4-layer.png",
+      "bytes": 27621,
+      "mtime": 1797521924.4793603
+    },
+    {
+      "path": "output\\banner\\assets\\norman.jpg",
+      "bytes": 95479,
+      "mtime": 1797521580.1378493
+    },
+    {
+      "path": "output\\banner\\assets\\nun.jpg",
+      "bytes": 50381,
+      "mtime": 1797521620.1188092
+    },
+    {
+      "path": "output\\banner\\assets\\pennywise-panel.png",
+      "bytes": 359507,
+      "mtime": 1797521182.6531093
+    },
+    {
+      "path": "output\\banner\\assets\\pennywise-v2-layer.png",
+      "bytes": 167956,
+      "mtime": 1797521482.660618
+    },
+    {
+      "path": "output\\banner\\assets\\pennywise-v3-layer.png",
+      "bytes": 102579,
+      "mtime": 1797521797.932305
+    },
+    {
+      "path": "output\\banner\\assets\\pennywise-v4-layer.png",
+      "bytes": 47499,
+      "mtime": 1797521924.8859086
+    },
+    {
+      "path": "output\\banner\\assets\\pennywise.jpg",
+      "bytes": 182601,
+      "mtime": 1797521104.4586897
+    },
+    {
+      "path": "output\\banner\\assets\\pinhead-v2-layer.png",
+      "bytes": 248583,
+      "mtime": 1797521482.4614131
+    },
+    {
+      "path": "output\\banner\\assets\\pinhead-v3-layer.png",
+      "bytes": 149207,
+      "mtime": 1797521797.684448
+    },
+    {
+      "path": "output\\banner\\assets\\pinhead-v4-layer.png",
+      "bytes": 55369,
+      "mtime": 1797521924.7350345
+    },
+    {
+      "path": "output\\banner\\assets\\pinhead.jpg",
+      "bytes": 169020,
+      "mtime": 1797521323.2514465
+    },
+    {
+      "path": "output\\banner\\assets\\regan-v3-layer.png",
+      "bytes": 119116,
+      "mtime": 1797521797.432441
+    },
+    {
+      "path": "output\\banner\\assets\\regan-v4-layer.png",
+      "bytes": 44928,
+      "mtime": 1797521924.5767484
+    },
+    {
+      "path": "output\\banner\\assets\\regan.jpg",
+      "bytes": 62230,
+      "mtime": 1797521617.9120417
+    },
+    {
+      "path": "output\\banner\\assets\\sadako-v3-layer.png",
+      "bytes": 99697,
+      "mtime": 1797521797.377752
+    },
+    {
+      "path": "output\\banner\\assets\\sadako-v4-layer.png",
+      "bytes": 41695,
+      "mtime": 1797521924.5517426
+    },
+    {
+      "path": "output\\banner\\assets\\sadako.jpg",
+      "bytes": 135803,
+      "mtime": 1797521579.4070253
+    },
+    {
+      "path": "output\\banner\\assets\\v2-background.png",
+      "bytes": 1774434,
+      "mtime": 1797521482.3389664
+    },
+    {
+      "path": "output\\banner\\assets\\v4-atmosphere.png",
+      "bytes": 1123000,
+      "mtime": 1797521924.4288094
+    },
+    {
+      "path": "output\\banner\\character-png\\art.png",
+      "bytes": 93520,
+      "mtime": 1797521796.277632
+    },
+    {
+      "path": "output\\banner\\character-png\\billy.png",
+      "bytes": 108677,
+      "mtime": 1797521475.8078132
+    },
+    {
+      "path": "output\\banner\\character-png\\candyman.png",
+      "bytes": 147812,
+      "mtime": 1797521796.7251341
+    },
+    {
+      "path": "output\\banner\\character-png\\chucky.png",
+      "bytes": 179595,
+      "mtime": 1797521475.301795
+    },
+    {
+      "path": "output\\banner\\character-png\\freddy.png",
+      "bytes": 140086,
+      "mtime": 1797521474.6850488
+    },
+    {
+      "path": "output\\banner\\character-png\\ghostface.png",
+      "bytes": 81119,
+      "mtime": 1797521797.2243772
+    },
+    {
+      "path": "output\\banner\\character-png\\hannibal.png",
+      "bytes": 102449,
+      "mtime": 1797521474.9097776
+    },
+    {
+      "path": "output\\banner\\character-png\\jason.png",
+      "bytes": 74342,
+      "mtime": 1797521796.917981
+    },
+    {
+      "path": "output\\banner\\character-png\\leatherface.png",
+      "bytes": 102262,
+      "mtime": 1797521475.963844
+    },
+    {
+      "path": "output\\banner\\character-png\\myers.png",
+      "bytes": 65432,
+      "mtime": 1797521475.041235
+    },
+    {
+      "path": "output\\banner\\character-png\\norman.png",
+      "bytes": 337142,
+      "mtime": 1797521797.207558
+    },
+    {
+      "path": "output\\banner\\character-png\\pennywise.png",
+      "bytes": 57620,
+      "mtime": 1797521475.1618419
+    },
+    {
+      "path": "output\\banner\\character-png\\pinhead.png",
+      "bytes": 62341,
+      "mtime": 1797521475.497623
+    },
+    {
+      "path": "output\\banner\\character-png\\regan.png",
+      "bytes": 93101,
+      "mtime": 1797521796.6069021
+    },
+    {
+      "path": "output\\banner\\character-png\\sadako.png",
+      "bytes": 53337,
+      "mtime": 1797521796.4752817
+    },
+    {
+      "path": "PRF MOVIE\\PRF-MOVIE-Banner-2048x1152.png",
+      "bytes": 1302356,
+      "mtime": 1797521928.3759885
+    },
+    {
+      "path": "Reference\\IQ7\\FILM ZOMBIE TERBARU 2026 \u203c\ufe0f [N-DArSZye8I].mkv",
+      "bytes": 503070958,
+      "mtime": 1797188304.0
+    },
+    {
+      "path": "Reference\\IQ7\\IQ7 Video Breakdown and Edit Plan.md",
+      "bytes": 60747,
+      "mtime": 1797191384.0
+    },
+    {
+      "path": "Reference\\IQ7\\SEMUA ORANG TIBA-TIBA TERJEBAK DI DALAM RUMAH \u203c\ufe0f [jS0wqCM3j2Y].mkv",
+      "bytes": 485171268,
+      "mtime": 1797190480.0
+    },
+    {
+      "path": "The_Sacrifice_Game\\..filmcraft-setup-97djjgcm.fcproj.lock",
+      "bytes": 0,
+      "mtime": 1797191114.0
+    },
+    {
+      "path": "The_Sacrifice_Game\\FILM_RECAP_WORKFLOW.md",
+      "bytes": 345,
+      "mtime": 1797642041.4464757
+    },
+    {
+      "path": "The_Sacrifice_Game\\The Sacrifice Game.fcproj",
+      "bytes": 537308,
+      "mtime": 1797259520.0,
+      "sha256": "16e23e9e472287920d439d82d2683d2242ede8148ae3c40405efcd793ccca8df"
+    },
+    {
+      "path": "The_Sacrifice_Game\\Auto-Save\\The Sacrifice Game-2026-12-14_08-28-44-1797211724.fcproj",
+      "bytes": 80914,
+      "mtime": 1797211724.0,
+      "sha256": "b1a023fdec0ccc18d32011abf98a3a036eb609383d2507b19c4191cf011fb438"
+    },
+    {
+      "path": "The_Sacrifice_Game\\exports\\capcut\\asset_credits.json",
+      "bytes": 1459,
+      "mtime": 1797336972.0
+    },
+    {
+      "path": "The_Sacrifice_Game\\exports\\capcut\\CapCut Installer Fix.zip",
+      "bytes": 3929,
+      "mtime": 1797342206.0
+    },
+    {
+      "path": "The_Sacrifice_Game\\exports\\capcut\\chapter_positions.json",
+      "bytes": 737,
+      "mtime": 1797337024.0
+    },
+    {
+      "path": "The_Sacrifice_Game\\exports\\capcut\\clip_mapping.json",
+      "bytes": 149016,
+      "mtime": 1797337024.0
+    },
+    {
+      "path": "The_Sacrifice_Game\\exports\\capcut\\conversion_report.json",
+      "bytes": 3641,
+      "mtime": 1797342206.0
+    },
+    {
+      "path": "The_Sacrifice_Game\\exports\\capcut\\convert_filmcraft.py",
+      "bytes": 29789,
+      "mtime": 1797337194.0
+    },
+    {
+      "path": "The_Sacrifice_Game\\exports\\capcut\\Indonesian Film Dialogue.srt",
+      "bytes": 3361,
+      "mtime": 1797337024.0
+    },
+    {
+      "path": "The_Sacrifice_Game\\exports\\capcut\\Install-Mac.command",
+      "bytes": 148,
+      "mtime": 1797336788.0
+    },
+    {
+      "path": "The_Sacrifice_Game\\exports\\capcut\\Install-Windows.bat",
+      "bytes": 188,
+      "mtime": 1797336788.0
+    },
+    {
+      "path": "The_Sacrifice_Game\\exports\\capcut\\install_capcut_project.py",
+      "bytes": 10156,
+      "mtime": 1797342128.0
+    },
+    {
+      "path": "The_Sacrifice_Game\\exports\\capcut\\package_manifest.json",
+      "bytes": 8198,
+      "mtime": 1797337260.0
+    },
+    {
+      "path": "The_Sacrifice_Game\\exports\\capcut\\README.md",
+      "bytes": 6379,
+      "mtime": 1797342128.0
+    },
+    {
+      "path": "The_Sacrifice_Game\\exports\\capcut\\requirements-conversion.txt",
+      "bytes": 113,
+      "mtime": 1797336788.0
+    },
+    {
+      "path": "The_Sacrifice_Game\\exports\\capcut\\SHA256SUMS.txt",
+      "bytes": 198,
+      "mtime": 1797342220.0
+    },
+    {
+      "path": "The_Sacrifice_Game\\exports\\capcut\\test_installer.py",
+      "bytes": 6422,
+      "mtime": 1797342174.0
+    },
+    {
+      "path": "The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - CapCut Portable.zip",
+      "bytes": 2525566715,
+      "mtime": 1797342218.0
+    },
+    {
+      "path": "The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\draft_content.json",
+      "bytes": 1700382,
+      "mtime": 1797337024.0
+    },
+    {
+      "path": "The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\draft_cover.jpg",
+      "bytes": 766681,
+      "mtime": 1797336974.0
+    },
+    {
+      "path": "The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\draft_info.json",
+      "bytes": 1700382,
+      "mtime": 1797337024.0
+    },
+    {
+      "path": "The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\draft_meta_info.json",
+      "bytes": 518,
+      "mtime": 1797337260.0
+    },
+    {
+      "path": "The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Audio\\Film-Ambience.wav",
+      "bytes": 504167722,
+      "mtime": 1797336674.0
+    },
+    {
+      "path": "The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Audio\\Film-Dialogue.wav",
+      "bytes": 504167722,
+      "mtime": 1797336672.0
+    },
+    {
+      "path": "The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Audio\\Narration.wav",
+      "bytes": 504167722,
+      "mtime": 1797336670.0
+    },
+    {
+      "path": "The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Graphics\\black.png",
+      "bytes": 8084,
+      "mtime": 1797337022.0
+    },
+    {
+      "path": "The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Graphics\\cutaway-609.png",
+      "bytes": 2138985,
+      "mtime": 1797336854.0
+    },
+    {
+      "path": "The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Graphics\\cutaway-610.png",
+      "bytes": 2617251,
+      "mtime": 1797336854.0
+    },
+    {
+      "path": "The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Graphics\\cutaway-612.png",
+      "bytes": 1240921,
+      "mtime": 1797336854.0
+    },
+    {
+      "path": "The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Graphics\\cutaway-615.png",
+      "bytes": 720995,
+      "mtime": 1797336854.0
+    },
+    {
+      "path": "The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Graphics\\graphic-146.png",
+      "bytes": 51845,
+      "mtime": 1797336854.0
+    },
+    {
+      "path": "The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Graphics\\graphic-148.png",
+      "bytes": 59804,
+      "mtime": 1797336854.0
+    },
+    {
+      "path": "The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Graphics\\graphic-263.png",
+      "bytes": 47646,
+      "mtime": 1797336854.0
+    },
+    {
+      "path": "The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Graphics\\graphic-265.png",
+      "bytes": 48731,
+      "mtime": 1797336854.0
+    },
+    {
+      "path": "The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Graphics\\graphic-424.png",
+      "bytes": 45743,
+      "mtime": 1797336854.0
+    },
+    {
+      "path": "The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Graphics\\graphic-426.png",
+      "bytes": 49257,
+      "mtime": 1797336854.0
+    },
+    {
+      "path": "The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Graphics\\graphic-428.png",
+      "bytes": 51375,
+      "mtime": 1797336854.0
+    },
+    {
+      "path": "The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Graphics\\graphic-430.png",
+      "bytes": 50626,
+      "mtime": 1797336854.0
+    },
+    {
+      "path": "The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Graphics\\graphic-848.png",
+      "bytes": 37559,
+      "mtime": 1797336854.0
+    },
+    {
+      "path": "The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Graphics\\held-frame-654.png",
+      "bytes": 1277928,
+      "mtime": 1797336854.0
+    },
+    {
+      "path": "The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Originals\\Aldi Taher - KPU Portrait.jpg",
+      "bytes": 193553,
+      "mtime": 1797223944.0
+    },
+    {
+      "path": "The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Originals\\Bahlil Lahadalia - Indonesia Naik Kelas.jpg",
+      "bytes": 1160803,
+      "mtime": 1797217498.0
+    },
+    {
+      "path": "The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Originals\\Prabowo Subianto - Presidential Oath.jpg",
+      "bytes": 899192,
+      "mtime": 1797217498.0
+    },
+    {
+      "path": "The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Originals\\Raffi Ahmad - LPS Financial Festival.jpg",
+      "bytes": 409222,
+      "mtime": 1797220376.0
+    },
+    {
+      "path": "The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Originals\\VO OPENING.wav",
+      "bytes": 10531650,
+      "mtime": 1797182988.0
+    },
+    {
+      "path": "The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Originals\\VO PART 1.wav",
+      "bytes": 8512754,
+      "mtime": 1797183858.0
+    },
+    {
+      "path": "The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Originals\\VO PART 2.wav",
+      "bytes": 29075134,
+      "mtime": 1797184654.0
+    },
+    {
+      "path": "The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Originals\\VO PART 3.wav",
+      "bytes": 31715458,
+      "mtime": 1797186722.0
+    },
+    {
+      "path": "The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Originals\\VO PART 4.wav",
+      "bytes": 32294530,
+      "mtime": 1797188038.0
+    },
+    {
+      "path": "The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Originals\\VO PART 5.wav",
+      "bytes": 31736202,
+      "mtime": 1797188798.0
+    },
+    {
+      "path": "The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Originals\\VO PART 6.wav",
+      "bytes": 30517622,
+      "mtime": 1797190450.0
+    },
+    {
+      "path": "The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Originals\\VO PART 7.wav",
+      "bytes": 29606018,
+      "mtime": 1797190450.0
+    },
+    {
+      "path": "The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Originals\\VO PART 8.wav",
+      "bytes": 23657402,
+      "mtime": 1797190450.0
+    },
+    {
+      "path": "The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Video\\dissolve-299.mov",
+      "bytes": 4212535,
+      "mtime": 1797336668.0
+    },
+    {
+      "path": "The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Video\\dissolve-300.mov",
+      "bytes": 4212660,
+      "mtime": 1797336668.0
+    },
+    {
+      "path": "The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Video\\dissolve-304.mov",
+      "bytes": 5616539,
+      "mtime": 1797336668.0
+    },
+    {
+      "path": "The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Video\\dissolve-305.mov",
+      "bytes": 5616466,
+      "mtime": 1797336668.0
+    },
+    {
+      "path": "The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Video\\dissolve-432.mov",
+      "bytes": 5616563,
+      "mtime": 1797336670.0
+    },
+    {
+      "path": "The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Video\\dissolve-526.mov",
+      "bytes": 5616433,
+      "mtime": 1797336670.0
+    },
+    {
+      "path": "The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Video\\movie.mp4",
+      "bytes": 1962361415,
+      "mtime": 1797186802.0
+    },
+    {
+      "path": "The_Sacrifice_Game\\Movie\\Aldi Taher - KPU Portrait.jpg",
+      "bytes": 193553,
+      "mtime": 1797223944.0
+    },
+    {
+      "path": "The_Sacrifice_Game\\Movie\\Bahlil Lahadalia - Indonesia Naik Kelas.jpg",
+      "bytes": 1160803,
+      "mtime": 1797217498.0
+    },
+    {
+      "path": "The_Sacrifice_Game\\Movie\\id.srt",
+      "bytes": 79832,
+      "mtime": 1702311408.0
+    },
+    {
+      "path": "The_Sacrifice_Game\\Movie\\movie.mp4",
+      "bytes": 1962361415,
+      "mtime": 1797186802.0
+    },
+    {
+      "path": "The_Sacrifice_Game\\Movie\\Prabowo Subianto - Presidential Oath.jpg",
+      "bytes": 899192,
+      "mtime": 1797217498.0
+    },
+    {
+      "path": "The_Sacrifice_Game\\Movie\\Raffi Ahmad - LPS Financial Festival.jpg",
+      "bytes": 409222,
+      "mtime": 1797220376.0
+    },
+    {
+      "path": "The_Sacrifice_Game\\Script\\THE SACRIFICE GAME SKRIP NARASI.docx",
+      "bytes": 26854,
+      "mtime": 1797165288.0
+    },
+    {
+      "path": "The_Sacrifice_Game\\Script\\THE SACRIFICE GAME SKRIP NARASI.md",
+      "bytes": 21379,
+      "mtime": 1797165738.0
+    },
+    {
+      "path": "The_Sacrifice_Game\\Voice-Over\\The Sacrifice Game - Voice-Over.scraft",
+      "bytes": 446986,
+      "mtime": 1797189838.0,
+      "sha256": "80334bda1f49b24312a8a09ab448bbee2b498b65efbc2c06ed0d333a7f2a77ba"
+    },
+    {
+      "path": "The_Sacrifice_Game\\Voice-Over\\VOICE_OVER_WORKFLOW.md",
+      "bytes": 360,
+      "mtime": 1797642041.447487
+    },
+    {
+      "path": "The_Sacrifice_Game\\Voice-Over\\Final\\VO OPENING.wav",
+      "bytes": 10531650,
+      "mtime": 1797182988.0
+    },
+    {
+      "path": "The_Sacrifice_Game\\Voice-Over\\Final\\VO PART 1.wav",
+      "bytes": 8512754,
+      "mtime": 1797183858.0
+    },
+    {
+      "path": "The_Sacrifice_Game\\Voice-Over\\Final\\VO PART 2.wav",
+      "bytes": 29075134,
+      "mtime": 1797184654.0
+    },
+    {
+      "path": "The_Sacrifice_Game\\Voice-Over\\Final\\VO PART 3.wav",
+      "bytes": 31715458,
+      "mtime": 1797186722.0
+    },
+    {
+      "path": "The_Sacrifice_Game\\Voice-Over\\Final\\VO PART 4.wav",
+      "bytes": 32294530,
+      "mtime": 1797188038.0
+    },
+    {
+      "path": "The_Sacrifice_Game\\Voice-Over\\Final\\VO PART 5.wav",
+      "bytes": 31736202,
+      "mtime": 1797188798.0
+    },
+    {
+      "path": "The_Sacrifice_Game\\Voice-Over\\Final\\VO PART 6.wav",
+      "bytes": 30517622,
+      "mtime": 1797190450.0
+    },
+    {
+      "path": "The_Sacrifice_Game\\Voice-Over\\Final\\VO PART 7.wav",
+      "bytes": 29606018,
+      "mtime": 1797190450.0
+    },
+    {
+      "path": "The_Sacrifice_Game\\Voice-Over\\Final\\VO PART 8.wav",
+      "bytes": 23657402,
+      "mtime": 1797190450.0
+    },
+    {
+      "path": "The_Sacrifice_Game\\Voice-Over\\Raw\\VO OPENING.m4a",
+      "bytes": 826889,
+      "mtime": 1797166890.0
+    },
+    {
+      "path": "The_Sacrifice_Game\\Voice-Over\\Raw\\VO PART 1.m4a",
+      "bytes": 642509,
+      "mtime": 1797166914.0
+    },
+    {
+      "path": "The_Sacrifice_Game\\Voice-Over\\Raw\\VO PART 2.m4a",
+      "bytes": 2470046,
+      "mtime": 1797166986.0
+    },
+    {
+      "path": "The_Sacrifice_Game\\Voice-Over\\Raw\\VO PART 3.m4a",
+      "bytes": 3511572,
+      "mtime": 1797166986.0
+    },
+    {
+      "path": "The_Sacrifice_Game\\Voice-Over\\Raw\\VO PART 4.m4a",
+      "bytes": 3536727,
+      "mtime": 1797166986.0
+    },
+    {
+      "path": "The_Sacrifice_Game\\Voice-Over\\Raw\\VO PART 5.m4a",
+      "bytes": 2925095,
+      "mtime": 1797166986.0
+    },
+    {
+      "path": "The_Sacrifice_Game\\Voice-Over\\Raw\\VO PART 6.m4a",
+      "bytes": 2444077,
+      "mtime": 1797166986.0
+    },
+    {
+      "path": "The_Sacrifice_Game\\Voice-Over\\Raw\\VO PART 7.m4a",
+      "bytes": 3186254,
+      "mtime": 1797166986.0
+    },
+    {
+      "path": "The_Sacrifice_Game\\Voice-Over\\Raw\\VO PART 8.m4a",
+      "bytes": 2189950,
+      "mtime": 1797166986.0
+    },
+    {
+      "path": "workflow\\FILM_RECAP_WORKFLOW.md",
+      "bytes": 39528,
+      "mtime": 1797642600.3504183
+    },
+    {
+      "path": "workflow\\MANDATORY_RULES.md",
+      "bytes": 5318,
+      "mtime": 1797642599.9272838
+    },
+    {
+      "path": "workflow\\PRF_NARRATION_STYLE.md",
+      "bytes": 7524,
+      "mtime": 1797642598.1006126
+    },
+    {
+      "path": "workflow\\README.md",
+      "bytes": 2044,
+      "mtime": 1797642620.8201783
+    },
+    {
+      "path": "workflow\\SCRIPT_WRITING_WORKFLOW.md",
+      "bytes": 12914,
+      "mtime": 1797642598.5935583
+    },
+    {
+      "path": "workflow\\VOICE_OVER_WORKFLOW.md",
+      "bytes": 13593,
+      "mtime": 1797642041.4454224
+    }
+  ],
+  "files_to_remove": 156,
+  "bytes_to_remove": 1783048232,
+  "completed_at": "2026-12-19T08:15:26.453648",
+  "deleted_files": 156,
+  "freed_bytes": 1783048232,
+  "deleted_paths": [
+    ".DS_Store",
+    "._.DS_Store",
+    "._.codex",
+    "._Reference",
+    "._The_Sacrifice_Game",
+    "._package.json",
+    "Breeder_2026\\exports\\Breeder 2026 - 1080p YouTube Audio.rendering.mp4",
+    "Breeder_2026\\exports\\Breeder 2026 - Full.interrupted.mp4",
+    "Breeder_2026\\exports\\Breeder 2026 - YouTube Audio CLI.rendering.mp4",
+    "Reference\\._IQ7",
+    "Reference\\IQ7\\._FILM ZOMBIE TERBARU 2026 \u203c\ufe0f [N-DArSZye8I].mkv",
+    "Reference\\IQ7\\._IQ7 Video Breakdown and Edit Plan.md",
+    "Reference\\IQ7\\._SEMUA ORANG TIBA-TIBA TERJEBAK DI DALAM RUMAH \u203c\ufe0f [jS0wqCM3j2Y].mkv",
+    "The_Sacrifice_Game\\.DS_Store",
+    "The_Sacrifice_Game\\._..filmcraft-setup-97djjgcm.fcproj.lock",
+    "The_Sacrifice_Game\\._.DS_Store",
+    "The_Sacrifice_Game\\._Auto-Save",
+    "The_Sacrifice_Game\\._FILM_RECAP_WORKFLOW.md",
+    "The_Sacrifice_Game\\._Script",
+    "The_Sacrifice_Game\\._The Sacrifice Game.fcproj",
+    "The_Sacrifice_Game\\._Voice-Over",
+    "The_Sacrifice_Game\\._exports",
+    "The_Sacrifice_Game\\Auto-Save\\._The Sacrifice Game-2026-12-14_08-28-44-1797211724.fcproj",
+    "The_Sacrifice_Game\\Movie\\._Aldi Taher - KPU Portrait.jpg",
+    "The_Sacrifice_Game\\Movie\\._Bahlil Lahadalia - Indonesia Naik Kelas.jpg",
+    "The_Sacrifice_Game\\Movie\\._Prabowo Subianto - Presidential Oath.jpg",
+    "The_Sacrifice_Game\\Movie\\._Raffi Ahmad - LPS Financial Festival.jpg",
+    "The_Sacrifice_Game\\Movie\\._id.srt",
+    "The_Sacrifice_Game\\Movie\\._movie.mp4",
+    "The_Sacrifice_Game\\Script\\._THE SACRIFICE GAME SKRIP NARASI.docx",
+    "The_Sacrifice_Game\\Script\\._THE SACRIFICE GAME SKRIP NARASI.md",
+    "The_Sacrifice_Game\\Voice-Over\\.DS_Store",
+    "The_Sacrifice_Game\\Voice-Over\\._.DS_Store",
+    "The_Sacrifice_Game\\Voice-Over\\._Final",
+    "The_Sacrifice_Game\\Voice-Over\\._Raw",
+    "The_Sacrifice_Game\\Voice-Over\\._The Sacrifice Game - Voice-Over.scraft",
+    "The_Sacrifice_Game\\Voice-Over\\._VOICE_OVER_WORKFLOW.md",
+    "The_Sacrifice_Game\\Voice-Over\\Final\\._VO OPENING.wav",
+    "The_Sacrifice_Game\\Voice-Over\\Final\\._VO PART 1.wav",
+    "The_Sacrifice_Game\\Voice-Over\\Final\\._VO PART 2.wav",
+    "The_Sacrifice_Game\\Voice-Over\\Final\\._VO PART 3.wav",
+    "The_Sacrifice_Game\\Voice-Over\\Final\\._VO PART 4.wav",
+    "The_Sacrifice_Game\\Voice-Over\\Final\\._VO PART 5.wav",
+    "The_Sacrifice_Game\\Voice-Over\\Final\\._VO PART 6.wav",
+    "The_Sacrifice_Game\\Voice-Over\\Final\\._VO PART 7.wav",
+    "The_Sacrifice_Game\\Voice-Over\\Final\\._VO PART 8.wav",
+    "The_Sacrifice_Game\\Voice-Over\\Raw\\._VO OPENING.m4a",
+    "The_Sacrifice_Game\\Voice-Over\\Raw\\._VO PART 1.m4a",
+    "The_Sacrifice_Game\\Voice-Over\\Raw\\._VO PART 2.m4a",
+    "The_Sacrifice_Game\\Voice-Over\\Raw\\._VO PART 3.m4a",
+    "The_Sacrifice_Game\\Voice-Over\\Raw\\._VO PART 4.m4a",
+    "The_Sacrifice_Game\\Voice-Over\\Raw\\._VO PART 5.m4a",
+    "The_Sacrifice_Game\\Voice-Over\\Raw\\._VO PART 6.m4a",
+    "The_Sacrifice_Game\\Voice-Over\\Raw\\._VO PART 7.m4a",
+    "The_Sacrifice_Game\\Voice-Over\\Raw\\._VO PART 8.m4a",
+    "The_Sacrifice_Game\\exports\\.DS_Store",
+    "The_Sacrifice_Game\\exports\\._.DS_Store",
+    "The_Sacrifice_Game\\exports\\._capcut",
+    "The_Sacrifice_Game\\exports\\capcut\\._CapCut Installer Fix.zip",
+    "The_Sacrifice_Game\\exports\\capcut\\._Indonesian Film Dialogue.srt",
+    "The_Sacrifice_Game\\exports\\capcut\\._Install-Mac.command",
+    "The_Sacrifice_Game\\exports\\capcut\\._Install-Windows.bat",
+    "The_Sacrifice_Game\\exports\\capcut\\._README.md",
+    "The_Sacrifice_Game\\exports\\capcut\\._SHA256SUMS.txt",
+    "The_Sacrifice_Game\\exports\\capcut\\._The Sacrifice Game - CapCut Portable.zip",
+    "The_Sacrifice_Game\\exports\\capcut\\._The Sacrifice Game - Main Edit",
+    "The_Sacrifice_Game\\exports\\capcut\\._asset_credits.json",
+    "The_Sacrifice_Game\\exports\\capcut\\._chapter_positions.json",
+    "The_Sacrifice_Game\\exports\\capcut\\._clip_mapping.json",
+    "The_Sacrifice_Game\\exports\\capcut\\._conversion_report.json",
+    "The_Sacrifice_Game\\exports\\capcut\\._convert_filmcraft.py",
+    "The_Sacrifice_Game\\exports\\capcut\\._install_capcut_project.py",
+    "The_Sacrifice_Game\\exports\\capcut\\._package_manifest.json",
+    "The_Sacrifice_Game\\exports\\capcut\\._requirements-conversion.txt",
+    "The_Sacrifice_Game\\exports\\capcut\\._test_installer.py",
+    "The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\._Resources",
+    "The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\._draft_content.json",
+    "The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\._draft_cover.jpg",
+    "The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\._draft_info.json",
+    "The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\._draft_meta_info.json",
+    "The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\._Audio",
+    "The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\._Graphics",
+    "The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\._Originals",
+    "The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\._Video",
+    "The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Audio\\._Film-Ambience.wav",
+    "The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Audio\\._Film-Dialogue.wav",
+    "The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Audio\\._Narration.wav",
+    "The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Graphics\\._black.png",
+    "The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Graphics\\._cutaway-609.png",
+    "The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Graphics\\._cutaway-610.png",
+    "The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Graphics\\._cutaway-612.png",
+    "The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Graphics\\._cutaway-615.png",
+    "The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Graphics\\._graphic-146.png",
+    "The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Graphics\\._graphic-148.png",
+    "The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Graphics\\._graphic-263.png",
+    "The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Graphics\\._graphic-265.png",
+    "The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Graphics\\._graphic-424.png",
+    "The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Graphics\\._graphic-426.png",
+    "The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Graphics\\._graphic-428.png",
+    "The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Graphics\\._graphic-430.png",
+    "The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Graphics\\._graphic-848.png",
+    "The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Graphics\\._held-frame-654.png",
+    "The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Originals\\._Aldi Taher - KPU Portrait.jpg",
+    "The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Originals\\._Bahlil Lahadalia - Indonesia Naik Kelas.jpg",
+    "The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Originals\\._Prabowo Subianto - Presidential Oath.jpg",
+    "The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Originals\\._Raffi Ahmad - LPS Financial Festival.jpg",
+    "The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Originals\\._VO OPENING.wav",
+    "The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Originals\\._VO PART 1.wav",
+    "The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Originals\\._VO PART 2.wav",
+    "The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Originals\\._VO PART 3.wav",
+    "The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Originals\\._VO PART 4.wav",
+    "The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Originals\\._VO PART 5.wav",
+    "The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Originals\\._VO PART 6.wav",
+    "The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Originals\\._VO PART 7.wav",
+    "The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Originals\\._VO PART 8.wav",
+    "The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Video\\._dissolve-299.mov",
+    "The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Video\\._dissolve-300.mov",
+    "The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Video\\._dissolve-304.mov",
+    "The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Video\\._dissolve-305.mov",
+    "The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Video\\._dissolve-432.mov",
+    "The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Video\\._dissolve-526.mov",
+    "The_Sacrifice_Game\\exports\\capcut\\The Sacrifice Game - Main Edit\\Resources\\Video\\._movie.mp4",
+    "debug.log",
+    "output\\banner\\art-v3-cutout.log",
+    "output\\banner\\assets\\annabelle-v3.html",
+    "output\\banner\\assets\\art-v3.html",
+    "output\\banner\\assets\\billy.html",
+    "output\\banner\\assets\\candyman-v3.html",
+    "output\\banner\\assets\\chucky.html",
+    "output\\banner\\assets\\ghostface.html",
+    "output\\banner\\assets\\jason-v3.html",
+    "output\\banner\\assets\\jason.html",
+    "output\\banner\\assets\\leatherface.html",
+    "output\\banner\\assets\\norman-v3.html",
+    "output\\banner\\assets\\nun-v3.html",
+    "output\\banner\\assets\\orlock-v3.html",
+    "output\\banner\\assets\\pinhead.html",
+    "output\\banner\\assets\\regan-v3.html",
+    "output\\banner\\assets\\sadako-v3.html",
+    "output\\banner\\billy-cutout.log",
+    "output\\banner\\build-log.txt",
+    "output\\banner\\build-v2.log",
+    "output\\banner\\build-v3.log",
+    "output\\banner\\build-v4.log",
+    "output\\banner\\candyman-v3-cutout.log",
+    "output\\banner\\chucky-cutout.log",
+    "output\\banner\\freddy-cutout.log",
+    "output\\banner\\hannibal-cutout.log",
+    "output\\banner\\jason-v3-cutout.log",
+    "output\\banner\\leatherface-cutout.log",
+    "output\\banner\\myers-cutout.log",
+    "output\\banner\\norman-v3-cutout.log",
+    "output\\banner\\pennywise-cutout.log",
+    "output\\banner\\pinhead-cutout.log",
+    "output\\banner\\regan-v3-cutout.log",
+    "output\\banner\\sadako-v3-cutout.log"
+  ],
+  "skipped": [],
+  "verification": {
+    "protected_files_present": 315,
+    "native_project_hashes_unchanged": 11,
+    "protected_missing": [],
+    "native_projects_changed": []
+  },
+  "autosave_cleanup": [
+    {
+      "delete": "D:\\Youtube\\prf_movie\\Breeder_2026\\Auto-Save\\Breeder 2026-2026-12-18_01-06-19-1797530779.fcproj",
+      "bytes": 444783,
+      "project": "D:\\Youtube\\prf_movie\\Breeder_2026\\Breeder 2026.fcproj",
+      "project_sha256": "e2da4e799b67fcc5df28a5072a5484d15f2da7cf80929d24b93e362ccbb905ed",
+      "keep": "D:\\Youtube\\prf_movie\\Breeder_2026\\Auto-Save\\Breeder 2026-2026-12-18_01-11-19-1797531079.fcproj",
+      "keep_sha256": "36a292af950df98aa4b7be25b869422640eadd9ac5fd6c3562a47538df038375",
+      "completed_at": "2026-12-19T08:20:35.598867",
+      "status": "deleted_older_retained_latest"
+    }
+  ]
+}

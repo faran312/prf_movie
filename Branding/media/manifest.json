@@ -1,0 +1,54 @@
+{
+  "schema_version": 2,
+  "large_file_threshold_bytes": 26214400,
+  "policy": "Native projects in Git; local media restored at these exact workspace-relative paths.",
+  "group": "Branding",
+  "path_base": "workspace-root",
+  "files": [
+    {
+      "path": "Branding/Banner/Archive/Packages/PRF-Movie-15-Character-PNGs.zip",
+      "bytes": 1697511,
+      "group": "Branding",
+      "role": "asset/archive",
+      "local_only": true,
+      "required_by": [],
+      "required_for_editing": false
+    },
+    {
+      "path": "Branding/Banner/Archive/Packages/PRF-Movie-Character-PNGs.zip",
+      "bytes": 819512,
+      "group": "Branding",
+      "role": "asset/archive",
+      "local_only": true,
+      "required_by": [],
+      "required_for_editing": false
+    }
+  ],
+  "projects": [
+    {
+      "path": "Branding/Banner/Archive/Projects/PRF-Movie-Banner-v2.pcraft",
+      "bytes": 6365508,
+      "dependencies": [],
+      "media_storage": "embedded native package"
+    },
+    {
+      "path": "Branding/Banner/Archive/Projects/PRF-Movie-Banner-v3.pcraft",
+      "bytes": 6718529,
+      "dependencies": [],
+      "media_storage": "embedded native package"
+    },
+    {
+      "path": "Branding/Banner/Archive/Projects/PRF-Movie-Banner.pcraft",
+      "bytes": 7886575,
+      "dependencies": [],
+      "media_storage": "embedded native package"
+    },
+    {
+      "path": "Branding/Banner/Projects/PRF-Movie-Banner-v4.pcraft",
+      "bytes": 3364585,
+      "dependencies": [],
+      "media_storage": "embedded native package"
+    }
+  ],
+  "external_references": []
+}

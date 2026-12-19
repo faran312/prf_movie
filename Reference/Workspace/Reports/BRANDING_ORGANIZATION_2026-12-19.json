@@ -1,0 +1,826 @@
+{
+  "root": "D:\\Youtube\\prf_movie",
+  "moves": [
+    {
+      "source": "D:\\Youtube\\prf_movie\\output\\banner\\assets-preview.jpg",
+      "destination": "D:\\Youtube\\prf_movie\\Branding\\Banner\\Archive\\Previews\\assets-preview.jpg",
+      "bytes": 39888,
+      "sha256": "781843d2100538b7bd7fd3c07e7e9ac7c5c771d5670939276d441601be95bbb8",
+      "current_sha256": "781843d2100538b7bd7fd3c07e7e9ac7c5c771d5670939276d441601be95bbb8"
+    },
+    {
+      "source": "D:\\Youtube\\prf_movie\\output\\banner\\build_banner.py",
+      "destination": "D:\\Youtube\\prf_movie\\Branding\\Banner\\Tools\\build_banner.py",
+      "bytes": 3976,
+      "sha256": "0b6ecf3b3c66d797dcbb766fcb598c65642aa4f9eee74af2a9ad71b57765a6f0",
+      "current_sha256": "43eba9e11ab415f79aaf158e329b9304cc1f61da58a2bb76179d9bafdaecfcd1"
+    },
+    {
+      "source": "D:\\Youtube\\prf_movie\\output\\banner\\build_v3.py",
+      "destination": "D:\\Youtube\\prf_movie\\Branding\\Banner\\Tools\\build_v3.py",
+      "bytes": 6746,
+      "sha256": "22a3c12a70075c02903747460161f953114eda8538bf7bd4e28903d85abfbe48",
+      "current_sha256": "1cc7c5cc214a6fa619c03aa96bffcfe8a3cb8eab2be0b139c559e20f2f79ca4b"
+    },
+    {
+      "source": "D:\\Youtube\\prf_movie\\output\\banner\\build_v4.py",
+      "destination": "D:\\Youtube\\prf_movie\\Branding\\Banner\\Tools\\build_v4.py",
+      "bytes": 3378,
+      "sha256": "4d9f5cdb8794c900a7055504b1251ac61b8f8315148b984ae20907bf635a8941",
+      "current_sha256": "f1bfe224ee8f6c755f687b4b9bb5600699d8f830f3d6bc3201bbc34ace1b28b2"
+    },
+    {
+      "source": "D:\\Youtube\\prf_movie\\output\\banner\\contact-v2.jpg",
+      "destination": "D:\\Youtube\\prf_movie\\Branding\\Banner\\Archive\\Previews\\contact-v2.jpg",
+      "bytes": 81246,
+      "sha256": "dcdaf9df29405c9cf6790063da79cfa389af2ef7c3f6b56a5b671c62babd3d60",
+      "current_sha256": "dcdaf9df29405c9cf6790063da79cfa389af2ef7c3f6b56a5b671c62babd3d60"
+    },
+    {
+      "source": "D:\\Youtube\\prf_movie\\output\\banner\\cutouts-preview.jpg",
+      "destination": "D:\\Youtube\\prf_movie\\Branding\\Banner\\Archive\\Previews\\cutouts-preview.jpg",
+      "bytes": 63239,
+      "sha256": "bfb03bd76b92d873a8c0caa8088e8738d13d030af89412807ab434fc0205a4a6",
+      "current_sha256": "bfb03bd76b92d873a8c0caa8088e8738d13d030af89412807ab434fc0205a4a6"
+    },
+    {
+      "source": "D:\\Youtube\\prf_movie\\output\\banner\\download_assets.py",
+      "destination": "D:\\Youtube\\prf_movie\\Branding\\Banner\\Tools\\download_assets.py",
+      "bytes": 1115,
+      "sha256": "091b423fbbebe62bb1bcedcdbe15e8b493b3a737fb5e93f11dc4b2f010068079",
+      "current_sha256": "11cf8442b6924d3f8f9bf5a0d1cc0efbd4a33e62540993a00cfb046035703cee"
+    },
+    {
+      "source": "D:\\Youtube\\prf_movie\\output\\banner\\fetch_v3.py",
+      "destination": "D:\\Youtube\\prf_movie\\Branding\\Banner\\Tools\\fetch_v3.py",
+      "bytes": 1464,
+      "sha256": "36be1081d28d73195a96249027e319819132ca01d5e5c7120ce10e467c4623b5",
+      "current_sha256": "9b70d599c8f1442fdfbd7eefcdbbeb737f5ead09309dedb07cf2f3d97a7815c1"
+    },
+    {
+      "source": "D:\\Youtube\\prf_movie\\output\\banner\\more_assets.py",
+      "destination": "D:\\Youtube\\prf_movie\\Branding\\Banner\\Tools\\more_assets.py",
+      "bytes": 1282,
+      "sha256": "d0e527e58574d0fc75c587ef0d9ee2d5c0b8c57af8c20f2491cac846c2d3913b",
+      "current_sha256": "4bf9441575a9d88ca29903d4ea3822bf05506d7356d7859ba5009346b9a22bcf"
+    },
+    {
+      "source": "D:\\Youtube\\prf_movie\\output\\banner\\norman-preview.jpg",
+      "destination": "D:\\Youtube\\prf_movie\\Branding\\Banner\\Archive\\Previews\\norman-preview.jpg",
+      "bytes": 21565,
+      "sha256": "1a3348d2fba619eb4d5598ae3419ea1aa5691f982ecfbfe8e6e1da32515727bd",
+      "current_sha256": "1a3348d2fba619eb4d5598ae3419ea1aa5691f982ecfbfe8e6e1da32515727bd"
+    },
+    {
+      "source": "D:\\Youtube\\prf_movie\\output\\banner\\photocraft-command.json",
+      "destination": "D:\\Youtube\\prf_movie\\Branding\\Banner\\Sources\\photocraft-command.json",
+      "bytes": 13903,
+      "sha256": "1502c0c1b8b4e614155403663ebc979fbc9d4ef0fbdb2e1562e7f3f3dd2671cf",
+      "current_sha256": "bbbd9ae0f3a10807b15e031e389261462f5295af216cda813a980b8d2f4f4f79"
+    },
+    {
+      "source": "D:\\Youtube\\prf_movie\\output\\banner\\PRF-Movie-15-Character-PNGs.zip",
+      "destination": "D:\\Youtube\\prf_movie\\Branding\\Banner\\Archive\\Packages\\PRF-Movie-15-Character-PNGs.zip",
+      "bytes": 1697511,
+      "sha256": "99aac710b109b1e54d6b91dc353f5aa4b7c9b0f415a3e74d762c435556a7952c",
+      "current_sha256": "99aac710b109b1e54d6b91dc353f5aa4b7c9b0f415a3e74d762c435556a7952c"
+    },
+    {
+      "source": "D:\\Youtube\\prf_movie\\output\\banner\\PRF-Movie-Banner-2048x1152.png",
+      "destination": "D:\\Youtube\\prf_movie\\Branding\\Banner\\Archive\\Exports\\PRF-Movie-Banner-2048x1152.png",
+      "bytes": 2186924,
+      "sha256": "cc43402eac03768891ce977e18477265242e7cafe33a55977612c7915e222be6",
+      "current_sha256": "cc43402eac03768891ce977e18477265242e7cafe33a55977612c7915e222be6"
+    },
+    {
+      "source": "D:\\Youtube\\prf_movie\\output\\banner\\PRF-Movie-Banner-v2-2048x1152.png",
+      "destination": "D:\\Youtube\\prf_movie\\Branding\\Banner\\Archive\\Exports\\PRF-Movie-Banner-v2-2048x1152.png",
+      "bytes": 2066628,
+      "sha256": "a3e6558bd9414ffdafb311c7bb5c59004ee8c735b2844b129798e32367d396eb",
+      "current_sha256": "a3e6558bd9414ffdafb311c7bb5c59004ee8c735b2844b129798e32367d396eb"
+    },
+    {
+      "source": "D:\\Youtube\\prf_movie\\output\\banner\\PRF-Movie-Banner-v2.pcraft",
+      "destination": "D:\\Youtube\\prf_movie\\Branding\\Banner\\Archive\\Projects\\PRF-Movie-Banner-v2.pcraft",
+      "bytes": 6365508,
+      "sha256": "8db5a90db6c65fea1d7eb100f4dc0e2b0bca08798c4439fa53918f93aa2d883e",
+      "current_sha256": "8db5a90db6c65fea1d7eb100f4dc0e2b0bca08798c4439fa53918f93aa2d883e"
+    },
+    {
+      "source": "D:\\Youtube\\prf_movie\\output\\banner\\PRF-Movie-Banner-v3-2048x1152.png",
+      "destination": "D:\\Youtube\\prf_movie\\Branding\\Banner\\Archive\\Exports\\PRF-Movie-Banner-v3-2048x1152.png",
+      "bytes": 2115258,
+      "sha256": "82c1b7f4a260577207dded03605f3a3f42eb445bbf2a4212951ef043fbfdd656",
+      "current_sha256": "82c1b7f4a260577207dded03605f3a3f42eb445bbf2a4212951ef043fbfdd656"
+    },
+    {
+      "source": "D:\\Youtube\\prf_movie\\output\\banner\\PRF-Movie-Banner-v3.pcraft",
+      "destination": "D:\\Youtube\\prf_movie\\Branding\\Banner\\Archive\\Projects\\PRF-Movie-Banner-v3.pcraft",
+      "bytes": 6718529,
+      "sha256": "062afb9b6fc987a8ca3150f45fcd66b9775fdc5842103d10a27e7d753f2a9fe5",
+      "current_sha256": "062afb9b6fc987a8ca3150f45fcd66b9775fdc5842103d10a27e7d753f2a9fe5"
+    },
+    {
+      "source": "D:\\Youtube\\prf_movie\\output\\banner\\PRF-Movie-Banner-v4-2048x1152.png",
+      "destination": "D:\\Youtube\\prf_movie\\Branding\\Banner\\Archive\\Exports\\PRF-Movie-Banner-v4-2048x1152.png",
+      "bytes": 1302356,
+      "sha256": "44455a0c2dfc60274cb59cdf92f3d18c1d71373f6632da1fd1ca39689dba7959",
+      "current_sha256": "44455a0c2dfc60274cb59cdf92f3d18c1d71373f6632da1fd1ca39689dba7959"
+    },
+    {
+      "source": "D:\\Youtube\\prf_movie\\output\\banner\\PRF-Movie-Banner-v4.pcraft",
+      "destination": "D:\\Youtube\\prf_movie\\Branding\\Banner\\Projects\\PRF-Movie-Banner-v4.pcraft",
+      "bytes": 3364585,
+      "sha256": "a374467417295ee86b67abb01fe956166684053b01f0b6e17ccf39abd8854f8b",
+      "current_sha256": "a374467417295ee86b67abb01fe956166684053b01f0b6e17ccf39abd8854f8b"
+    },
+    {
+      "source": "D:\\Youtube\\prf_movie\\output\\banner\\PRF-Movie-Banner.pcraft",
+      "destination": "D:\\Youtube\\prf_movie\\Branding\\Banner\\Archive\\Projects\\PRF-Movie-Banner.pcraft",
+      "bytes": 7886575,
+      "sha256": "0355735473ef93f3e037c0adb1f1df6de38906f064816a492d78a7a48e867227",
+      "current_sha256": "0355735473ef93f3e037c0adb1f1df6de38906f064816a492d78a7a48e867227"
+    },
+    {
+      "source": "D:\\Youtube\\prf_movie\\output\\banner\\PRF-Movie-Character-PNGs.zip",
+      "destination": "D:\\Youtube\\prf_movie\\Branding\\Banner\\Archive\\Packages\\PRF-Movie-Character-PNGs.zip",
+      "bytes": 819512,
+      "sha256": "3e082294bb1b86fc38bab691ffe87683e036ecc521eba9e45e80204e1832d653",
+      "current_sha256": "3e082294bb1b86fc38bab691ffe87683e036ecc521eba9e45e80204e1832d653"
+    },
+    {
+      "source": "D:\\Youtube\\prf_movie\\output\\banner\\PRF-Movie-v4-Desktop-Preview.png",
+      "destination": "D:\\Youtube\\prf_movie\\Branding\\Banner\\Previews\\PRF-Movie-v4-Desktop-Preview.png",
+      "bytes": 818067,
+      "sha256": "a9b4fd3710d334258a2ed11885affd64f737b01299a8022ae5b78806807de7ec",
+      "current_sha256": "a9b4fd3710d334258a2ed11885affd64f737b01299a8022ae5b78806807de7ec"
+    },
+    {
+      "source": "D:\\Youtube\\prf_movie\\output\\banner\\PRF-Movie-v4-Mobile-Preview.png",
+      "destination": "D:\\Youtube\\prf_movie\\Branding\\Banner\\Previews\\PRF-Movie-v4-Mobile-Preview.png",
+      "bytes": 549384,
+      "sha256": "0f5c19f12699248ba9b6f62790a73dbf8bb574dc26a5690bd139f00e8ab86b2d",
+      "current_sha256": "0f5c19f12699248ba9b6f62790a73dbf8bb574dc26a5690bd139f00e8ab86b2d"
+    },
+    {
+      "source": "D:\\Youtube\\prf_movie\\output\\banner\\revise_banner.py",
+      "destination": "D:\\Youtube\\prf_movie\\Branding\\Banner\\Tools\\revise_banner.py",
+      "bytes": 6748,
+      "sha256": "53d6989bf1120d7b3b0b0e34aaec6ec4175e6edfdecf40e401091051146910a3",
+      "current_sha256": "a7fb604643dcfaa6c43ad3ec20938580d8d0a5a6d92fa34cba97bdc261e94a82"
+    },
+    {
+      "source": "D:\\Youtube\\prf_movie\\output\\banner\\sources-extra.json",
+      "destination": "D:\\Youtube\\prf_movie\\Branding\\Banner\\Sources\\sources-extra.json",
+      "bytes": 1498,
+      "sha256": "8acd10bb0f0ad478273b256702beab81e2132cd4bbb4e941c5b491e05fdfccc6",
+      "current_sha256": "8acd10bb0f0ad478273b256702beab81e2132cd4bbb4e941c5b491e05fdfccc6"
+    },
+    {
+      "source": "D:\\Youtube\\prf_movie\\output\\banner\\sources-v3.json",
+      "destination": "D:\\Youtube\\prf_movie\\Branding\\Banner\\Sources\\sources-v3.json",
+      "bytes": 1225,
+      "sha256": "fa22c2af292d82a7d506b64a4d7a08217d7fe74c28ab24cfe48c8d41dcf1ef54",
+      "current_sha256": "fa22c2af292d82a7d506b64a4d7a08217d7fe74c28ab24cfe48c8d41dcf1ef54"
+    },
+    {
+      "source": "D:\\Youtube\\prf_movie\\output\\banner\\sources.json",
+      "destination": "D:\\Youtube\\prf_movie\\Branding\\Banner\\Sources\\sources.json",
+      "bytes": 1641,
+      "sha256": "29a3524517ec289c688e06b53e284b3aae0db4daaf6b57b24ad0786f40419003",
+      "current_sha256": "4ff086c95565f02e0b64b65dc47af92d555e71b388d21e4d644680d3a8d4de0c"
+    },
+    {
+      "source": "D:\\Youtube\\prf_movie\\output\\banner\\v3-new-assets.jpg",
+      "destination": "D:\\Youtube\\prf_movie\\Branding\\Banner\\Archive\\Previews\\v3-new-assets.jpg",
+      "bytes": 70316,
+      "sha256": "0cfb0b47c077d2ac821198a63f7f027d327652e70f18ae4c37038e80b8b667c0",
+      "current_sha256": "0cfb0b47c077d2ac821198a63f7f027d327652e70f18ae4c37038e80b8b667c0"
+    },
+    {
+      "source": "D:\\Youtube\\prf_movie\\output\\banner\\assets\\annabelle.jpg",
+      "destination": "D:\\Youtube\\prf_movie\\Branding\\Banner\\Assets\\annabelle.jpg",
+      "bytes": 99891,
+      "sha256": "89a97701137ae141fd83ba3be31d4b0a8bb28714f10baebe1afcce660fe81992",
+      "current_sha256": "89a97701137ae141fd83ba3be31d4b0a8bb28714f10baebe1afcce660fe81992"
+    },
+    {
+      "source": "D:\\Youtube\\prf_movie\\output\\banner\\assets\\art-v3-layer.png",
+      "destination": "D:\\Youtube\\prf_movie\\Branding\\Banner\\Assets\\art-v3-layer.png",
+      "bytes": 147934,
+      "sha256": "3b35f8339341ca0638e1ba9dc74152a736104c1b5b54179ab7fe61740bcefd84",
+      "current_sha256": "3b35f8339341ca0638e1ba9dc74152a736104c1b5b54179ab7fe61740bcefd84"
+    },
+    {
+      "source": "D:\\Youtube\\prf_movie\\output\\banner\\assets\\art-v4-layer.png",
+      "destination": "D:\\Youtube\\prf_movie\\Branding\\Banner\\Assets\\art-v4-layer.png",
+      "bytes": 52140,
+      "sha256": "bfd5e86e7b3a7951ae043ea403d3687b3681299f998f5945ca26c04fbcb3d14a",
+      "current_sha256": "bfd5e86e7b3a7951ae043ea403d3687b3681299f998f5945ca26c04fbcb3d14a"
+    },
+    {
+      "source": "D:\\Youtube\\prf_movie\\output\\banner\\assets\\art.jpg",
+      "destination": "D:\\Youtube\\prf_movie\\Branding\\Banner\\Assets\\art.jpg",
+      "bytes": 89817,
+      "sha256": "b82324ecbca829f3e5e78fab8207d36339e78f0cf744bf321626f26caf6507a3",
+      "current_sha256": "b82324ecbca829f3e5e78fab8207d36339e78f0cf744bf321626f26caf6507a3"
+    },
+    {
+      "source": "D:\\Youtube\\prf_movie\\output\\banner\\assets\\atmosphere.png",
+      "destination": "D:\\Youtube\\prf_movie\\Branding\\Banner\\Assets\\atmosphere.png",
+      "bytes": 2316041,
+      "sha256": "0a63e43e69dba96782e267b871a83a05037c7c6e6e9d38cb25a7a5b0d0bced3b",
+      "current_sha256": "0a63e43e69dba96782e267b871a83a05037c7c6e6e9d38cb25a7a5b0d0bced3b"
+    },
+    {
+      "source": "D:\\Youtube\\prf_movie\\output\\banner\\assets\\billy-v2-layer.png",
+      "destination": "D:\\Youtube\\prf_movie\\Branding\\Banner\\Assets\\billy-v2-layer.png",
+      "bytes": 172278,
+      "sha256": "a1905fc917b28228081e9c8f1e1785e4a903c46652ba6ef0d537c96f59d5c758",
+      "current_sha256": "a1905fc917b28228081e9c8f1e1785e4a903c46652ba6ef0d537c96f59d5c758"
+    },
+    {
+      "source": "D:\\Youtube\\prf_movie\\output\\banner\\assets\\billy-v3-layer.png",
+      "destination": "D:\\Youtube\\prf_movie\\Branding\\Banner\\Assets\\billy-v3-layer.png",
+      "bytes": 78285,
+      "sha256": "cecad50d76d70504ab04e96f9f77b3732d877ded5b962f5aa2f40c417611d2e5",
+      "current_sha256": "cecad50d76d70504ab04e96f9f77b3732d877ded5b962f5aa2f40c417611d2e5"
+    },
+    {
+      "source": "D:\\Youtube\\prf_movie\\output\\banner\\assets\\billy-v4-layer.png",
+      "destination": "D:\\Youtube\\prf_movie\\Branding\\Banner\\Assets\\billy-v4-layer.png",
+      "bytes": 47750,
+      "sha256": "eb441b543d18c5b3c3d5be1eb5c16a09c11ca31baee6a32678794ea9965fe86a",
+      "current_sha256": "eb441b543d18c5b3c3d5be1eb5c16a09c11ca31baee6a32678794ea9965fe86a"
+    },
+    {
+      "source": "D:\\Youtube\\prf_movie\\output\\banner\\assets\\billy.jpg",
+      "destination": "D:\\Youtube\\prf_movie\\Branding\\Banner\\Assets\\billy.jpg",
+      "bytes": 14835,
+      "sha256": "8f62855284019c09618e567712403f31bd3efd33a11a448a3c054a52963cfdc5",
+      "current_sha256": "8f62855284019c09618e567712403f31bd3efd33a11a448a3c054a52963cfdc5"
+    },
+    {
+      "source": "D:\\Youtube\\prf_movie\\output\\banner\\assets\\bottom-fade.png",
+      "destination": "D:\\Youtube\\prf_movie\\Branding\\Banner\\Assets\\bottom-fade.png",
+      "bytes": 9906,
+      "sha256": "c7a24e0f646e07d071855f2d05a034bb408276b590fdd5aa4b088cd2312a318d",
+      "current_sha256": "c7a24e0f646e07d071855f2d05a034bb408276b590fdd5aa4b088cd2312a318d"
+    },
+    {
+      "source": "D:\\Youtube\\prf_movie\\output\\banner\\assets\\candyman-v3-layer.png",
+      "destination": "D:\\Youtube\\prf_movie\\Branding\\Banner\\Assets\\candyman-v3-layer.png",
+      "bytes": 201575,
+      "sha256": "98e7f5acd6a301d28313a6513cb675aa5f573f2515d038c3df9a0793444c0cd6",
+      "current_sha256": "98e7f5acd6a301d28313a6513cb675aa5f573f2515d038c3df9a0793444c0cd6"
+    },
+    {
+      "source": "D:\\Youtube\\prf_movie\\output\\banner\\assets\\candyman-v4-layer.png",
+      "destination": "D:\\Youtube\\prf_movie\\Branding\\Banner\\Assets\\candyman-v4-layer.png",
+      "bytes": 70485,
+      "sha256": "b4b13a185504f66ee37f004323726d9dee26dc1bfad144f0749037ca1f749cf0",
+      "current_sha256": "b4b13a185504f66ee37f004323726d9dee26dc1bfad144f0749037ca1f749cf0"
+    },
+    {
+      "source": "D:\\Youtube\\prf_movie\\output\\banner\\assets\\candyman.jpg",
+      "destination": "D:\\Youtube\\prf_movie\\Branding\\Banner\\Assets\\candyman.jpg",
+      "bytes": 174525,
+      "sha256": "22df7c5c5d0878120c20f9d95e1872c68e298f16746950874c5a8b28a3f652ba",
+      "current_sha256": "22df7c5c5d0878120c20f9d95e1872c68e298f16746950874c5a8b28a3f652ba"
+    },
+    {
+      "source": "D:\\Youtube\\prf_movie\\output\\banner\\assets\\chucky-v2-layer.png",
+      "destination": "D:\\Youtube\\prf_movie\\Branding\\Banner\\Assets\\chucky-v2-layer.png",
+      "bytes": 270781,
+      "sha256": "a673333308adeaa7ad499c8d6b3632fefd618b41ea645a305497c233301c15f4",
+      "current_sha256": "a673333308adeaa7ad499c8d6b3632fefd618b41ea645a305497c233301c15f4"
+    },
+    {
+      "source": "D:\\Youtube\\prf_movie\\output\\banner\\assets\\chucky-v3-layer.png",
+      "destination": "D:\\Youtube\\prf_movie\\Branding\\Banner\\Assets\\chucky-v3-layer.png",
+      "bytes": 159336,
+      "sha256": "4b4bc37a305220eb9395c0387d91e9c30172a1193d01c02b0877e849c6588c21",
+      "current_sha256": "4b4bc37a305220eb9395c0387d91e9c30172a1193d01c02b0877e849c6588c21"
+    },
+    {
+      "source": "D:\\Youtube\\prf_movie\\output\\banner\\assets\\chucky-v4-layer.png",
+      "destination": "D:\\Youtube\\prf_movie\\Branding\\Banner\\Assets\\chucky-v4-layer.png",
+      "bytes": 52306,
+      "sha256": "e4a4a9fbbe59b6ad563f00ceb37f6ccfd6db9e5ba20b922f342c733e34ac1cee",
+      "current_sha256": "e4a4a9fbbe59b6ad563f00ceb37f6ccfd6db9e5ba20b922f342c733e34ac1cee"
+    },
+    {
+      "source": "D:\\Youtube\\prf_movie\\output\\banner\\assets\\chucky.jpg",
+      "destination": "D:\\Youtube\\prf_movie\\Branding\\Banner\\Assets\\chucky.jpg",
+      "bytes": 135652,
+      "sha256": "9b5d75120d8066685556b7185336cfa2319142b4dcab00ec58251e82f5720e1b",
+      "current_sha256": "9b5d75120d8066685556b7185336cfa2319142b4dcab00ec58251e82f5720e1b"
+    },
+    {
+      "source": "D:\\Youtube\\prf_movie\\output\\banner\\assets\\freddy-panel.png",
+      "destination": "D:\\Youtube\\prf_movie\\Branding\\Banner\\Assets\\freddy-panel.png",
+      "bytes": 424164,
+      "sha256": "8e5fd564b87d386baf97ec2e69b2048f49a4d8a14c46b4420f5b123bf374d110",
+      "current_sha256": "8e5fd564b87d386baf97ec2e69b2048f49a4d8a14c46b4420f5b123bf374d110"
+    },
+    {
+      "source": "D:\\Youtube\\prf_movie\\output\\banner\\assets\\freddy-test-cutout.png",
+      "destination": "D:\\Youtube\\prf_movie\\Branding\\Banner\\Assets\\freddy-test-cutout.png",
+      "bytes": 106728,
+      "sha256": "f1fdf6174202398c4ca7f7841ce52ea1320e4216e9df80cacd699d102db9d3c2",
+      "current_sha256": "f1fdf6174202398c4ca7f7841ce52ea1320e4216e9df80cacd699d102db9d3c2"
+    },
+    {
+      "source": "D:\\Youtube\\prf_movie\\output\\banner\\assets\\freddy-v2-layer.png",
+      "destination": "D:\\Youtube\\prf_movie\\Branding\\Banner\\Assets\\freddy-v2-layer.png",
+      "bytes": 241300,
+      "sha256": "4b928270152df531aba9d17159874ade3e65211a2714e0b1d8e5a84557788b2e",
+      "current_sha256": "4b928270152df531aba9d17159874ade3e65211a2714e0b1d8e5a84557788b2e"
+    },
+    {
+      "source": "D:\\Youtube\\prf_movie\\output\\banner\\assets\\freddy-v3-layer.png",
+      "destination": "D:\\Youtube\\prf_movie\\Branding\\Banner\\Assets\\freddy-v3-layer.png",
+      "bytes": 157089,
+      "sha256": "f7cfa560fbbdffc5fc9b4ff95971dfefbe7269b466839c4417c21d4c0acac3d4",
+      "current_sha256": "f7cfa560fbbdffc5fc9b4ff95971dfefbe7269b466839c4417c21d4c0acac3d4"
+    },
+    {
+      "source": "D:\\Youtube\\prf_movie\\output\\banner\\assets\\freddy-v4-layer.png",
+      "destination": "D:\\Youtube\\prf_movie\\Branding\\Banner\\Assets\\freddy-v4-layer.png",
+      "bytes": 54347,
+      "sha256": "18595b4b8d49dbdc8812228cff947848466b8d6ab5258eabd9f80b3b2f6ee231",
+      "current_sha256": "18595b4b8d49dbdc8812228cff947848466b8d6ab5258eabd9f80b3b2f6ee231"
+    },
+    {
+      "source": "D:\\Youtube\\prf_movie\\output\\banner\\assets\\freddy.jpg",
+      "destination": "D:\\Youtube\\prf_movie\\Branding\\Banner\\Assets\\freddy.jpg",
+      "bytes": 16774,
+      "sha256": "d07d2e3bdb7e25dcf2ac295f81f11a83b706a7abdd44e5fcd5a373990c372398",
+      "current_sha256": "d07d2e3bdb7e25dcf2ac295f81f11a83b706a7abdd44e5fcd5a373990c372398"
+    },
+    {
+      "source": "D:\\Youtube\\prf_movie\\output\\banner\\assets\\ghostface-v3-layer.png",
+      "destination": "D:\\Youtube\\prf_movie\\Branding\\Banner\\Assets\\ghostface-v3-layer.png",
+      "bytes": 121351,
+      "sha256": "2703a7d34f4098aa1ebf7fc8640187295257ab39a4108b138aba0a9d93823a5c",
+      "current_sha256": "2703a7d34f4098aa1ebf7fc8640187295257ab39a4108b138aba0a9d93823a5c"
+    },
+    {
+      "source": "D:\\Youtube\\prf_movie\\output\\banner\\assets\\ghostface-v4-layer.png",
+      "destination": "D:\\Youtube\\prf_movie\\Branding\\Banner\\Assets\\ghostface-v4-layer.png",
+      "bytes": 51331,
+      "sha256": "b933f3ff4f569612fc983478cbdf8cbb9b49b756d8fabeb1f6df70114dbad3fe",
+      "current_sha256": "b933f3ff4f569612fc983478cbdf8cbb9b49b756d8fabeb1f6df70114dbad3fe"
+    },
+    {
+      "source": "D:\\Youtube\\prf_movie\\output\\banner\\assets\\ghostface.jpg",
+      "destination": "D:\\Youtube\\prf_movie\\Branding\\Banner\\Assets\\ghostface.jpg",
+      "bytes": 4819,
+      "sha256": "6026343e98e7d8fae238c205dde4f33163b7ba1ad269913c4a6904c94befa844",
+      "current_sha256": "6026343e98e7d8fae238c205dde4f33163b7ba1ad269913c4a6904c94befa844"
+    },
+    {
+      "source": "D:\\Youtube\\prf_movie\\output\\banner\\assets\\ghostface.png",
+      "destination": "D:\\Youtube\\prf_movie\\Branding\\Banner\\Assets\\ghostface.png",
+      "bytes": 91097,
+      "sha256": "bf1bb857885a55b642a98106b236c86cfd7568cee1c82eab08a468f7b4248691",
+      "current_sha256": "bf1bb857885a55b642a98106b236c86cfd7568cee1c82eab08a468f7b4248691"
+    },
+    {
+      "source": "D:\\Youtube\\prf_movie\\output\\banner\\assets\\hannibal-panel.png",
+      "destination": "D:\\Youtube\\prf_movie\\Branding\\Banner\\Assets\\hannibal-panel.png",
+      "bytes": 375387,
+      "sha256": "373d5c26ac3671aebbbef184a3ce5c2fc1c348e6a6a9f7f18de6ce145aeb63ff",
+      "current_sha256": "373d5c26ac3671aebbbef184a3ce5c2fc1c348e6a6a9f7f18de6ce145aeb63ff"
+    },
+    {
+      "source": "D:\\Youtube\\prf_movie\\output\\banner\\assets\\hannibal-v2-layer.png",
+      "destination": "D:\\Youtube\\prf_movie\\Branding\\Banner\\Assets\\hannibal-v2-layer.png",
+      "bytes": 151627,
+      "sha256": "b597aa9188e3eac1db9c0e5dec33ec1c7ba9e941da05610e33df991a7f31153b",
+      "current_sha256": "b597aa9188e3eac1db9c0e5dec33ec1c7ba9e941da05610e33df991a7f31153b"
+    },
+    {
+      "source": "D:\\Youtube\\prf_movie\\output\\banner\\assets\\hannibal-v3-layer.png",
+      "destination": "D:\\Youtube\\prf_movie\\Branding\\Banner\\Assets\\hannibal-v3-layer.png",
+      "bytes": 102506,
+      "sha256": "c9593149478052541315c9d627b7c8e573c69698ee0d7536c2a03157325e37de",
+      "current_sha256": "c9593149478052541315c9d627b7c8e573c69698ee0d7536c2a03157325e37de"
+    },
+    {
+      "source": "D:\\Youtube\\prf_movie\\output\\banner\\assets\\hannibal-v4-layer.png",
+      "destination": "D:\\Youtube\\prf_movie\\Branding\\Banner\\Assets\\hannibal-v4-layer.png",
+      "bytes": 45497,
+      "sha256": "7eebe4cee4193b3afcc6abfdafef1b86e30dafb43e6d2d537e7f557b918e0f78",
+      "current_sha256": "7eebe4cee4193b3afcc6abfdafef1b86e30dafb43e6d2d537e7f557b918e0f78"
+    },
+    {
+      "source": "D:\\Youtube\\prf_movie\\output\\banner\\assets\\hannibal.jpg",
+      "destination": "D:\\Youtube\\prf_movie\\Branding\\Banner\\Assets\\hannibal.jpg",
+      "bytes": 16178,
+      "sha256": "1dcea548287047279d82b002fb136786e2fc7e079cbd0e797f0c8dfd17b7d337",
+      "current_sha256": "1dcea548287047279d82b002fb136786e2fc7e079cbd0e797f0c8dfd17b7d337"
+    },
+    {
+      "source": "D:\\Youtube\\prf_movie\\output\\banner\\assets\\jason-v3-layer.png",
+      "destination": "D:\\Youtube\\prf_movie\\Branding\\Banner\\Assets\\jason-v3-layer.png",
+      "bytes": 193106,
+      "sha256": "ccfa7276daaafa39f95f198160734edf626465dfd12e8552d280915b79ee3e47",
+      "current_sha256": "ccfa7276daaafa39f95f198160734edf626465dfd12e8552d280915b79ee3e47"
+    },
+    {
+      "source": "D:\\Youtube\\prf_movie\\output\\banner\\assets\\jason-v4-layer.png",
+      "destination": "D:\\Youtube\\prf_movie\\Branding\\Banner\\Assets\\jason-v4-layer.png",
+      "bytes": 72974,
+      "sha256": "31ced23d35162a2ef744d4e6b2c1027b9f94f8d224f6e633a7a61797fa58bcb5",
+      "current_sha256": "31ced23d35162a2ef744d4e6b2c1027b9f94f8d224f6e633a7a61797fa58bcb5"
+    },
+    {
+      "source": "D:\\Youtube\\prf_movie\\output\\banner\\assets\\jason.jpg",
+      "destination": "D:\\Youtube\\prf_movie\\Branding\\Banner\\Assets\\jason.jpg",
+      "bytes": 53788,
+      "sha256": "e4d70fa22f6b52b360a0d0a9a58e4886ecb8e8f4af99aa81951a16e30c815882",
+      "current_sha256": "e4d70fa22f6b52b360a0d0a9a58e4886ecb8e8f4af99aa81951a16e30c815882"
+    },
+    {
+      "source": "D:\\Youtube\\prf_movie\\output\\banner\\assets\\leatherface-v2-layer.png",
+      "destination": "D:\\Youtube\\prf_movie\\Branding\\Banner\\Assets\\leatherface-v2-layer.png",
+      "bytes": 173518,
+      "sha256": "3bfd4ea16cd3e4436571c3ce1756a9f9f4c5e121f5aecfd4ca7fd681399a0451",
+      "current_sha256": "3bfd4ea16cd3e4436571c3ce1756a9f9f4c5e121f5aecfd4ca7fd681399a0451"
+    },
+    {
+      "source": "D:\\Youtube\\prf_movie\\output\\banner\\assets\\leatherface-v3-layer.png",
+      "destination": "D:\\Youtube\\prf_movie\\Branding\\Banner\\Assets\\leatherface-v3-layer.png",
+      "bytes": 164030,
+      "sha256": "0de8ba18d2071b2f6667e34504a70d62019c023ecb47ab1966518b8e0537f12b",
+      "current_sha256": "0de8ba18d2071b2f6667e34504a70d62019c023ecb47ab1966518b8e0537f12b"
+    },
+    {
+      "source": "D:\\Youtube\\prf_movie\\output\\banner\\assets\\leatherface-v4-layer.png",
+      "destination": "D:\\Youtube\\prf_movie\\Branding\\Banner\\Assets\\leatherface-v4-layer.png",
+      "bytes": 60570,
+      "sha256": "7be9e437807d3352d427796fe719328e462b7562df51f028afb1394a5ef218f1",
+      "current_sha256": "7be9e437807d3352d427796fe719328e462b7562df51f028afb1394a5ef218f1"
+    },
+    {
+      "source": "D:\\Youtube\\prf_movie\\output\\banner\\assets\\leatherface.jpg",
+      "destination": "D:\\Youtube\\prf_movie\\Branding\\Banner\\Assets\\leatherface.jpg",
+      "bytes": 107729,
+      "sha256": "fcf1bbedafa1090a64b52da414cd8ca2d8083c45feef03fbba13e5881d225e30",
+      "current_sha256": "fcf1bbedafa1090a64b52da414cd8ca2d8083c45feef03fbba13e5881d225e30"
+    },
+    {
+      "source": "D:\\Youtube\\prf_movie\\output\\banner\\assets\\myers-panel.png",
+      "destination": "D:\\Youtube\\prf_movie\\Branding\\Banner\\Assets\\myers-panel.png",
+      "bytes": 287902,
+      "sha256": "97ef61181cc5cd8934ed17c2677dc8870cf0ba355fe1fc605568f9a57cd7bc93",
+      "current_sha256": "97ef61181cc5cd8934ed17c2677dc8870cf0ba355fe1fc605568f9a57cd7bc93"
+    },
+    {
+      "source": "D:\\Youtube\\prf_movie\\output\\banner\\assets\\myers-v2-layer.png",
+      "destination": "D:\\Youtube\\prf_movie\\Branding\\Banner\\Assets\\myers-v2-layer.png",
+      "bytes": 170234,
+      "sha256": "0e3b18fefa0d3fe29b8174c755c7cb0d1992aab02001ec5007b48d0e185a7f83",
+      "current_sha256": "0e3b18fefa0d3fe29b8174c755c7cb0d1992aab02001ec5007b48d0e185a7f83"
+    },
+    {
+      "source": "D:\\Youtube\\prf_movie\\output\\banner\\assets\\myers-v3-layer.png",
+      "destination": "D:\\Youtube\\prf_movie\\Branding\\Banner\\Assets\\myers-v3-layer.png",
+      "bytes": 130941,
+      "sha256": "ac3e0d547d33f48a48a6710100e3787d3a135d4b90493e9c3fb5ea263575aef4",
+      "current_sha256": "ac3e0d547d33f48a48a6710100e3787d3a135d4b90493e9c3fb5ea263575aef4"
+    },
+    {
+      "source": "D:\\Youtube\\prf_movie\\output\\banner\\assets\\myers-v4-layer.png",
+      "destination": "D:\\Youtube\\prf_movie\\Branding\\Banner\\Assets\\myers-v4-layer.png",
+      "bytes": 55650,
+      "sha256": "afcd3d8bcb63486a83aceb20b487aca94b4bd066a52fb530bc41d39cef7bbc12",
+      "current_sha256": "afcd3d8bcb63486a83aceb20b487aca94b4bd066a52fb530bc41d39cef7bbc12"
+    },
+    {
+      "source": "D:\\Youtube\\prf_movie\\output\\banner\\assets\\myers.jpg",
+      "destination": "D:\\Youtube\\prf_movie\\Branding\\Banner\\Assets\\myers.jpg",
+      "bytes": 25036,
+      "sha256": "36d0a144c3c36a2bdfd9768517a1ed2e529487f972901571d52dfed25ced2358",
+      "current_sha256": "36d0a144c3c36a2bdfd9768517a1ed2e529487f972901571d52dfed25ced2358"
+    },
+    {
+      "source": "D:\\Youtube\\prf_movie\\output\\banner\\assets\\norman-v3-layer.png",
+      "destination": "D:\\Youtube\\prf_movie\\Branding\\Banner\\Assets\\norman-v3-layer.png",
+      "bytes": 45843,
+      "sha256": "db442be395feda3d9000a68c3f4b1c6c50ead0431ec009d7dca20bbf76eef58e",
+      "current_sha256": "db442be395feda3d9000a68c3f4b1c6c50ead0431ec009d7dca20bbf76eef58e"
+    },
+    {
+      "source": "D:\\Youtube\\prf_movie\\output\\banner\\assets\\norman-v4-layer.png",
+      "destination": "D:\\Youtube\\prf_movie\\Branding\\Banner\\Assets\\norman-v4-layer.png",
+      "bytes": 27621,
+      "sha256": "efc2a3fe82b0f203142b557183171aa98937a4c6244fe31e4c74ca4a58d2f0c0",
+      "current_sha256": "efc2a3fe82b0f203142b557183171aa98937a4c6244fe31e4c74ca4a58d2f0c0"
+    },
+    {
+      "source": "D:\\Youtube\\prf_movie\\output\\banner\\assets\\norman.jpg",
+      "destination": "D:\\Youtube\\prf_movie\\Branding\\Banner\\Assets\\norman.jpg",
+      "bytes": 95479,
+      "sha256": "c823f076700c19dd7b01993ad1086291325456a12249fbfbf2c8da2e061664ee",
+      "current_sha256": "c823f076700c19dd7b01993ad1086291325456a12249fbfbf2c8da2e061664ee"
+    },
+    {
+      "source": "D:\\Youtube\\prf_movie\\output\\banner\\assets\\nun.jpg",
+      "destination": "D:\\Youtube\\prf_movie\\Branding\\Banner\\Assets\\nun.jpg",
+      "bytes": 50381,
+      "sha256": "ddd618b7392fb3d3ff224e627db350950f57db8763441ab4397882ed2ace6bbc",
+      "current_sha256": "ddd618b7392fb3d3ff224e627db350950f57db8763441ab4397882ed2ace6bbc"
+    },
+    {
+      "source": "D:\\Youtube\\prf_movie\\output\\banner\\assets\\pennywise-panel.png",
+      "destination": "D:\\Youtube\\prf_movie\\Branding\\Banner\\Assets\\pennywise-panel.png",
+      "bytes": 359507,
+      "sha256": "f9d7eb079f9933202da215765e8d633d0f15ae695d81d7451075f6f6983c4983",
+      "current_sha256": "f9d7eb079f9933202da215765e8d633d0f15ae695d81d7451075f6f6983c4983"
+    },
+    {
+      "source": "D:\\Youtube\\prf_movie\\output\\banner\\assets\\pennywise-v2-layer.png",
+      "destination": "D:\\Youtube\\prf_movie\\Branding\\Banner\\Assets\\pennywise-v2-layer.png",
+      "bytes": 167956,
+      "sha256": "4c430e9554b6eb46fab13310dc93060cea67ffaf1665fbed587d0db46cf65c9f",
+      "current_sha256": "4c430e9554b6eb46fab13310dc93060cea67ffaf1665fbed587d0db46cf65c9f"
+    },
+    {
+      "source": "D:\\Youtube\\prf_movie\\output\\banner\\assets\\pennywise-v3-layer.png",
+      "destination": "D:\\Youtube\\prf_movie\\Branding\\Banner\\Assets\\pennywise-v3-layer.png",
+      "bytes": 102579,
+      "sha256": "6f93875edd407a7ca7529ef3f0d73d0d2c8005899d3b0960fae0727283fcfa0b",
+      "current_sha256": "6f93875edd407a7ca7529ef3f0d73d0d2c8005899d3b0960fae0727283fcfa0b"
+    },
+    {
+      "source": "D:\\Youtube\\prf_movie\\output\\banner\\assets\\pennywise-v4-layer.png",
+      "destination": "D:\\Youtube\\prf_movie\\Branding\\Banner\\Assets\\pennywise-v4-layer.png",
+      "bytes": 47499,
+      "sha256": "11f03bd80ac81387276ae4db8bf1a478d88d921418da4a3627ed271e15eefa92",
+      "current_sha256": "11f03bd80ac81387276ae4db8bf1a478d88d921418da4a3627ed271e15eefa92"
+    },
+    {
+      "source": "D:\\Youtube\\prf_movie\\output\\banner\\assets\\pennywise.jpg",
+      "destination": "D:\\Youtube\\prf_movie\\Branding\\Banner\\Assets\\pennywise.jpg",
+      "bytes": 182601,
+      "sha256": "7b61beef68593e48353f12f16a0381aa495824908e9a4b3984c2438db8d304cb",
+      "current_sha256": "7b61beef68593e48353f12f16a0381aa495824908e9a4b3984c2438db8d304cb"
+    },
+    {
+      "source": "D:\\Youtube\\prf_movie\\output\\banner\\assets\\pinhead-v2-layer.png",
+      "destination": "D:\\Youtube\\prf_movie\\Branding\\Banner\\Assets\\pinhead-v2-layer.png",
+      "bytes": 248583,
+      "sha256": "b11203d054217217854b4b6510c502b11b93d07f569f4eb8fe921d0feae3affb",
+      "current_sha256": "b11203d054217217854b4b6510c502b11b93d07f569f4eb8fe921d0feae3affb"
+    },
+    {
+      "source": "D:\\Youtube\\prf_movie\\output\\banner\\assets\\pinhead-v3-layer.png",
+      "destination": "D:\\Youtube\\prf_movie\\Branding\\Banner\\Assets\\pinhead-v3-layer.png",
+      "bytes": 149207,
+      "sha256": "3a91dea022be6b7b99911c153e665b35b4e2b58a6b6be9355803715ceda7ee24",
+      "current_sha256": "3a91dea022be6b7b99911c153e665b35b4e2b58a6b6be9355803715ceda7ee24"
+    },
+    {
+      "source": "D:\\Youtube\\prf_movie\\output\\banner\\assets\\pinhead-v4-layer.png",
+      "destination": "D:\\Youtube\\prf_movie\\Branding\\Banner\\Assets\\pinhead-v4-layer.png",
+      "bytes": 55369,
+      "sha256": "0b28dbfaeb14c77184a5c33dd8217dcff618d91939266c078a1c25a14fe0cd41",
+      "current_sha256": "0b28dbfaeb14c77184a5c33dd8217dcff618d91939266c078a1c25a14fe0cd41"
+    },
+    {
+      "source": "D:\\Youtube\\prf_movie\\output\\banner\\assets\\pinhead.jpg",
+      "destination": "D:\\Youtube\\prf_movie\\Branding\\Banner\\Assets\\pinhead.jpg",
+      "bytes": 169020,
+      "sha256": "e95367813ac0951259f46839a7836097fadcee09e2205a6280039be0c46184d2",
+      "current_sha256": "e95367813ac0951259f46839a7836097fadcee09e2205a6280039be0c46184d2"
+    },
+    {
+      "source": "D:\\Youtube\\prf_movie\\output\\banner\\assets\\regan-v3-layer.png",
+      "destination": "D:\\Youtube\\prf_movie\\Branding\\Banner\\Assets\\regan-v3-layer.png",
+      "bytes": 119116,
+      "sha256": "8a3efa1d6cb51494ac97f3eea800b1c31c098d017b666b1fdbf77e015a6e8135",
+      "current_sha256": "8a3efa1d6cb51494ac97f3eea800b1c31c098d017b666b1fdbf77e015a6e8135"
+    },
+    {
+      "source": "D:\\Youtube\\prf_movie\\output\\banner\\assets\\regan-v4-layer.png",
+      "destination": "D:\\Youtube\\prf_movie\\Branding\\Banner\\Assets\\regan-v4-layer.png",
+      "bytes": 44928,
+      "sha256": "ae2bd32c4807de334ae5a93618627d4ac86296a8ff1e2a4e07767ebb2e65cc17",
+      "current_sha256": "ae2bd32c4807de334ae5a93618627d4ac86296a8ff1e2a4e07767ebb2e65cc17"
+    },
+    {
+      "source": "D:\\Youtube\\prf_movie\\output\\banner\\assets\\regan.jpg",
+      "destination": "D:\\Youtube\\prf_movie\\Branding\\Banner\\Assets\\regan.jpg",
+      "bytes": 62230,
+      "sha256": "a15b1999630020f6885f3f254a6c8d01af1bc014070841d815e0b348c97eb61d",
+      "current_sha256": "a15b1999630020f6885f3f254a6c8d01af1bc014070841d815e0b348c97eb61d"
+    },
+    {
+      "source": "D:\\Youtube\\prf_movie\\output\\banner\\assets\\sadako-v3-layer.png",
+      "destination": "D:\\Youtube\\prf_movie\\Branding\\Banner\\Assets\\sadako-v3-layer.png",
+      "bytes": 99697,
+      "sha256": "37b4ceb2d65dc312a84d87f2154ac37e8fa71fe91281808dc2a79e45fd1bab7e",
+      "current_sha256": "37b4ceb2d65dc312a84d87f2154ac37e8fa71fe91281808dc2a79e45fd1bab7e"
+    },
+    {
+      "source": "D:\\Youtube\\prf_movie\\output\\banner\\assets\\sadako-v4-layer.png",
+      "destination": "D:\\Youtube\\prf_movie\\Branding\\Banner\\Assets\\sadako-v4-layer.png",
+      "bytes": 41695,
+      "sha256": "a9dcca7415155abb3a9d4b62f52326008332d43f89c8e18da17ba104a5aa8ca8",
+      "current_sha256": "a9dcca7415155abb3a9d4b62f52326008332d43f89c8e18da17ba104a5aa8ca8"
+    },
+    {
+      "source": "D:\\Youtube\\prf_movie\\output\\banner\\assets\\sadako.jpg",
+      "destination": "D:\\Youtube\\prf_movie\\Branding\\Banner\\Assets\\sadako.jpg",
+      "bytes": 135803,
+      "sha256": "4a8a65945dac46c1cd97f40f10daac7825923388ca1339632a914c149bcd7a79",
+      "current_sha256": "4a8a65945dac46c1cd97f40f10daac7825923388ca1339632a914c149bcd7a79"
+    },
+    {
+      "source": "D:\\Youtube\\prf_movie\\output\\banner\\assets\\v2-background.png",
+      "destination": "D:\\Youtube\\prf_movie\\Branding\\Banner\\Assets\\v2-background.png",
+      "bytes": 1774434,
+      "sha256": "ab0fe6c9c6b76d0311bb9881fc21e6de40a4f6fe97f9ab1a7feeba854a7a4230",
+      "current_sha256": "ab0fe6c9c6b76d0311bb9881fc21e6de40a4f6fe97f9ab1a7feeba854a7a4230"
+    },
+    {
+      "source": "D:\\Youtube\\prf_movie\\output\\banner\\assets\\v4-atmosphere.png",
+      "destination": "D:\\Youtube\\prf_movie\\Branding\\Banner\\Assets\\v4-atmosphere.png",
+      "bytes": 1123000,
+      "sha256": "865bf3e385b6605d53389a9922e3478bac383526110bd0e85052c1e655baf122",
+      "current_sha256": "865bf3e385b6605d53389a9922e3478bac383526110bd0e85052c1e655baf122"
+    },
+    {
+      "source": "D:\\Youtube\\prf_movie\\output\\banner\\character-png\\art.png",
+      "destination": "D:\\Youtube\\prf_movie\\Branding\\Banner\\Assets\\Characters\\art.png",
+      "bytes": 93520,
+      "sha256": "8eb1d7a893bb404dd81609461ecc5612cf8287a0231bdf1c958ec2814a45f613",
+      "current_sha256": "8eb1d7a893bb404dd81609461ecc5612cf8287a0231bdf1c958ec2814a45f613"
+    },
+    {
+      "source": "D:\\Youtube\\prf_movie\\output\\banner\\character-png\\billy.png",
+      "destination": "D:\\Youtube\\prf_movie\\Branding\\Banner\\Assets\\Characters\\billy.png",
+      "bytes": 108677,
+      "sha256": "5f5b2a19fe8bce2c7819242e07a0a459c7254fabcd4ee4ea3f66b3ed4738300d",
+      "current_sha256": "5f5b2a19fe8bce2c7819242e07a0a459c7254fabcd4ee4ea3f66b3ed4738300d"
+    },
+    {
+      "source": "D:\\Youtube\\prf_movie\\output\\banner\\character-png\\candyman.png",
+      "destination": "D:\\Youtube\\prf_movie\\Branding\\Banner\\Assets\\Characters\\candyman.png",
+      "bytes": 147812,
+      "sha256": "dd2dfb82449d767f121dc3f18b0370be4d9f99ce38f2a2b0e6283b7b9bbaf523",
+      "current_sha256": "dd2dfb82449d767f121dc3f18b0370be4d9f99ce38f2a2b0e6283b7b9bbaf523"
+    },
+    {
+      "source": "D:\\Youtube\\prf_movie\\output\\banner\\character-png\\chucky.png",
+      "destination": "D:\\Youtube\\prf_movie\\Branding\\Banner\\Assets\\Characters\\chucky.png",
+      "bytes": 179595,
+      "sha256": "337c0b2c6df8aae61ff0671f8afc78fb39d8ed8b50c20d7b6347ca70100e41a9",
+      "current_sha256": "337c0b2c6df8aae61ff0671f8afc78fb39d8ed8b50c20d7b6347ca70100e41a9"
+    },
+    {
+      "source": "D:\\Youtube\\prf_movie\\output\\banner\\character-png\\freddy.png",
+      "destination": "D:\\Youtube\\prf_movie\\Branding\\Banner\\Assets\\Characters\\freddy.png",
+      "bytes": 140086,
+      "sha256": "695ccf98907e745a221ffd2a53abffe570095063507caa094f20fd746c6b4c33",
+      "current_sha256": "695ccf98907e745a221ffd2a53abffe570095063507caa094f20fd746c6b4c33"
+    },
+    {
+      "source": "D:\\Youtube\\prf_movie\\output\\banner\\character-png\\ghostface.png",
+      "destination": "D:\\Youtube\\prf_movie\\Branding\\Banner\\Assets\\Characters\\ghostface.png",
+      "bytes": 81119,
+      "sha256": "b7f51f16f57857051ecf2f5ee8b0122ac09539a504def58bba18ca550085e18c",
+      "current_sha256": "b7f51f16f57857051ecf2f5ee8b0122ac09539a504def58bba18ca550085e18c"
+    },
+    {
+      "source": "D:\\Youtube\\prf_movie\\output\\banner\\character-png\\hannibal.png",
+      "destination": "D:\\Youtube\\prf_movie\\Branding\\Banner\\Assets\\Characters\\hannibal.png",
+      "bytes": 102449,
+      "sha256": "248a8fbfa309d20ee7ca3e97b23df62300489c45a41b9329e3bc7c880526be6b",
+      "current_sha256": "248a8fbfa309d20ee7ca3e97b23df62300489c45a41b9329e3bc7c880526be6b"
+    },
+    {
+      "source": "D:\\Youtube\\prf_movie\\output\\banner\\character-png\\jason.png",
+      "destination": "D:\\Youtube\\prf_movie\\Branding\\Banner\\Assets\\Characters\\jason.png",
+      "bytes": 74342,
+      "sha256": "baafcc59411651c15c005c3cff46afccdfcce2103ff3fbc69d3292f980ccb2b5",
+      "current_sha256": "baafcc59411651c15c005c3cff46afccdfcce2103ff3fbc69d3292f980ccb2b5"
+    },
+    {
+      "source": "D:\\Youtube\\prf_movie\\output\\banner\\character-png\\leatherface.png",
+      "destination": "D:\\Youtube\\prf_movie\\Branding\\Banner\\Assets\\Characters\\leatherface.png",
+      "bytes": 102262,
+      "sha256": "20f7424f0a736e27037f7146e1f2b1bd6249f2ea14fd1b3c0b677b243cbe6a87",
+      "current_sha256": "20f7424f0a736e27037f7146e1f2b1bd6249f2ea14fd1b3c0b677b243cbe6a87"
+    },
+    {
+      "source": "D:\\Youtube\\prf_movie\\output\\banner\\character-png\\myers.png",
+      "destination": "D:\\Youtube\\prf_movie\\Branding\\Banner\\Assets\\Characters\\myers.png",
+      "bytes": 65432,
+      "sha256": "5aff0201a624b127d2ee1155b5f7c7e87a1228b0325851e2428f1b31551c9d1d",
+      "current_sha256": "5aff0201a624b127d2ee1155b5f7c7e87a1228b0325851e2428f1b31551c9d1d"
+    },
+    {
+      "source": "D:\\Youtube\\prf_movie\\output\\banner\\character-png\\norman.png",
+      "destination": "D:\\Youtube\\prf_movie\\Branding\\Banner\\Assets\\Characters\\norman.png",
+      "bytes": 337142,
+      "sha256": "c087c2c6761ede41f383a50057857e61c500bf36f74333b1f6dc01dd107b773f",
+      "current_sha256": "c087c2c6761ede41f383a50057857e61c500bf36f74333b1f6dc01dd107b773f"
+    },
+    {
+      "source": "D:\\Youtube\\prf_movie\\output\\banner\\character-png\\pennywise.png",
+      "destination": "D:\\Youtube\\prf_movie\\Branding\\Banner\\Assets\\Characters\\pennywise.png",
+      "bytes": 57620,
+      "sha256": "dc76aba721cde56f20f52fe6f1484af3b83f5e465e4859bc9afa1296399f6d20",
+      "current_sha256": "dc76aba721cde56f20f52fe6f1484af3b83f5e465e4859bc9afa1296399f6d20"
+    },
+    {
+      "source": "D:\\Youtube\\prf_movie\\output\\banner\\character-png\\pinhead.png",
+      "destination": "D:\\Youtube\\prf_movie\\Branding\\Banner\\Assets\\Characters\\pinhead.png",
+      "bytes": 62341,
+      "sha256": "0ed59b3f991015322f3e0979eeeaf4a220143bfb28976242831d3c51d69706ca",
+      "current_sha256": "0ed59b3f991015322f3e0979eeeaf4a220143bfb28976242831d3c51d69706ca"
+    },
+    {
+      "source": "D:\\Youtube\\prf_movie\\output\\banner\\character-png\\regan.png",
+      "destination": "D:\\Youtube\\prf_movie\\Branding\\Banner\\Assets\\Characters\\regan.png",
+      "bytes": 93101,
+      "sha256": "850171783373448e2fdce9c480f8e9fc4c82511ccdc45f5b2403afc9117725df",
+      "current_sha256": "850171783373448e2fdce9c480f8e9fc4c82511ccdc45f5b2403afc9117725df"
+    },
+    {
+      "source": "D:\\Youtube\\prf_movie\\output\\banner\\character-png\\sadako.png",
+      "destination": "D:\\Youtube\\prf_movie\\Branding\\Banner\\Assets\\Characters\\sadako.png",
+      "bytes": 53337,
+      "sha256": "5443e372b7da324e6602cf5e897cd8a90dff09d8b18193f9af540cca85e86b64",
+      "current_sha256": "5443e372b7da324e6602cf5e897cd8a90dff09d8b18193f9af540cca85e86b64"
+    },
+    {
+      "source": "D:\\Youtube\\prf_movie\\PRF MOVIE\\PRF-MOVIE-Banner-2048x1152.png",
+      "destination": "D:\\Youtube\\prf_movie\\Branding\\Banner\\Final\\PRF-MOVIE-Banner-2048x1152.png",
+      "bytes": 1302356,
+      "sha256": "44455a0c2dfc60274cb59cdf92f3d18c1d71373f6632da1fd1ca39689dba7959",
+      "current_sha256": "44455a0c2dfc60274cb59cdf92f3d18c1d71373f6632da1fd1ca39689dba7959"
+    },
+    {
+      "source": "D:\\Youtube\\prf_movie\\output\\cleanup\\CLEANUP_2026-12-19.json",
+      "destination": "D:\\Youtube\\prf_movie\\Reference\\Workspace\\Reports\\CLEANUP_2026-12-19.json",
+      "bytes": 110226,
+      "sha256": "857b18e3d8dde686448788c84ca72a011dcfb0520a964f0802ce26c576c12848",
+      "current_sha256": "857b18e3d8dde686448788c84ca72a011dcfb0520a964f0802ce26c576c12848"
+    },
+    {
+      "source": "D:\\Youtube\\prf_movie\\output\\cleanup\\CLEANUP_2026-12-19.md",
+      "destination": "D:\\Youtube\\prf_movie\\Reference\\Workspace\\Reports\\CLEANUP_2026-12-19.md",
+      "bytes": 1346,
+      "sha256": "8d7061db7c5b5e38ba8183147aed408ffc550a85c86c8b712b53f74ec00cc485",
+      "current_sha256": "8d7061db7c5b5e38ba8183147aed408ffc550a85c86c8b712b53f74ec00cc485"
+    },
+    {
+      "source": "D:\\Youtube\\prf_movie\\output\\cleanup\\FOLDER_ORGANIZATION_2026-12-19.json",
+      "destination": "D:\\Youtube\\prf_movie\\Reference\\Workspace\\Reports\\FOLDER_ORGANIZATION_2026-12-19.json",
+      "bytes": 17498,
+      "sha256": "3d22ca133732c71a872bc9504b11e84f57441078090884a74f87ce5cd667df90",
+      "current_sha256": "3d22ca133732c71a872bc9504b11e84f57441078090884a74f87ce5cd667df90"
+    }
+  ],
+  "remove_empty_directories": [
+    "D:\\Youtube\\prf_movie\\output\\banner\\character-png",
+    "D:\\Youtube\\prf_movie\\output\\banner\\assets",
+    "D:\\Youtube\\prf_movie\\output\\banner",
+    "D:\\Youtube\\prf_movie\\output\\cleanup",
+    "D:\\Youtube\\prf_movie\\output",
+    "D:\\Youtube\\prf_movie\\PRF MOVIE"
+  ],
+  "film_native_hashes": {
+    "Breeder_2026\\Breeder 2026.fcproj": "e2da4e799b67fcc5df28a5072a5484d15f2da7cf80929d24b93e362ccbb905ed",
+    "Breeder_2026\\Auto-Save\\Breeder 2026-2026-12-18_01-11-19-1797531079.fcproj": "36a292af950df98aa4b7be25b869422640eadd9ac5fd6c3562a47538df038375",
+    "Breeder_2026\\Voice-Over\\Breeder 2026 - Voice-Over.scraft": "4a79e50d6315826f2d754396f3bd8c6f3e16d712099698bb9261f160696d6f18",
+    "The_Sacrifice_Game\\The Sacrifice Game.fcproj": "16e23e9e472287920d439d82d2683d2242ede8148ae3c40405efcd793ccca8df",
+    "The_Sacrifice_Game\\Auto-Save\\The Sacrifice Game-2026-12-14_08-28-44-1797211724.fcproj": "b1a023fdec0ccc18d32011abf98a3a036eb609383d2507b19c4191cf011fb438",
+    "The_Sacrifice_Game\\Voice-Over\\The Sacrifice Game - Voice-Over.scraft": "80334bda1f49b24312a8a09ab448bbee2b498b65efbc2c06ed0d333a7f2a77ba"
+  },
+  "status": "completed",
+  "intentionally_updated_source_files": [
+    "Branding\\Banner\\Tools\\build_banner.py",
+    "Branding\\Banner\\Tools\\build_v3.py",
+    "Branding\\Banner\\Tools\\build_v4.py",
+    "Branding\\Banner\\Tools\\download_assets.py",
+    "Branding\\Banner\\Tools\\fetch_v3.py",
+    "Branding\\Banner\\Tools\\more_assets.py",
+    "Branding\\Banner\\Tools\\revise_banner.py",
+    "Branding\\Banner\\Sources\\photocraft-command.json",
+    "Branding\\Banner\\Sources\\sources.json"
+  ],
+  "completed_at": "2026-12-19T08:30:15.723564",
+  "verification": {
+    "moved_files_present": 112,
+    "film_native_projects_unchanged": 6,
+    "local_links_checked": 54,
+    "old_root_folders_removed": true,
+    "native_banner_projects_unmodified": true,
+    "builders_executed": false
+  }
+}

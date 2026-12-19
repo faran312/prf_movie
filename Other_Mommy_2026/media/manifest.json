@@ -1,0 +1,20 @@
+{
+  "schema_version": 2,
+  "large_file_threshold_bytes": 26214400,
+  "policy": "Native projects in Git; local media restored at these exact workspace-relative paths.",
+  "group": "Other_Mommy_2026",
+  "path_base": "workspace-root",
+  "files": [
+    {
+      "path": "Other_Mommy_2026/Movie/Other.Mommy.2026.1080p.WEBRip.x264.AAC5.1-[YTS.GG - YTS.BZ].mp4",
+      "bytes": 1864561201,
+      "group": "Other_Mommy_2026",
+      "role": "source movie/media",
+      "local_only": true,
+      "required_by": [],
+      "required_for_editing": true
+    }
+  ],
+  "projects": [],
+  "external_references": []
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "name": "regan",
+    "page": "https://en.wikipedia.org/wiki/Regan_MacNeil?useskin=vector",
+    "image": "https://upload.wikimedia.org/wikipedia/en/6/63/ReganMacNeil_the_exorcist.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled"
+  },
+  {
+    "name": "candyman",
+    "page": "https://en.wikipedia.org/wiki/Candyman_%28character%29?useskin=vector",
+    "image": "https://upload.wikimedia.org/wikipedia/en/7/7b/Candyman_Tony_Todd.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled"
+  },
+  {
+    "name": "jason",
+    "page": "https://en.wikipedia.org/wiki/Jason_Voorhees?useskin=vector",
+    "image": "https://upload.wikimedia.org/wikipedia/en/f/f7/Jason_Voorhees_%28Ken_Kirzinger%29.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled"
+  },
+  {
+    "name": "nun",
+    "page": "https://en.wikipedia.org/wiki/The_Nun_%282018_film%29?useskin=vector",
+    "image": "https://upload.wikimedia.org/wikipedia/en/3/34/TheNunPoster.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled"
+  },
+  {
+    "name": "orlock",
+    "error": "HTTP Error 429: Too many requests (76af2b0)"
+  }
+]

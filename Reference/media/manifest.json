@@ -1,0 +1,29 @@
+{
+  "schema_version": 2,
+  "large_file_threshold_bytes": 26214400,
+  "policy": "Native projects in Git; local media restored at these exact workspace-relative paths.",
+  "group": "Reference",
+  "path_base": "workspace-root",
+  "files": [
+    {
+      "path": "Reference/IQ7/FILM ZOMBIE TERBARU 2026 ‼️ [N-DArSZye8I].mkv",
+      "bytes": 503070958,
+      "group": "Reference",
+      "role": "reference",
+      "local_only": true,
+      "required_by": [],
+      "required_for_editing": false
+    },
+    {
+      "path": "Reference/IQ7/SEMUA ORANG TIBA-TIBA TERJEBAK DI DALAM RUMAH ‼️ [jS0wqCM3j2Y].mkv",
+      "bytes": 485171268,
+      "group": "Reference",
+      "role": "reference",
+      "local_only": true,
+      "required_by": [],
+      "required_for_editing": false
+    }
+  ],
+  "projects": [],
+  "external_references": []
+}

@@ -1,0 +1,38 @@
+[
+  {
+    "name": "ghostface",
+    "error": "no image"
+  },
+  {
+    "name": "myers",
+    "page": "https://en.wikipedia.org/wiki/Michael_Myers_(Halloween)",
+    "image": "https://upload.wikimedia.org/wikipedia/en/e/e9/MichaelMyers2018.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+    "path": "D:\\Youtube\\prf_movie\\Branding\\Banner\\Assets\\myers.jpg",
+    "bytes": 25036
+  },
+  {
+    "name": "pennywise",
+    "page": "https://en.wikipedia.org/wiki/Pennywise",
+    "image": "https://upload.wikimedia.org/wikipedia/en/5/52/Pennywise_Skarsgard_and_Curry.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+    "path": "D:\\Youtube\\prf_movie\\Branding\\Banner\\Assets\\pennywise.jpg",
+    "bytes": 182601
+  },
+  {
+    "name": "freddy",
+    "page": "https://en.wikipedia.org/wiki/Freddy_Krueger",
+    "image": "https://upload.wikimedia.org/wikipedia/en/e/eb/Freddy_Krueger_%28Robert_Englund%29.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+    "path": "D:\\Youtube\\prf_movie\\Branding\\Banner\\Assets\\freddy.jpg",
+    "bytes": 16774
+  },
+  {
+    "name": "jason",
+    "error": "HTTP Error 429: Too many requests (76af2b0)"
+  },
+  {
+    "name": "hannibal",
+    "page": "https://en.wikipedia.org/wiki/Hannibal_Lecter",
+    "image": "https://upload.wikimedia.org/wikipedia/en/6/6e/Hannibal_Lecter_in_Silence_of_the_Lambs.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+    "path": "D:\\Youtube\\prf_movie\\Branding\\Banner\\Assets\\hannibal.jpg",
+    "bytes": 16178
+  }
+]
