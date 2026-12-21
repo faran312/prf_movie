@@ -6,15 +6,762 @@
   "path_base": "workspace-root",
   "files": [
     {
-      "path": "Other_Mommy_2026/Movie/Other.Mommy.2026.1080p.WEBRip.x264.AAC5.1-[YTS.GG - YTS.BZ].mp4",
-      "bytes": 1864561201,
+      "path": "Other_Mommy_2026/Final/Other Mommy 2026 - PRF Movie - YouTube 1080p.mp4",
+      "bytes": 3085919203,
+      "group": "Other_Mommy_2026",
+      "role": "delivery",
+      "local_only": true,
+      "required_by": [],
+      "required_for_editing": false,
+      "sha256": "51b48caf320b67ce3ad5aef7c64bf0827fd56d5e95040ea48774dd5867837af3"
+    },
+    {
+      "path": "Other_Mommy_2026/Final/Other Mommy 2026 - Reframed - 480p Test.mp4",
+      "bytes": 218629740,
+      "group": "Other_Mommy_2026",
+      "role": "delivery",
+      "local_only": true,
+      "required_by": [],
+      "required_for_editing": false,
+      "sha256": "e78abf2d74850762e88925c860b2a814e4c9a751dbd42bbecf578c63ea5e9068"
+    },
+    {
+      "path": "Other_Mommy_2026/Final/Other Mommy 2026 - Reframed - Slow Motion - 480p Test.mp4",
+      "bytes": 196482245,
+      "group": "Other_Mommy_2026",
+      "role": "delivery",
+      "local_only": true,
+      "required_by": [],
+      "required_for_editing": false,
+      "sha256": "ae89fd9024957c9e369ce5ea418e5e94c5ac5680bdcae5b5cc0db1d35e8cb1f0"
+    },
+    {
+      "path": "Other_Mommy_2026/Movie/Closing Stock/01 - Mist over the headland - Pexels 7046541.mp4",
+      "bytes": 33873133,
       "group": "Other_Mommy_2026",
       "role": "source movie/media",
       "local_only": true,
-      "required_by": [],
+      "required_by": [
+        "Other_Mommy_2026/Other Mommy 2026 - 480p Test Source.fcproj",
+        "Other_Mommy_2026/Other Mommy 2026 - Before Narration Slow Motion.fcproj",
+        "Other_Mommy_2026/Other Mommy 2026 - Reframed.fcproj",
+        "Other_Mommy_2026/Other Mommy 2026.fcproj"
+      ],
       "required_for_editing": true
+    },
+    {
+      "path": "Other_Mommy_2026/Movie/Closing Stock/02 - Storm over the cliff - Pexels 6981378.mp4",
+      "bytes": 26270576,
+      "group": "Other_Mommy_2026",
+      "role": "source movie/media",
+      "local_only": true,
+      "required_by": [
+        "Other_Mommy_2026/Other Mommy 2026 - 480p Test Source.fcproj",
+        "Other_Mommy_2026/Other Mommy 2026 - Before Narration Slow Motion.fcproj",
+        "Other_Mommy_2026/Other Mommy 2026 - Reframed.fcproj",
+        "Other_Mommy_2026/Other Mommy 2026.fcproj"
+      ],
+      "required_for_editing": true
+    },
+    {
+      "path": "Other_Mommy_2026/Movie/Closing Stock/03 - Family at the railing - Pexels 9208382.mp4",
+      "bytes": 7201440,
+      "group": "Other_Mommy_2026",
+      "role": "source movie/media",
+      "local_only": true,
+      "required_by": [
+        "Other_Mommy_2026/Other Mommy 2026 - 480p Test Source.fcproj",
+        "Other_Mommy_2026/Other Mommy 2026 - Before Narration Slow Motion.fcproj",
+        "Other_Mommy_2026/Other Mommy 2026 - Reframed.fcproj",
+        "Other_Mommy_2026/Other Mommy 2026.fcproj"
+      ],
+      "required_for_editing": true
+    },
+    {
+      "path": "Other_Mommy_2026/Movie/Closing Stock/04 - Joined hands at dusk - Pexels 9361674.mp4",
+      "bytes": 10129372,
+      "group": "Other_Mommy_2026",
+      "role": "source movie/media",
+      "local_only": true,
+      "required_by": [
+        "Other_Mommy_2026/Other Mommy 2026 - 480p Test Source.fcproj",
+        "Other_Mommy_2026/Other Mommy 2026 - Before Narration Slow Motion.fcproj",
+        "Other_Mommy_2026/Other Mommy 2026 - Reframed.fcproj",
+        "Other_Mommy_2026/Other Mommy 2026.fcproj"
+      ],
+      "required_for_editing": true
+    },
+    {
+      "path": "Other_Mommy_2026/Movie/Closing Stock/05 - Wave against the rock - Pexels 14902912.mp4",
+      "bytes": 8980620,
+      "group": "Other_Mommy_2026",
+      "role": "source movie/media",
+      "local_only": true,
+      "required_by": [
+        "Other_Mommy_2026/Other Mommy 2026 - 480p Test Source.fcproj",
+        "Other_Mommy_2026/Other Mommy 2026 - Before Narration Slow Motion.fcproj",
+        "Other_Mommy_2026/Other Mommy 2026 - Reframed.fcproj",
+        "Other_Mommy_2026/Other Mommy 2026.fcproj"
+      ],
+      "required_for_editing": true
+    },
+    {
+      "path": "Other_Mommy_2026/Movie/Closing Stock/06 - Lighthouse - Pexels 1823079.mp4",
+      "bytes": 22423135,
+      "group": "Other_Mommy_2026",
+      "role": "source movie/media",
+      "local_only": true,
+      "required_by": [
+        "Other_Mommy_2026/Other Mommy 2026 - 480p Test Source.fcproj",
+        "Other_Mommy_2026/Other Mommy 2026 - Before Narration Slow Motion.fcproj",
+        "Other_Mommy_2026/Other Mommy 2026 - Reframed.fcproj",
+        "Other_Mommy_2026/Other Mommy 2026.fcproj"
+      ],
+      "required_for_editing": true
+    },
+    {
+      "path": "Other_Mommy_2026/Movie/Closing Stock/07 - Walking away together - Pexels 3327185.mp4",
+      "bytes": 17448344,
+      "group": "Other_Mommy_2026",
+      "role": "source movie/media",
+      "local_only": true,
+      "required_by": [
+        "Other_Mommy_2026/Other Mommy 2026 - 480p Test Source.fcproj",
+        "Other_Mommy_2026/Other Mommy 2026 - Before Narration Slow Motion.fcproj",
+        "Other_Mommy_2026/Other Mommy 2026 - Reframed.fcproj",
+        "Other_Mommy_2026/Other Mommy 2026.fcproj"
+      ],
+      "required_for_editing": true
+    },
+    {
+      "path": "Other_Mommy_2026/Movie/Closing Stock/08 - Gulls above the beach - Pexels 12883200.mp4",
+      "bytes": 38044148,
+      "group": "Other_Mommy_2026",
+      "role": "source movie/media",
+      "local_only": true,
+      "required_by": [
+        "Other_Mommy_2026/Other Mommy 2026 - 480p Test Source.fcproj",
+        "Other_Mommy_2026/Other Mommy 2026 - Before Narration Slow Motion.fcproj",
+        "Other_Mommy_2026/Other Mommy 2026 - Reframed.fcproj",
+        "Other_Mommy_2026/Other Mommy 2026.fcproj"
+      ],
+      "required_for_editing": true
+    },
+    {
+      "path": "Other_Mommy_2026/Movie/Closing Stock/09 - Flight into the sunset - Pexels 15326562.mp4",
+      "bytes": 6401825,
+      "group": "Other_Mommy_2026",
+      "role": "source movie/media",
+      "local_only": true,
+      "required_by": [
+        "Other_Mommy_2026/Other Mommy 2026 - 480p Test Source.fcproj",
+        "Other_Mommy_2026/Other Mommy 2026 - Before Narration Slow Motion.fcproj",
+        "Other_Mommy_2026/Other Mommy 2026 - Reframed.fcproj",
+        "Other_Mommy_2026/Other Mommy 2026.fcproj"
+      ],
+      "required_for_editing": true
+    },
+    {
+      "path": "Other_Mommy_2026/Movie/Cutaways/Axe Gang - Picture.mov",
+      "bytes": 31476099,
+      "group": "Other_Mommy_2026",
+      "role": "Axe Gang dance picture",
+      "local_only": true,
+      "required_by": [
+        "Other_Mommy_2026/Other Mommy 2026 - 480p Test Source.fcproj",
+        "Other_Mommy_2026/Other Mommy 2026 - Before Narration Slow Motion.fcproj",
+        "Other_Mommy_2026/Other Mommy 2026 - Reframed.fcproj",
+        "Other_Mommy_2026/Other Mommy 2026.fcproj"
+      ],
+      "required_for_editing": true
+    },
+    {
+      "path": "Other_Mommy_2026/Movie/Cutaways/Axe Gang - Sound.wav",
+      "bytes": 544484,
+      "group": "Other_Mommy_2026",
+      "role": "Axe Gang dance audio",
+      "local_only": true,
+      "required_by": [
+        "Other_Mommy_2026/Other Mommy 2026 - 480p Test Source.fcproj",
+        "Other_Mommy_2026/Other Mommy 2026 - Before Narration Slow Motion.fcproj",
+        "Other_Mommy_2026/Other Mommy 2026 - Reframed.fcproj",
+        "Other_Mommy_2026/Other Mommy 2026.fcproj"
+      ],
+      "required_for_editing": true
+    },
+    {
+      "bytes": 1864561201,
+      "group": "Other_Mommy_2026",
+      "local_only": true,
+      "path": "Other_Mommy_2026/Movie/Other.Mommy.2026.1080p.WEBRip.x264.AAC5.1-[YTS.GG - YTS.BZ].mp4",
+      "required_by": [],
+      "required_for_editing": true,
+      "role": "source movie/media"
+    },
+    {
+      "bytes": 4457071746,
+      "group": "Other_Mommy_2026",
+      "local_only": true,
+      "path": "Other_Mommy_2026/Movie/Other.Mommy.2026.2160p.4K.WEB.x265.10bit.AAC5.1-[YTS.GG - YTS.BZ].mkv",
+      "required_by": [
+        "Other_Mommy_2026/Other Mommy 2026 - 480p Test Source.fcproj",
+        "Other_Mommy_2026/Other Mommy 2026 - Before Narration Slow Motion.fcproj",
+        "Other_Mommy_2026/Other Mommy 2026 - Reframed.fcproj",
+        "Other_Mommy_2026/Other Mommy 2026.fcproj"
+      ],
+      "required_for_editing": true,
+      "role": "source movie/media"
+    },
+    {
+      "bytes": 57377848,
+      "group": "Other_Mommy_2026",
+      "local_only": true,
+      "path": "Other_Mommy_2026/Music/UprightPianoKW-20220221.sf2",
+      "required_by": [
+        "Other_Mommy_2026/Music/Other Mommy 2026 - Opening BGM.loopproj"
+      ],
+      "required_for_editing": true,
+      "role": "piano SoundFont",
+      "sha256": "d9f5157720963671906727ca2e12b3293fd822c831bb0de477dd1c5f3ad37108"
+    },
+    {
+      "bytes": 1234176,
+      "group": "Other_Mommy_2026",
+      "local_only": true,
+      "path": "Other_Mommy_2026/Music/tomas_herudek-horror-music-sting-scary-piano-melody-545297.mp3",
+      "required_by": [
+        "Other_Mommy_2026/Other Mommy 2026 - 480p Test Source.fcproj",
+        "Other_Mommy_2026/Other Mommy 2026 - Before Narration Slow Motion.fcproj",
+        "Other_Mommy_2026/Other Mommy 2026 - Reframed.fcproj",
+        "Other_Mommy_2026/Other Mommy 2026.fcproj"
+      ],
+      "required_for_editing": true,
+      "role": "original Pixabay sound effect",
+      "sha256": "d84e2775d1d3b2c14d24d7ea2ef44562f89192452bfc6c04e41efad667164053"
+    },
+    {
+      "path": "Other_Mommy_2026/Music/unfa-braam-647712.flac",
+      "bytes": 450891,
+      "group": "Other_Mommy_2026",
+      "role": "CC0 opening title sound effect",
+      "local_only": true,
+      "required_by": [
+        "Other_Mommy_2026/Other Mommy 2026 - 480p Test Source.fcproj",
+        "Other_Mommy_2026/Other Mommy 2026 - Before Narration Slow Motion.fcproj",
+        "Other_Mommy_2026/Other Mommy 2026 - Reframed.fcproj",
+        "Other_Mommy_2026/Other Mommy 2026.fcproj"
+      ],
+      "required_for_editing": true,
+      "sha256": "cf56d34c1b429cb8474213fa631d3d3d14d7e0a513024813ec269ee6ef549c34"
+    },
+    {
+      "path": "Other_Mommy_2026/Music/universfield-dark-crime-piano-30s-363000.mp3",
+      "bytes": 962304,
+      "group": "Other_Mommy_2026",
+      "role": "original Pixabay closing piano",
+      "local_only": true,
+      "required_by": [],
+      "required_for_editing": false,
+      "sha256": "363a35f735ba11a2c584dd5acb3cd3b5d9edf1494fa4b978d659f0968070ee5d"
+    },
+    {
+      "bytes": 5496948,
+      "group": "Other_Mommy_2026",
+      "local_only": true,
+      "path": "Other_Mommy_2026/Voice-Over/Audio Files/VO CLOSING.wav",
+      "required_by": [
+        "Other_Mommy_2026/Voice-Over/Other Mommy 2026 - Voice-Over.scraft"
+      ],
+      "required_for_editing": true,
+      "role": "voice-over media"
+    },
+    {
+      "bytes": 7790708,
+      "group": "Other_Mommy_2026",
+      "local_only": true,
+      "path": "Other_Mommy_2026/Voice-Over/Audio Files/VO OPENING.wav",
+      "required_by": [
+        "Other_Mommy_2026/Voice-Over/Other Mommy 2026 - Voice-Over.scraft"
+      ],
+      "required_for_editing": true,
+      "role": "voice-over media"
+    },
+    {
+      "bytes": 9748596,
+      "group": "Other_Mommy_2026",
+      "local_only": true,
+      "path": "Other_Mommy_2026/Voice-Over/Audio Files/VO PART 1.wav",
+      "required_by": [
+        "Other_Mommy_2026/Voice-Over/Other Mommy 2026 - Voice-Over.scraft"
+      ],
+      "required_for_editing": true,
+      "role": "voice-over media"
+    },
+    {
+      "bytes": 28602484,
+      "group": "Other_Mommy_2026",
+      "local_only": true,
+      "path": "Other_Mommy_2026/Voice-Over/Audio Files/VO PART 2.wav",
+      "required_by": [
+        "Other_Mommy_2026/Voice-Over/Other Mommy 2026 - Voice-Over.scraft"
+      ],
+      "required_for_editing": true,
+      "role": "voice-over media"
+    },
+    {
+      "bytes": 38305908,
+      "group": "Other_Mommy_2026",
+      "local_only": true,
+      "path": "Other_Mommy_2026/Voice-Over/Audio Files/VO PART 3.wav",
+      "required_by": [
+        "Other_Mommy_2026/Voice-Over/Other Mommy 2026 - Voice-Over.scraft"
+      ],
+      "required_for_editing": true,
+      "role": "voice-over media"
+    },
+    {
+      "bytes": 44679284,
+      "group": "Other_Mommy_2026",
+      "local_only": true,
+      "path": "Other_Mommy_2026/Voice-Over/Audio Files/VO PART 4.wav",
+      "required_by": [
+        "Other_Mommy_2026/Voice-Over/Other Mommy 2026 - Voice-Over.scraft"
+      ],
+      "required_for_editing": true,
+      "role": "voice-over media"
+    },
+    {
+      "bytes": 37130356,
+      "group": "Other_Mommy_2026",
+      "local_only": true,
+      "path": "Other_Mommy_2026/Voice-Over/Audio Files/VO PART 5.wav",
+      "required_by": [
+        "Other_Mommy_2026/Voice-Over/Other Mommy 2026 - Voice-Over.scraft"
+      ],
+      "required_for_editing": true,
+      "role": "voice-over media"
+    },
+    {
+      "bytes": 30765172,
+      "group": "Other_Mommy_2026",
+      "local_only": true,
+      "path": "Other_Mommy_2026/Voice-Over/Audio Files/VO PART 6.wav",
+      "required_by": [
+        "Other_Mommy_2026/Voice-Over/Other Mommy 2026 - Voice-Over.scraft"
+      ],
+      "required_for_editing": true,
+      "role": "voice-over media"
+    },
+    {
+      "bytes": 11612276,
+      "group": "Other_Mommy_2026",
+      "local_only": true,
+      "path": "Other_Mommy_2026/Voice-Over/Audio Files/VO PART 7.wav",
+      "required_by": [
+        "Other_Mommy_2026/Voice-Over/Other Mommy 2026 - Voice-Over.scraft"
+      ],
+      "required_for_editing": true,
+      "role": "voice-over media"
+    },
+    {
+      "bytes": 13606908,
+      "group": "Other_Mommy_2026",
+      "local_only": true,
+      "path": "Other_Mommy_2026/Voice-Over/Audio Files/tomas_herudek-horror-music-sting-scary-piano-melody-545297.wav",
+      "required_by": [
+        "Other_Mommy_2026/Voice-Over/Other Mommy 2026 - Voice-Over.scraft"
+      ],
+      "required_for_editing": true,
+      "role": "SoundCraft managed opening music",
+      "sha256": "e31fd8d8265df8fff3c701a52e93551a029e1efebbee2e36bab69bc11a11bf66"
+    },
+    {
+      "path": "Other_Mommy_2026/Voice-Over/Audio Files/universfield-dark-crime-piano-30s-363000.wav",
+      "bytes": 10609516,
+      "group": "Other_Mommy_2026",
+      "role": "SoundCraft managed closing music",
+      "local_only": true,
+      "required_by": [
+        "Other_Mommy_2026/Voice-Over/Other Mommy 2026 - Voice-Over.scraft"
+      ],
+      "required_for_editing": true,
+      "sha256": "0059c33fc349e1701c13aa812021da0f0e19bff0ad59dc6c62acf17db02ea67e"
+    },
+    {
+      "path": "Other_Mommy_2026/Voice-Over/Final/Other Mommy 2026 - Closing Mix.wav",
+      "bytes": 9910718,
+      "group": "Other_Mommy_2026",
+      "role": "closing stereo mix delivery",
+      "local_only": true,
+      "required_by": [
+        "Other_Mommy_2026/Other Mommy 2026 - 480p Test Source.fcproj",
+        "Other_Mommy_2026/Other Mommy 2026 - Before Narration Slow Motion.fcproj",
+        "Other_Mommy_2026/Other Mommy 2026 - Reframed.fcproj",
+        "Other_Mommy_2026/Other Mommy 2026.fcproj"
+      ],
+      "required_for_editing": true,
+      "sha256": "ebf83dbc00df1f8d84f23f409a4df8df1fb6c6d2a66890a98b83bc5894a4e826"
+    },
+    {
+      "bytes": 12913366,
+      "group": "Other_Mommy_2026",
+      "local_only": true,
+      "path": "Other_Mommy_2026/Voice-Over/Final/Other Mommy 2026 - Opening Mix.wav",
+      "required_by": [
+        "Other_Mommy_2026/Other Mommy 2026 - 480p Test Source.fcproj",
+        "Other_Mommy_2026/Other Mommy 2026 - Before Narration Slow Motion.fcproj",
+        "Other_Mommy_2026/Other Mommy 2026 - Reframed.fcproj",
+        "Other_Mommy_2026/Other Mommy 2026.fcproj"
+      ],
+      "required_for_editing": true,
+      "role": "opening stereo mix delivery",
+      "sha256": "018aa0d5b807573dc37020eb74a977bc0da68d9e7a46a1a2dc93bec5f92f9d99"
+    },
+    {
+      "bytes": 4955112,
+      "group": "Other_Mommy_2026",
+      "local_only": true,
+      "path": "Other_Mommy_2026/Voice-Over/Final/VO CLOSING.wav",
+      "required_by": [],
+      "required_for_editing": false,
+      "role": "voice-over media"
+    },
+    {
+      "bytes": 6456436,
+      "group": "Other_Mommy_2026",
+      "local_only": true,
+      "path": "Other_Mommy_2026/Voice-Over/Final/VO OPENING.wav",
+      "required_by": [],
+      "required_for_editing": false,
+      "role": "voice-over media"
+    },
+    {
+      "bytes": 8400964,
+      "group": "Other_Mommy_2026",
+      "local_only": true,
+      "path": "Other_Mommy_2026/Voice-Over/Final/VO PART 1.wav",
+      "required_by": [
+        "Other_Mommy_2026/Other Mommy 2026 - 480p Test Source.fcproj",
+        "Other_Mommy_2026/Other Mommy 2026 - Before Narration Slow Motion.fcproj",
+        "Other_Mommy_2026/Other Mommy 2026 - Reframed.fcproj",
+        "Other_Mommy_2026/Other Mommy 2026.fcproj"
+      ],
+      "required_for_editing": true,
+      "role": "voice-over media"
+    },
+    {
+      "bytes": 18785292,
+      "group": "Other_Mommy_2026",
+      "local_only": true,
+      "path": "Other_Mommy_2026/Voice-Over/Final/VO PART 2.wav",
+      "required_by": [
+        "Other_Mommy_2026/Other Mommy 2026 - 480p Test Source.fcproj",
+        "Other_Mommy_2026/Other Mommy 2026 - Before Narration Slow Motion.fcproj",
+        "Other_Mommy_2026/Other Mommy 2026 - Reframed.fcproj",
+        "Other_Mommy_2026/Other Mommy 2026.fcproj"
+      ],
+      "required_for_editing": true,
+      "role": "voice-over media"
+    },
+    {
+      "bytes": 27544320,
+      "group": "Other_Mommy_2026",
+      "local_only": true,
+      "path": "Other_Mommy_2026/Voice-Over/Final/VO PART 3.wav",
+      "required_by": [
+        "Other_Mommy_2026/Other Mommy 2026 - 480p Test Source.fcproj",
+        "Other_Mommy_2026/Other Mommy 2026 - Before Narration Slow Motion.fcproj",
+        "Other_Mommy_2026/Other Mommy 2026 - Reframed.fcproj",
+        "Other_Mommy_2026/Other Mommy 2026.fcproj"
+      ],
+      "required_for_editing": true,
+      "role": "voice-over media"
+    },
+    {
+      "bytes": 26725272,
+      "group": "Other_Mommy_2026",
+      "local_only": true,
+      "path": "Other_Mommy_2026/Voice-Over/Final/VO PART 4.wav",
+      "required_by": [
+        "Other_Mommy_2026/Other Mommy 2026 - 480p Test Source.fcproj",
+        "Other_Mommy_2026/Other Mommy 2026 - Before Narration Slow Motion.fcproj",
+        "Other_Mommy_2026/Other Mommy 2026 - Reframed.fcproj",
+        "Other_Mommy_2026/Other Mommy 2026.fcproj"
+      ],
+      "required_for_editing": true,
+      "role": "voice-over media"
+    },
+    {
+      "bytes": 27985636,
+      "group": "Other_Mommy_2026",
+      "local_only": true,
+      "path": "Other_Mommy_2026/Voice-Over/Final/VO PART 5.wav",
+      "required_by": [
+        "Other_Mommy_2026/Other Mommy 2026 - 480p Test Source.fcproj",
+        "Other_Mommy_2026/Other Mommy 2026 - Before Narration Slow Motion.fcproj",
+        "Other_Mommy_2026/Other Mommy 2026 - Reframed.fcproj",
+        "Other_Mommy_2026/Other Mommy 2026.fcproj"
+      ],
+      "required_for_editing": true,
+      "role": "voice-over media"
+    },
+    {
+      "bytes": 26289948,
+      "group": "Other_Mommy_2026",
+      "local_only": true,
+      "path": "Other_Mommy_2026/Voice-Over/Final/VO PART 6.wav",
+      "required_by": [
+        "Other_Mommy_2026/Other Mommy 2026 - 480p Test Source.fcproj",
+        "Other_Mommy_2026/Other Mommy 2026 - Before Narration Slow Motion.fcproj",
+        "Other_Mommy_2026/Other Mommy 2026 - Reframed.fcproj",
+        "Other_Mommy_2026/Other Mommy 2026.fcproj"
+      ],
+      "required_for_editing": true,
+      "role": "voice-over media"
+    },
+    {
+      "bytes": 9620908,
+      "group": "Other_Mommy_2026",
+      "local_only": true,
+      "path": "Other_Mommy_2026/Voice-Over/Final/VO PART 7.wav",
+      "required_by": [
+        "Other_Mommy_2026/Other Mommy 2026 - 480p Test Source.fcproj",
+        "Other_Mommy_2026/Other Mommy 2026 - Before Narration Slow Motion.fcproj",
+        "Other_Mommy_2026/Other Mommy 2026 - Reframed.fcproj",
+        "Other_Mommy_2026/Other Mommy 2026.fcproj"
+      ],
+      "required_for_editing": true,
+      "role": "voice-over media"
+    },
+    {
+      "bytes": 383343,
+      "group": "Other_Mommy_2026",
+      "local_only": true,
+      "path": "Other_Mommy_2026/Voice-Over/Raw/VO CLOSING.m4a",
+      "required_by": [],
+      "required_for_editing": false,
+      "role": "voice-over media"
+    },
+    {
+      "bytes": 541597,
+      "group": "Other_Mommy_2026",
+      "local_only": true,
+      "path": "Other_Mommy_2026/Voice-Over/Raw/VO OPENING.m4a",
+      "required_by": [],
+      "required_for_editing": false,
+      "role": "voice-over media"
+    },
+    {
+      "bytes": 676698,
+      "group": "Other_Mommy_2026",
+      "local_only": true,
+      "path": "Other_Mommy_2026/Voice-Over/Raw/VO PART 1.m4a",
+      "required_by": [],
+      "required_for_editing": false,
+      "role": "voice-over media"
+    },
+    {
+      "bytes": 1977688,
+      "group": "Other_Mommy_2026",
+      "local_only": true,
+      "path": "Other_Mommy_2026/Voice-Over/Raw/VO PART 2.m4a",
+      "required_by": [],
+      "required_for_editing": false,
+      "role": "voice-over media"
+    },
+    {
+      "bytes": 2647261,
+      "group": "Other_Mommy_2026",
+      "local_only": true,
+      "path": "Other_Mommy_2026/Voice-Over/Raw/VO PART 3.m4a",
+      "required_by": [],
+      "required_for_editing": false,
+      "role": "voice-over media"
+    },
+    {
+      "bytes": 3087048,
+      "group": "Other_Mommy_2026",
+      "local_only": true,
+      "path": "Other_Mommy_2026/Voice-Over/Raw/VO PART 4.m4a",
+      "required_by": [],
+      "required_for_editing": false,
+      "role": "voice-over media"
+    },
+    {
+      "bytes": 2566143,
+      "group": "Other_Mommy_2026",
+      "local_only": true,
+      "path": "Other_Mommy_2026/Voice-Over/Raw/VO PART 5.m4a",
+      "required_by": [],
+      "required_for_editing": false,
+      "role": "voice-over media"
+    },
+    {
+      "bytes": 2126921,
+      "group": "Other_Mommy_2026",
+      "local_only": true,
+      "path": "Other_Mommy_2026/Voice-Over/Raw/VO PART 6.m4a",
+      "required_by": [],
+      "required_for_editing": false,
+      "role": "voice-over media"
+    },
+    {
+      "bytes": 805299,
+      "group": "Other_Mommy_2026",
+      "local_only": true,
+      "path": "Other_Mommy_2026/Voice-Over/Raw/VO PART 7.m4a",
+      "required_by": [],
+      "required_for_editing": false,
+      "role": "voice-over media"
     }
   ],
-  "projects": [],
+  "projects": [
+    {
+      "bytes": 34671,
+      "dependencies": [
+        "Other_Mommy_2026/Music/UprightPianoKW-20220221.sf2"
+      ],
+      "media_storage": "linked",
+      "path": "Other_Mommy_2026/Music/Other Mommy 2026 - Opening BGM.loopproj"
+    },
+    {
+      "path": "Other_Mommy_2026/Other Mommy 2026 - 480p Test Source.fcproj",
+      "bytes": 2674943,
+      "dependencies": [
+        "Other_Mommy_2026/Movie/Closing Stock/01 - Mist over the headland - Pexels 7046541.mp4",
+        "Other_Mommy_2026/Movie/Closing Stock/02 - Storm over the cliff - Pexels 6981378.mp4",
+        "Other_Mommy_2026/Movie/Closing Stock/03 - Family at the railing - Pexels 9208382.mp4",
+        "Other_Mommy_2026/Movie/Closing Stock/04 - Joined hands at dusk - Pexels 9361674.mp4",
+        "Other_Mommy_2026/Movie/Closing Stock/05 - Wave against the rock - Pexels 14902912.mp4",
+        "Other_Mommy_2026/Movie/Closing Stock/06 - Lighthouse - Pexels 1823079.mp4",
+        "Other_Mommy_2026/Movie/Closing Stock/07 - Walking away together - Pexels 3327185.mp4",
+        "Other_Mommy_2026/Movie/Closing Stock/08 - Gulls above the beach - Pexels 12883200.mp4",
+        "Other_Mommy_2026/Movie/Closing Stock/09 - Flight into the sunset - Pexels 15326562.mp4",
+        "Other_Mommy_2026/Movie/Cutaways/Axe Gang - Picture.mov",
+        "Other_Mommy_2026/Movie/Cutaways/Axe Gang - Sound.wav",
+        "Other_Mommy_2026/Movie/Other.Mommy.2026.2160p.4K.WEB.x265.10bit.AAC5.1-[YTS.GG - YTS.BZ].mkv",
+        "Other_Mommy_2026/Music/tomas_herudek-horror-music-sting-scary-piano-melody-545297.mp3",
+        "Other_Mommy_2026/Music/unfa-braam-647712.flac",
+        "Other_Mommy_2026/Voice-Over/Final/Other Mommy 2026 - Closing Mix.wav",
+        "Other_Mommy_2026/Voice-Over/Final/Other Mommy 2026 - Opening Mix.wav",
+        "Other_Mommy_2026/Voice-Over/Final/VO PART 1.wav",
+        "Other_Mommy_2026/Voice-Over/Final/VO PART 2.wav",
+        "Other_Mommy_2026/Voice-Over/Final/VO PART 3.wav",
+        "Other_Mommy_2026/Voice-Over/Final/VO PART 4.wav",
+        "Other_Mommy_2026/Voice-Over/Final/VO PART 5.wav",
+        "Other_Mommy_2026/Voice-Over/Final/VO PART 6.wav",
+        "Other_Mommy_2026/Voice-Over/Final/VO PART 7.wav"
+      ],
+      "media_storage": "linked"
+    },
+    {
+      "path": "Other_Mommy_2026/Other Mommy 2026 - Before Narration Slow Motion.fcproj",
+      "bytes": 3254834,
+      "dependencies": [
+        "Other_Mommy_2026/Movie/Closing Stock/01 - Mist over the headland - Pexels 7046541.mp4",
+        "Other_Mommy_2026/Movie/Closing Stock/02 - Storm over the cliff - Pexels 6981378.mp4",
+        "Other_Mommy_2026/Movie/Closing Stock/03 - Family at the railing - Pexels 9208382.mp4",
+        "Other_Mommy_2026/Movie/Closing Stock/04 - Joined hands at dusk - Pexels 9361674.mp4",
+        "Other_Mommy_2026/Movie/Closing Stock/05 - Wave against the rock - Pexels 14902912.mp4",
+        "Other_Mommy_2026/Movie/Closing Stock/06 - Lighthouse - Pexels 1823079.mp4",
+        "Other_Mommy_2026/Movie/Closing Stock/07 - Walking away together - Pexels 3327185.mp4",
+        "Other_Mommy_2026/Movie/Closing Stock/08 - Gulls above the beach - Pexels 12883200.mp4",
+        "Other_Mommy_2026/Movie/Closing Stock/09 - Flight into the sunset - Pexels 15326562.mp4",
+        "Other_Mommy_2026/Movie/Cutaways/Axe Gang - Picture.mov",
+        "Other_Mommy_2026/Movie/Cutaways/Axe Gang - Sound.wav",
+        "Other_Mommy_2026/Movie/Other.Mommy.2026.2160p.4K.WEB.x265.10bit.AAC5.1-[YTS.GG - YTS.BZ].mkv",
+        "Other_Mommy_2026/Music/tomas_herudek-horror-music-sting-scary-piano-melody-545297.mp3",
+        "Other_Mommy_2026/Music/unfa-braam-647712.flac",
+        "Other_Mommy_2026/Voice-Over/Final/Other Mommy 2026 - Closing Mix.wav",
+        "Other_Mommy_2026/Voice-Over/Final/Other Mommy 2026 - Opening Mix.wav",
+        "Other_Mommy_2026/Voice-Over/Final/VO PART 1.wav",
+        "Other_Mommy_2026/Voice-Over/Final/VO PART 2.wav",
+        "Other_Mommy_2026/Voice-Over/Final/VO PART 3.wav",
+        "Other_Mommy_2026/Voice-Over/Final/VO PART 4.wav",
+        "Other_Mommy_2026/Voice-Over/Final/VO PART 5.wav",
+        "Other_Mommy_2026/Voice-Over/Final/VO PART 6.wav",
+        "Other_Mommy_2026/Voice-Over/Final/VO PART 7.wav"
+      ],
+      "media_storage": "linked"
+    },
+    {
+      "path": "Other_Mommy_2026/Other Mommy 2026 - Reframed.fcproj",
+      "bytes": 3395774,
+      "dependencies": [
+        "Other_Mommy_2026/Movie/Closing Stock/01 - Mist over the headland - Pexels 7046541.mp4",
+        "Other_Mommy_2026/Movie/Closing Stock/02 - Storm over the cliff - Pexels 6981378.mp4",
+        "Other_Mommy_2026/Movie/Closing Stock/03 - Family at the railing - Pexels 9208382.mp4",
+        "Other_Mommy_2026/Movie/Closing Stock/04 - Joined hands at dusk - Pexels 9361674.mp4",
+        "Other_Mommy_2026/Movie/Closing Stock/05 - Wave against the rock - Pexels 14902912.mp4",
+        "Other_Mommy_2026/Movie/Closing Stock/06 - Lighthouse - Pexels 1823079.mp4",
+        "Other_Mommy_2026/Movie/Closing Stock/07 - Walking away together - Pexels 3327185.mp4",
+        "Other_Mommy_2026/Movie/Closing Stock/08 - Gulls above the beach - Pexels 12883200.mp4",
+        "Other_Mommy_2026/Movie/Closing Stock/09 - Flight into the sunset - Pexels 15326562.mp4",
+        "Other_Mommy_2026/Movie/Cutaways/Axe Gang - Picture.mov",
+        "Other_Mommy_2026/Movie/Cutaways/Axe Gang - Sound.wav",
+        "Other_Mommy_2026/Movie/Other.Mommy.2026.2160p.4K.WEB.x265.10bit.AAC5.1-[YTS.GG - YTS.BZ].mkv",
+        "Other_Mommy_2026/Music/tomas_herudek-horror-music-sting-scary-piano-melody-545297.mp3",
+        "Other_Mommy_2026/Music/unfa-braam-647712.flac",
+        "Other_Mommy_2026/Voice-Over/Final/Other Mommy 2026 - Closing Mix.wav",
+        "Other_Mommy_2026/Voice-Over/Final/Other Mommy 2026 - Opening Mix.wav",
+        "Other_Mommy_2026/Voice-Over/Final/VO PART 1.wav",
+        "Other_Mommy_2026/Voice-Over/Final/VO PART 2.wav",
+        "Other_Mommy_2026/Voice-Over/Final/VO PART 3.wav",
+        "Other_Mommy_2026/Voice-Over/Final/VO PART 4.wav",
+        "Other_Mommy_2026/Voice-Over/Final/VO PART 5.wav",
+        "Other_Mommy_2026/Voice-Over/Final/VO PART 6.wav",
+        "Other_Mommy_2026/Voice-Over/Final/VO PART 7.wav"
+      ],
+      "media_storage": "linked"
+    },
+    {
+      "path": "Other_Mommy_2026/Other Mommy 2026.fcproj",
+      "bytes": 2584550,
+      "dependencies": [
+        "Other_Mommy_2026/Movie/Closing Stock/01 - Mist over the headland - Pexels 7046541.mp4",
+        "Other_Mommy_2026/Movie/Closing Stock/02 - Storm over the cliff - Pexels 6981378.mp4",
+        "Other_Mommy_2026/Movie/Closing Stock/03 - Family at the railing - Pexels 9208382.mp4",
+        "Other_Mommy_2026/Movie/Closing Stock/04 - Joined hands at dusk - Pexels 9361674.mp4",
+        "Other_Mommy_2026/Movie/Closing Stock/05 - Wave against the rock - Pexels 14902912.mp4",
+        "Other_Mommy_2026/Movie/Closing Stock/06 - Lighthouse - Pexels 1823079.mp4",
+        "Other_Mommy_2026/Movie/Closing Stock/07 - Walking away together - Pexels 3327185.mp4",
+        "Other_Mommy_2026/Movie/Closing Stock/08 - Gulls above the beach - Pexels 12883200.mp4",
+        "Other_Mommy_2026/Movie/Closing Stock/09 - Flight into the sunset - Pexels 15326562.mp4",
+        "Other_Mommy_2026/Movie/Cutaways/Axe Gang - Picture.mov",
+        "Other_Mommy_2026/Movie/Cutaways/Axe Gang - Sound.wav",
+        "Other_Mommy_2026/Movie/Other.Mommy.2026.2160p.4K.WEB.x265.10bit.AAC5.1-[YTS.GG - YTS.BZ].mkv",
+        "Other_Mommy_2026/Music/tomas_herudek-horror-music-sting-scary-piano-melody-545297.mp3",
+        "Other_Mommy_2026/Music/unfa-braam-647712.flac",
+        "Other_Mommy_2026/Voice-Over/Final/Other Mommy 2026 - Closing Mix.wav",
+        "Other_Mommy_2026/Voice-Over/Final/Other Mommy 2026 - Opening Mix.wav",
+        "Other_Mommy_2026/Voice-Over/Final/VO PART 1.wav",
+        "Other_Mommy_2026/Voice-Over/Final/VO PART 2.wav",
+        "Other_Mommy_2026/Voice-Over/Final/VO PART 3.wav",
+        "Other_Mommy_2026/Voice-Over/Final/VO PART 4.wav",
+        "Other_Mommy_2026/Voice-Over/Final/VO PART 5.wav",
+        "Other_Mommy_2026/Voice-Over/Final/VO PART 6.wav",
+        "Other_Mommy_2026/Voice-Over/Final/VO PART 7.wav"
+      ],
+      "media_storage": "linked"
+    },
+    {
+      "path": "Other_Mommy_2026/Voice-Over/Other Mommy 2026 - Voice-Over.scraft",
+      "bytes": 382207,
+      "dependencies": [
+        "Other_Mommy_2026/Voice-Over/Audio Files/VO CLOSING.wav",
+        "Other_Mommy_2026/Voice-Over/Audio Files/VO OPENING.wav",
+        "Other_Mommy_2026/Voice-Over/Audio Files/VO PART 1.wav",
+        "Other_Mommy_2026/Voice-Over/Audio Files/VO PART 2.wav",
+        "Other_Mommy_2026/Voice-Over/Audio Files/VO PART 3.wav",
+        "Other_Mommy_2026/Voice-Over/Audio Files/VO PART 4.wav",
+        "Other_Mommy_2026/Voice-Over/Audio Files/VO PART 5.wav",
+        "Other_Mommy_2026/Voice-Over/Audio Files/VO PART 6.wav",
+        "Other_Mommy_2026/Voice-Over/Audio Files/VO PART 7.wav",
+        "Other_Mommy_2026/Voice-Over/Audio Files/tomas_herudek-horror-music-sting-scary-piano-melody-545297.wav",
+        "Other_Mommy_2026/Voice-Over/Audio Files/universfield-dark-crime-piano-30s-363000.wav"
+      ],
+      "media_storage": "linked"
+    }
+  ],
   "external_references": []
 }

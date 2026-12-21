@@ -17,14 +17,20 @@ The owner requires the following rules for subsequent work across all film proje
 - Export or re-export video only when the user requests it. A request to inspect or adjust audio authorizes that work in the project; it does not authorize a video export.
 - Verify the project identity, saved state, and latest manual edits before writing. Preserve original media and previous versions. Reopen the correct native project so the owner can review the changes in FilmCraft.
 
-## Movie footage selection — mandatory since 19 December 2026
+## Opening hook
+
+Use the [PRF MOVIE hook](OPENING_HOOK.md) by default when creating or replacing an opening hook. Choose the action and dialogue from the current film. Keep the nine alternating letter cards, synchronized channel impacts and full PRF MOVIE hold up to the first narrated frame. Existing approved edits stay as saved until the owner requests a change.
+
+The owner approved a **hook-only exception** for this pattern. The setup may run the full opening slot and the short action beats may run less than two seconds. The 8–10-second source gap is waived within the hook. The first narrated shot may return to the story after the full card. Log those boundaries. Keep the movie at normal speed. Apply the usual duration rule to that first narrated shot and both rules from there onward. Any further jumps during narration or across section joins need their own owner instruction.
+
+## Movie footage selection
 
 1. Target **2–4 seconds per selected movie excerpt**, with a **maximum finished duration of 4 seconds**. Check every excerpt individually, not just the average. Count slow motion, freezes, extensions, repetitions, and fades toward its visible duration.
 2. The next excerpt's source IN must be **8–10 seconds after the previous excerpt's source OUT**: `8 <= next_source_in - previous_source_out <= 10` seconds.
 3. Example: after selecting source `10:00–10:03`, start the next excerpt between source `10:11` and `10:13`. This is unused source-movie time, not a black or silent gap inserted into the edited timeline.
-4. Apply these rules repeatedly to hooks, VO coverage, original-film dialogue/action excerpts, Closing, and section joins in Main. Do not bypass the limits by splitting one continuous source passage, changing tracks, or repeating footage. Slow motion is permitted as described below, while preserving both limits.
+4. Outside the [Opening hook](#opening-hook) exception, apply both rules to VO coverage, original-film dialogue/action excerpts, Closing, and section joins in Main. Do not bypass the limits by splitting one continuous source passage, changing tracks, or repeating footage. Slow motion is permitted as described below, while preserving both limits.
 5. Record source IN/OUT, source gap, timeline IN/OUT, finished duration, and playback speed. Use the actual rational frame rate; verify the resulting durations in seconds after quantizing boundaries to frames.
-6. **When the 8–10-second source-gap method leaves insufficient usable footage to cover the narration, slow motion may extend an appropriate selected shot.** Apply video retiming through FilmCraft CLI, preserving the approved VO's speed, pitch, and timing. The finished shot must still target 2–4 seconds and remain no longer than 4 seconds, including fades. Example: 2 seconds of source footage at 50% speed provides 4 seconds of picture coverage.
+6. **Use normal speed by default. Never speed up movie footage.** Trim or reselect shots at 100% first. Only when the 8–10-second source gaps leave insufficient usable footage for the narration may you slow a shot, and only as much as needed. Apply picture retiming through FilmCraft CLI, preserving the approved VO's speed, pitch, and timing. The finished shot must still target 2–4 seconds and remain no longer than 4 seconds, including fades.
 7. After retiming, recalculate the actual source OUT and the next source IN; the 8–10-second gap is still measured in source-movie time, not stretched timeline time. Record the speed and resulting duration, and review the motion for readability and distracting stutter. If more coverage is still required, add further compliant excerpts. Keep original dialogue/action cues intelligible and within the duration limit; do not automatically slow linked film audio. Historical examples or continuity advice do not authorize violations of these rules.
 8. Verify compliance during each section review and again in final Main order before accepting the edit. Changes or exceptions require an explicit user instruction; the AI must not silently make an exception.
 

@@ -9,6 +9,7 @@ This directory is the central source of truth for all film projects in this work
 | [SCRIPT_WRITING_WORKFLOW.md](SCRIPT_WRITING_WORKFLOW.md) | Source-grounded Indonesian recap scripts in the owner's PRF Movie narration style |
 | [PRF_NARRATION_STYLE.md](PRF_NARRATION_STYLE.md) | Evidence-backed narrator voice, recurring wording, pacing, humor, opening, and closing |
 | [FILM_RECAP_WORKFLOW.md](FILM_RECAP_WORKFLOW.md) | Film-recap production from VO preparation through video editing, Main assembly, review, and export |
+| [OPENING_HOOK.md](OPENING_HOOK.md) | Standard PRF MOVIE hook, [editable FilmCraft starter](../Branding/Hook/PRF%20Movie%20Hook.fcproj), replacement footage, impact timing and handoff to narration |
 | [VOICE_OVER_WORKFLOW.md](VOICE_OVER_WORKFLOW.md) | Detailed SoundCraft workflow: noise, breaths, retakes, timing, processing, and VO masters |
 
 Production examples from *The Sacrifice Game* are historical evidence and technical references. Use the current film's own media, script, native settings, approved owner decisions, and work log. For narration tasks, read both the script-writing workflow and the PRF narration style profile, including the supplied/approved script references linked there.

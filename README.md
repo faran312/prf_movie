@@ -30,6 +30,7 @@ Open the directory of the film being worked on. Each film has its own directory 
 
 - [AGENTS.md](AGENTS.md): required AI instructions.
 - [workflow](workflow/README.md): central workflows and mandatory rules.
+- [PRF MOVIE opening hook](workflow/OPENING_HOOK.md) with a [reusable FilmCraft starter](Branding/Hook/PRF%20Movie%20Hook.fcproj).
 - [Reference](Reference/): shared narration and editing references.
 - [Branding](Branding/README.md): channel banner, latest delivery, editable project, source assets, and archived versions.
 - [Workspace reports](Reference/Workspace/Reports/): cleanup and organization records.

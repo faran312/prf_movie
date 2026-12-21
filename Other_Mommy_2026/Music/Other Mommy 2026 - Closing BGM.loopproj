@@ -1,0 +1,1406 @@
+{
+  "version": 3,
+  "title": "Other Mommy (2026) • Closing",
+  "tempo": 76.896935,
+  "swing": 0.0,
+  "master_pitch": 0.0,
+  "beats_per_bar": 4,
+  "beat_unit": 4,
+  "channels": [
+    {
+      "id": 1,
+      "name": "Felt piano",
+      "color": [
+        168,
+        140,
+        121
+      ],
+      "plugin": {
+        "kind": "piano",
+        "params": [
+          0.11,
+          0.32,
+          0.12,
+          4.8,
+          1.06
+        ]
+      },
+      "volume": 0.54,
+      "pan": -0.07,
+      "pitch": 0.0,
+      "muted": false,
+      "solo": false,
+      "insert": 1,
+      "settings": {
+        "max_voices": 0.0,
+        "mono": 0.0,
+        "porta": 0.0,
+        "cut": 0.0,
+        "cut_by": 0.0,
+        "arp": 0.0,
+        "arp_range": 1.0,
+        "arp_rate": 4.0,
+        "arp_gate": 0.8,
+        "arp_repeat": 1.0,
+        "echoes": 0.0,
+        "echo_time": 6.0,
+        "echo_feedback": 0.6,
+        "echo_pitch": 0.0,
+        "echo_pan": 0.0,
+        "swing": 1.0,
+        "offset": 0.0,
+        "gate": 1.0,
+        "coarse": 0.0,
+        "fine": 0.0,
+        "vel_amount": 1.0,
+        "key_low": 0.0,
+        "key_high": 127.0,
+        "fixed_vel": 0.0,
+        "bend_range": 2.0,
+        "layer": []
+      },
+      "group": ""
+    },
+    {
+      "id": 2,
+      "name": "Muted strings",
+      "color": [
+        113,
+        133,
+        138
+      ],
+      "plugin": {
+        "kind": "strings",
+        "params": [
+          0.1,
+          0.02,
+          0.42,
+          0.21,
+          4.3,
+          4.8,
+          1.72,
+          1.58
+        ]
+      },
+      "volume": 0.28,
+      "pan": 0.09,
+      "pitch": 0.0,
+      "muted": false,
+      "solo": false,
+      "insert": 2,
+      "settings": {
+        "max_voices": 0.0,
+        "mono": 0.0,
+        "porta": 0.0,
+        "cut": 0.0,
+        "cut_by": 0.0,
+        "arp": 0.0,
+        "arp_range": 1.0,
+        "arp_rate": 4.0,
+        "arp_gate": 0.8,
+        "arp_repeat": 1.0,
+        "echoes": 0.0,
+        "echo_time": 6.0,
+        "echo_feedback": 0.6,
+        "echo_pitch": 0.0,
+        "echo_pan": 0.0,
+        "swing": 1.0,
+        "offset": 0.0,
+        "gate": 1.0,
+        "coarse": 0.0,
+        "fine": 0.0,
+        "vel_amount": 1.0,
+        "key_low": 0.0,
+        "key_high": 127.0,
+        "fixed_vel": 0.0,
+        "bend_range": 2.0,
+        "layer": []
+      },
+      "group": ""
+    }
+  ],
+  "patterns": [
+    {
+      "name": "Felt piano",
+      "color": [
+        168,
+        140,
+        121
+      ],
+      "notes": {
+        "1": [
+          {
+            "start": 177,
+            "len": 391,
+            "key": 50,
+            "vel": 0.39,
+            "pan": 0.0,
+            "fine": 0.0,
+            "cutoff": 0.0,
+            "resonance": 0.0,
+            "muted": false,
+            "slide": false
+          },
+          {
+            "start": 180,
+            "len": 413,
+            "key": 57,
+            "vel": 0.34,
+            "pan": 0.0,
+            "fine": 0.0,
+            "cutoff": 0.0,
+            "resonance": 0.0,
+            "muted": false,
+            "slide": false
+          },
+          {
+            "start": 185,
+            "len": 363,
+            "key": 64,
+            "vel": 0.29,
+            "pan": 0.0,
+            "fine": 0.0,
+            "cutoff": 0.0,
+            "resonance": 0.0,
+            "muted": false,
+            "slide": false
+          },
+          {
+            "start": 193,
+            "len": 340,
+            "key": 65,
+            "vel": 0.23,
+            "pan": 0.0,
+            "fine": 0.0,
+            "cutoff": 0.0,
+            "resonance": 0.0,
+            "muted": false,
+            "slide": false
+          },
+          {
+            "start": 748,
+            "len": 497,
+            "key": 46,
+            "vel": 0.35,
+            "pan": 0.0,
+            "fine": 0.0,
+            "cutoff": 0.0,
+            "resonance": 0.0,
+            "muted": false,
+            "slide": false
+          },
+          {
+            "start": 754,
+            "len": 435,
+            "key": 53,
+            "vel": 0.29,
+            "pan": 0.0,
+            "fine": 0.0,
+            "cutoff": 0.0,
+            "resonance": 0.0,
+            "muted": false,
+            "slide": false
+          },
+          {
+            "start": 758,
+            "len": 464,
+            "key": 57,
+            "vel": 0.34,
+            "pan": 0.0,
+            "fine": 0.0,
+            "cutoff": 0.0,
+            "resonance": 0.0,
+            "muted": false,
+            "slide": false
+          },
+          {
+            "start": 768,
+            "len": 377,
+            "key": 62,
+            "vel": 0.27,
+            "pan": 0.0,
+            "fine": 0.0,
+            "cutoff": 0.0,
+            "resonance": 0.0,
+            "muted": false,
+            "slide": false
+          },
+          {
+            "start": 1469,
+            "len": 486,
+            "key": 43,
+            "vel": 0.34,
+            "pan": 0.0,
+            "fine": 0.0,
+            "cutoff": 0.0,
+            "resonance": 0.0,
+            "muted": false,
+            "slide": false
+          },
+          {
+            "start": 1476,
+            "len": 403,
+            "key": 50,
+            "vel": 0.32,
+            "pan": 0.0,
+            "fine": 0.0,
+            "cutoff": 0.0,
+            "resonance": 0.0,
+            "muted": false,
+            "slide": false
+          },
+          {
+            "start": 1480,
+            "len": 421,
+            "key": 58,
+            "vel": 0.3,
+            "pan": 0.0,
+            "fine": 0.0,
+            "cutoff": 0.0,
+            "resonance": 0.0,
+            "muted": false,
+            "slide": false
+          },
+          {
+            "start": 1928,
+            "len": 169,
+            "key": 57,
+            "vel": 0.2,
+            "pan": 0.0,
+            "fine": 0.0,
+            "cutoff": 0.0,
+            "resonance": 0.0,
+            "muted": false,
+            "slide": false
+          },
+          {
+            "start": 2253,
+            "len": 401,
+            "key": 45,
+            "vel": 0.33,
+            "pan": 0.0,
+            "fine": 0.0,
+            "cutoff": 0.0,
+            "resonance": 0.0,
+            "muted": false,
+            "slide": false
+          },
+          {
+            "start": 2256,
+            "len": 344,
+            "key": 53,
+            "vel": 0.28,
+            "pan": 0.0,
+            "fine": 0.0,
+            "cutoff": 0.0,
+            "resonance": 0.0,
+            "muted": false,
+            "slide": false
+          },
+          {
+            "start": 2266,
+            "len": 301,
+            "key": 60,
+            "vel": 0.32,
+            "pan": 0.0,
+            "fine": 0.0,
+            "cutoff": 0.0,
+            "resonance": 0.0,
+            "muted": false,
+            "slide": false
+          },
+          {
+            "start": 2272,
+            "len": 207,
+            "key": 64,
+            "vel": 0.25,
+            "pan": 0.0,
+            "fine": 0.0,
+            "cutoff": 0.0,
+            "resonance": 0.0,
+            "muted": false,
+            "slide": false
+          },
+          {
+            "start": 2947,
+            "len": 439,
+            "key": 50,
+            "vel": 0.4,
+            "pan": 0.0,
+            "fine": 0.0,
+            "cutoff": 0.0,
+            "resonance": 0.0,
+            "muted": false,
+            "slide": false
+          },
+          {
+            "start": 2952,
+            "len": 377,
+            "key": 57,
+            "vel": 0.33,
+            "pan": 0.0,
+            "fine": 0.0,
+            "cutoff": 0.0,
+            "resonance": 0.0,
+            "muted": false,
+            "slide": false
+          },
+          {
+            "start": 2959,
+            "len": 290,
+            "key": 65,
+            "vel": 0.31,
+            "pan": 0.0,
+            "fine": 0.0,
+            "cutoff": 0.0,
+            "resonance": 0.0,
+            "muted": false,
+            "slide": false
+          },
+          {
+            "start": 3132,
+            "len": 261,
+            "key": 64,
+            "vel": 0.23,
+            "pan": 0.0,
+            "fine": 0.0,
+            "cutoff": 0.0,
+            "resonance": 0.0,
+            "muted": false,
+            "slide": false
+          }
+        ]
+      },
+      "bars": 9
+    },
+    {
+      "name": "Muted strings",
+      "color": [
+        113,
+        133,
+        138
+      ],
+      "notes": {
+        "2": [
+          {
+            "start": 106,
+            "len": 745,
+            "key": 50,
+            "vel": 0.2,
+            "pan": 0.0,
+            "fine": 0.0,
+            "cutoff": 0.0,
+            "resonance": 0.0,
+            "muted": false,
+            "slide": false
+          },
+          {
+            "start": 353,
+            "len": 705,
+            "key": 57,
+            "vel": 0.18,
+            "pan": 0.0,
+            "fine": 0.0,
+            "cutoff": 0.0,
+            "resonance": 0.0,
+            "muted": false,
+            "slide": false
+          },
+          {
+            "start": 811,
+            "len": 753,
+            "key": 53,
+            "vel": 0.21,
+            "pan": 0.0,
+            "fine": 0.0,
+            "cutoff": 0.0,
+            "resonance": 0.0,
+            "muted": false,
+            "slide": false
+          },
+          {
+            "start": 1297,
+            "len": 924,
+            "key": 50,
+            "vel": 0.21,
+            "pan": 0.0,
+            "fine": 0.0,
+            "cutoff": 0.0,
+            "resonance": 0.0,
+            "muted": false,
+            "slide": false
+          },
+          {
+            "start": 1607,
+            "len": 546,
+            "key": 55,
+            "vel": 0.17,
+            "pan": 0.0,
+            "fine": 0.0,
+            "cutoff": 0.0,
+            "resonance": 0.0,
+            "muted": false,
+            "slide": false
+          },
+          {
+            "start": 2205,
+            "len": 684,
+            "key": 53,
+            "vel": 0.23,
+            "pan": 0.0,
+            "fine": 0.0,
+            "cutoff": 0.0,
+            "resonance": 0.0,
+            "muted": false,
+            "slide": false
+          },
+          {
+            "start": 2771,
+            "len": 576,
+            "key": 50,
+            "vel": 0.23,
+            "pan": 0.0,
+            "fine": 0.0,
+            "cutoff": 0.0,
+            "resonance": 0.0,
+            "muted": false,
+            "slide": false
+          },
+          {
+            "start": 3066,
+            "len": 285,
+            "key": 57,
+            "vel": 0.18,
+            "pan": 0.0,
+            "fine": 0.0,
+            "cutoff": 0.0,
+            "resonance": 0.0,
+            "muted": false,
+            "slide": false
+          }
+        ]
+      },
+      "bars": 9
+    }
+  ],
+  "tracks": [
+    {
+      "name": "Felt piano",
+      "color": [
+        168,
+        140,
+        121
+      ],
+      "muted": false,
+      "locked": false,
+      "height": 48.0
+    },
+    {
+      "name": "Muted strings",
+      "color": [
+        113,
+        133,
+        138
+      ],
+      "muted": false,
+      "locked": false,
+      "height": 48.0
+    },
+    {
+      "name": "Music under narration",
+      "color": [
+        114,
+        136,
+        153
+      ],
+      "muted": false,
+      "locked": false,
+      "height": 48.0
+    },
+    {
+      "name": "",
+      "color": [
+        86,
+        98,
+        108
+      ],
+      "muted": false,
+      "locked": false,
+      "height": 48.0
+    },
+    {
+      "name": "",
+      "color": [
+        86,
+        98,
+        108
+      ],
+      "muted": false,
+      "locked": false,
+      "height": 48.0
+    },
+    {
+      "name": "",
+      "color": [
+        86,
+        98,
+        108
+      ],
+      "muted": false,
+      "locked": false,
+      "height": 48.0
+    },
+    {
+      "name": "",
+      "color": [
+        86,
+        98,
+        108
+      ],
+      "muted": false,
+      "locked": false,
+      "height": 48.0
+    },
+    {
+      "name": "",
+      "color": [
+        86,
+        98,
+        108
+      ],
+      "muted": false,
+      "locked": false,
+      "height": 48.0
+    },
+    {
+      "name": "",
+      "color": [
+        86,
+        98,
+        108
+      ],
+      "muted": false,
+      "locked": false,
+      "height": 48.0
+    },
+    {
+      "name": "",
+      "color": [
+        86,
+        98,
+        108
+      ],
+      "muted": false,
+      "locked": false,
+      "height": 48.0
+    },
+    {
+      "name": "",
+      "color": [
+        86,
+        98,
+        108
+      ],
+      "muted": false,
+      "locked": false,
+      "height": 48.0
+    },
+    {
+      "name": "",
+      "color": [
+        86,
+        98,
+        108
+      ],
+      "muted": false,
+      "locked": false,
+      "height": 48.0
+    },
+    {
+      "name": "",
+      "color": [
+        86,
+        98,
+        108
+      ],
+      "muted": false,
+      "locked": false,
+      "height": 48.0
+    },
+    {
+      "name": "",
+      "color": [
+        86,
+        98,
+        108
+      ],
+      "muted": false,
+      "locked": false,
+      "height": 48.0
+    },
+    {
+      "name": "",
+      "color": [
+        86,
+        98,
+        108
+      ],
+      "muted": false,
+      "locked": false,
+      "height": 48.0
+    },
+    {
+      "name": "",
+      "color": [
+        86,
+        98,
+        108
+      ],
+      "muted": false,
+      "locked": false,
+      "height": 48.0
+    },
+    {
+      "name": "",
+      "color": [
+        86,
+        98,
+        108
+      ],
+      "muted": false,
+      "locked": false,
+      "height": 48.0
+    },
+    {
+      "name": "",
+      "color": [
+        86,
+        98,
+        108
+      ],
+      "muted": false,
+      "locked": false,
+      "height": 48.0
+    },
+    {
+      "name": "",
+      "color": [
+        86,
+        98,
+        108
+      ],
+      "muted": false,
+      "locked": false,
+      "height": 48.0
+    },
+    {
+      "name": "",
+      "color": [
+        86,
+        98,
+        108
+      ],
+      "muted": false,
+      "locked": false,
+      "height": 48.0
+    },
+    {
+      "name": "",
+      "color": [
+        86,
+        98,
+        108
+      ],
+      "muted": false,
+      "locked": false,
+      "height": 48.0
+    },
+    {
+      "name": "",
+      "color": [
+        86,
+        98,
+        108
+      ],
+      "muted": false,
+      "locked": false,
+      "height": 48.0
+    },
+    {
+      "name": "",
+      "color": [
+        86,
+        98,
+        108
+      ],
+      "muted": false,
+      "locked": false,
+      "height": 48.0
+    },
+    {
+      "name": "",
+      "color": [
+        86,
+        98,
+        108
+      ],
+      "muted": false,
+      "locked": false,
+      "height": 48.0
+    },
+    {
+      "name": "",
+      "color": [
+        86,
+        98,
+        108
+      ],
+      "muted": false,
+      "locked": false,
+      "height": 48.0
+    },
+    {
+      "name": "",
+      "color": [
+        86,
+        98,
+        108
+      ],
+      "muted": false,
+      "locked": false,
+      "height": 48.0
+    },
+    {
+      "name": "",
+      "color": [
+        86,
+        98,
+        108
+      ],
+      "muted": false,
+      "locked": false,
+      "height": 48.0
+    },
+    {
+      "name": "",
+      "color": [
+        86,
+        98,
+        108
+      ],
+      "muted": false,
+      "locked": false,
+      "height": 48.0
+    },
+    {
+      "name": "",
+      "color": [
+        86,
+        98,
+        108
+      ],
+      "muted": false,
+      "locked": false,
+      "height": 48.0
+    },
+    {
+      "name": "",
+      "color": [
+        86,
+        98,
+        108
+      ],
+      "muted": false,
+      "locked": false,
+      "height": 48.0
+    }
+  ],
+  "clips": [
+    {
+      "track": 0,
+      "start": 0,
+      "len": 3456,
+      "offset": 0,
+      "source": {
+        "type": "pattern",
+        "index": 0
+      },
+      "muted": false,
+      "group": 0,
+      "gain": 0.0,
+      "fade_in": 0,
+      "fade_out": 0,
+      "reversed": false,
+      "curve_in": "linear",
+      "curve_out": "linear",
+      "stretch": 1.0,
+      "transpose": 0.0,
+      "fine": 0.0,
+      "frozen": 0
+    },
+    {
+      "track": 1,
+      "start": 0,
+      "len": 3456,
+      "offset": 0,
+      "source": {
+        "type": "pattern",
+        "index": 1
+      },
+      "muted": false,
+      "group": 0,
+      "gain": 0.0,
+      "fade_in": 0,
+      "fade_out": 0,
+      "reversed": false,
+      "curve_in": "linear",
+      "curve_out": "linear",
+      "stretch": 1.0,
+      "transpose": 0.0,
+      "fine": 0.0,
+      "frozen": 0
+    },
+    {
+      "track": 2,
+      "start": 0,
+      "len": 3456,
+      "offset": 0,
+      "source": {
+        "type": "automation",
+        "index": 0
+      },
+      "muted": false,
+      "group": 0,
+      "gain": 0.0,
+      "fade_in": 0,
+      "fade_out": 0,
+      "reversed": false,
+      "curve_in": "linear",
+      "curve_out": "linear",
+      "stretch": 1.0,
+      "transpose": 0.0,
+      "fine": 0.0,
+      "frozen": 0,
+      "automation_trimmed": false
+    }
+  ],
+  "automation": [
+    {
+      "name": "Music under narration",
+      "color": [
+        206,
+        150,
+        84
+      ],
+      "target": {
+        "type": "insert-volume",
+        "insert": 0
+      },
+      "points": [
+        {
+          "tick": 0,
+          "value": 0.0
+        },
+        {
+          "tick": 92,
+          "value": 0.34
+        },
+        {
+          "tick": 201,
+          "value": 0.48
+        },
+        {
+          "tick": 806,
+          "value": 0.46
+        },
+        {
+          "tick": 1495,
+          "value": 0.44
+        },
+        {
+          "tick": 2204,
+          "value": 0.41
+        },
+        {
+          "tick": 2418,
+          "value": 0.47
+        },
+        {
+          "tick": 2806,
+          "value": 0.48
+        },
+        {
+          "tick": 2996,
+          "value": 0.48
+        },
+        {
+          "tick": 3267,
+          "value": 0.41
+        },
+        {
+          "tick": 3371,
+          "value": 0.23
+        },
+        {
+          "tick": 3452,
+          "value": 0.0
+        },
+        {
+          "tick": 3456,
+          "value": 0.0
+        }
+      ]
+    }
+  ],
+  "markers": [
+    {
+      "tick": 0,
+      "name": "Reflection",
+      "kind": "plain"
+    },
+    {
+      "tick": 1152,
+      "name": "Family",
+      "kind": "plain"
+    },
+    {
+      "tick": 2304,
+      "name": "Sign-off",
+      "kind": "plain"
+    },
+    {
+      "tick": 3456,
+      "name": "Narration end",
+      "kind": "end"
+    }
+  ],
+  "info": {
+    "author": "",
+    "genre": "",
+    "comments": ""
+  },
+  "mixer": [
+    {
+      "name": "Narration music bed",
+      "color": [
+        86,
+        99,
+        111
+      ],
+      "volume": 1.0,
+      "pan": 0.0,
+      "invert": false,
+      "width": 1.0,
+      "muted": false,
+      "solo": false,
+      "effects": [
+        {
+          "plugin": {
+            "kind": "parametric-eq",
+            "params": [
+              65.0,
+              250.0,
+              1250.0,
+              4000.0,
+              3300.0,
+              -3.8,
+              0.0,
+              -4.0,
+              0.0,
+              -5.1,
+              0.7,
+              1.0,
+              0.72,
+              1.0,
+              0.7
+            ]
+          },
+          "enabled": true,
+          "mix": 1.0,
+          "smart_disable": false
+        }
+      ],
+      "to_master": true,
+      "sends": []
+    },
+    {
+      "name": "Felt piano",
+      "color": [
+        168,
+        140,
+        121
+      ],
+      "volume": 1.0,
+      "pan": 0.0,
+      "invert": false,
+      "width": 1.0,
+      "muted": false,
+      "solo": false,
+      "effects": [
+        {
+          "plugin": {
+            "kind": "reverb",
+            "params": [
+              0.39,
+              0.76,
+              0.16,
+              1.0
+            ]
+          },
+          "enabled": true,
+          "mix": 1.0,
+          "smart_disable": false
+        }
+      ],
+      "to_master": true,
+      "sends": []
+    },
+    {
+      "name": "Muted strings",
+      "color": [
+        113,
+        133,
+        138
+      ],
+      "volume": 1.0,
+      "pan": 0.0,
+      "invert": false,
+      "width": 1.0,
+      "muted": false,
+      "solo": false,
+      "effects": [
+        {
+          "plugin": {
+            "kind": "reverb",
+            "params": [
+              0.51,
+              0.76,
+              0.12,
+              1.0
+            ]
+          },
+          "enabled": true,
+          "mix": 1.0,
+          "smart_disable": false
+        }
+      ],
+      "to_master": true,
+      "sends": []
+    },
+    {
+      "name": "",
+      "color": [
+        86,
+        99,
+        111
+      ],
+      "volume": 1.0,
+      "pan": 0.0,
+      "invert": false,
+      "width": 1.0,
+      "muted": false,
+      "solo": false,
+      "effects": [],
+      "to_master": true,
+      "sends": []
+    },
+    {
+      "name": "",
+      "color": [
+        86,
+        99,
+        111
+      ],
+      "volume": 1.0,
+      "pan": 0.0,
+      "invert": false,
+      "width": 1.0,
+      "muted": false,
+      "solo": false,
+      "effects": [],
+      "to_master": true,
+      "sends": []
+    },
+    {
+      "name": "",
+      "color": [
+        86,
+        98,
+        108
+      ],
+      "volume": 1.0,
+      "pan": 0.0,
+      "invert": false,
+      "width": 1.0,
+      "muted": false,
+      "solo": false,
+      "effects": [],
+      "to_master": true,
+      "sends": []
+    },
+    {
+      "name": "",
+      "color": [
+        86,
+        98,
+        108
+      ],
+      "volume": 1.0,
+      "pan": 0.0,
+      "invert": false,
+      "width": 1.0,
+      "muted": false,
+      "solo": false,
+      "effects": [],
+      "to_master": true,
+      "sends": []
+    },
+    {
+      "name": "",
+      "color": [
+        86,
+        98,
+        108
+      ],
+      "volume": 1.0,
+      "pan": 0.0,
+      "invert": false,
+      "width": 1.0,
+      "muted": false,
+      "solo": false,
+      "effects": [],
+      "to_master": true,
+      "sends": []
+    },
+    {
+      "name": "",
+      "color": [
+        86,
+        98,
+        108
+      ],
+      "volume": 1.0,
+      "pan": 0.0,
+      "invert": false,
+      "width": 1.0,
+      "muted": false,
+      "solo": false,
+      "effects": [],
+      "to_master": true,
+      "sends": []
+    },
+    {
+      "name": "",
+      "color": [
+        86,
+        98,
+        108
+      ],
+      "volume": 1.0,
+      "pan": 0.0,
+      "invert": false,
+      "width": 1.0,
+      "muted": false,
+      "solo": false,
+      "effects": [],
+      "to_master": true,
+      "sends": []
+    },
+    {
+      "name": "",
+      "color": [
+        86,
+        98,
+        108
+      ],
+      "volume": 1.0,
+      "pan": 0.0,
+      "invert": false,
+      "width": 1.0,
+      "muted": false,
+      "solo": false,
+      "effects": [],
+      "to_master": true,
+      "sends": []
+    },
+    {
+      "name": "",
+      "color": [
+        86,
+        98,
+        108
+      ],
+      "volume": 1.0,
+      "pan": 0.0,
+      "invert": false,
+      "width": 1.0,
+      "muted": false,
+      "solo": false,
+      "effects": [],
+      "to_master": true,
+      "sends": []
+    },
+    {
+      "name": "",
+      "color": [
+        86,
+        98,
+        108
+      ],
+      "volume": 1.0,
+      "pan": 0.0,
+      "invert": false,
+      "width": 1.0,
+      "muted": false,
+      "solo": false,
+      "effects": [],
+      "to_master": true,
+      "sends": []
+    },
+    {
+      "name": "",
+      "color": [
+        86,
+        98,
+        108
+      ],
+      "volume": 1.0,
+      "pan": 0.0,
+      "invert": false,
+      "width": 1.0,
+      "muted": false,
+      "solo": false,
+      "effects": [],
+      "to_master": true,
+      "sends": []
+    },
+    {
+      "name": "",
+      "color": [
+        86,
+        98,
+        108
+      ],
+      "volume": 1.0,
+      "pan": 0.0,
+      "invert": false,
+      "width": 1.0,
+      "muted": false,
+      "solo": false,
+      "effects": [],
+      "to_master": true,
+      "sends": []
+    },
+    {
+      "name": "",
+      "color": [
+        86,
+        98,
+        108
+      ],
+      "volume": 1.0,
+      "pan": 0.0,
+      "invert": false,
+      "width": 1.0,
+      "muted": false,
+      "solo": false,
+      "effects": [],
+      "to_master": true,
+      "sends": []
+    },
+    {
+      "name": "",
+      "color": [
+        86,
+        98,
+        108
+      ],
+      "volume": 1.0,
+      "pan": 0.0,
+      "invert": false,
+      "width": 1.0,
+      "muted": false,
+      "solo": false,
+      "effects": [],
+      "to_master": true,
+      "sends": []
+    },
+    {
+      "name": "",
+      "color": [
+        86,
+        98,
+        108
+      ],
+      "volume": 1.0,
+      "pan": 0.0,
+      "invert": false,
+      "width": 1.0,
+      "muted": false,
+      "solo": false,
+      "effects": [],
+      "to_master": true,
+      "sends": []
+    },
+    {
+      "name": "",
+      "color": [
+        86,
+        98,
+        108
+      ],
+      "volume": 1.0,
+      "pan": 0.0,
+      "invert": false,
+      "width": 1.0,
+      "muted": false,
+      "solo": false,
+      "effects": [],
+      "to_master": true,
+      "sends": []
+    },
+    {
+      "name": "",
+      "color": [
+        86,
+        98,
+        108
+      ],
+      "volume": 1.0,
+      "pan": 0.0,
+      "invert": false,
+      "width": 1.0,
+      "muted": false,
+      "solo": false,
+      "effects": [],
+      "to_master": true,
+      "sends": []
+    },
+    {
+      "name": "",
+      "color": [
+        86,
+        98,
+        108
+      ],
+      "volume": 1.0,
+      "pan": 0.0,
+      "invert": false,
+      "width": 1.0,
+      "muted": false,
+      "solo": false,
+      "effects": [],
+      "to_master": true,
+      "sends": []
+    }
+  ],
+  "controllers": [],
+  "surface": [],
+  "arrangements": [
+    {
+      "name": "Arrangement 1"
+    }
+  ],
+  "arrangement": 0,
+  "jumps": "none"
+}

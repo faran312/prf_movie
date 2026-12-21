@@ -6,14 +6,14 @@ The detailed SoundCraft procedure is in [VOICE_OVER_WORKFLOW.md](VOICE_OVER_WORK
 
 Global workflow centralized on 19 December 2026. Production examples and handoff descriptions below record the historical reference project, not the current state of every film. Read the current film's work log for its latest state.
 
-## Mandatory video-editing rules — owner update, 19 December 2026
+## Mandatory video-editing rules
 
-These requirements apply to subsequent film-recap video edits, including hooks, narrated coverage, original-film excerpts, Closing, and joins between sections in Main Edit. They take precedence over the historical examples and general pacing advice below. Change them only when the owner explicitly instructs otherwise.
+For every new or replacement Opening hook, follow the [PRF MOVIE hook workflow](OPENING_HOOK.md) and its [approved scope](MANDATORY_RULES.md#opening-hook). The general rules below apply outside that exception, including narrated coverage, original-film excerpts, Closing and joins in Main Edit. They take precedence over historical examples. Retain any explicit owner decisions specific to the film.
 
 1. **Each selected movie-picture excerpt must target 2–4 seconds, with a maximum of 4 seconds in the finished timeline.** Check each excerpt individually; a compliant average does not excuse a longer excerpt. Count its complete visible duration, including fades and any slow motion, freeze, extension, or repetition.
 2. **Leave 8–10 seconds of unused source-movie time between consecutive selected excerpts.** Calculate this from the previous excerpt's source OUT to the next excerpt's source IN: `8 s <= next_source_in - previous_source_out <= 10 s`. This is a source-selection gap, not black or silence inserted into the edit. Example: after selecting source `10:00–10:03`, the next selection starts between source `10:11` and `10:13`.
 3. Apply both checks repeatedly, including the last excerpt of one section and the first excerpt of the next. Do not bypass the source gap by splitting one continuous source passage into adjacent clips, using another video track, or repeating the previous excerpt. Slow motion is permitted to extend usable coverage as described below, but must still satisfy both the finished-duration limit and the actual source-range gap.
-4. Keep narration continuous where intended. If the 8–10-second source-gap method leaves insufficient usable footage for the narration, slow an appropriate shot through FilmCraft CLI to extend its picture coverage. Preserve the approved VO's speed, pitch, and timing. Keep each finished shot within 2–4 seconds, maximum 4 seconds including fades; add further compliant excerpts if necessary. Choose film-dialogue/action excerpts that resolve within the limit; historical advice to preserve a complete exchange does not authorize longer footage or adjacent source selections.
+4. Use normal playback speed by default. Never speed up movie footage. Trim or reselect at 100% first. Only if the 8–10-second source gaps leave insufficient footage for the narration may you slow a suitable shot through FilmCraft CLI. Use the smallest slowdown needed. Preserve the approved VO's speed, pitch, and timing. Keep each finished shot within 2–4 seconds including fades. Choose film dialogue and action that resolve within the limit.
 5. Record source IN/OUT, actual source gap, timeline IN/OUT, finished duration, and playback speed in the cue sheet. Quantize boundaries using the actual rational frame rate and check the resulting seconds, not rounded timecode labels alone. Verify both rules before accepting a section and again in final Main order.
 
 This update changes the editing workflow; it does not itself request retrospective changes to approved timelines or delivered videos.
@@ -183,17 +183,17 @@ Build a cue sheet for each section before laying down the detailed cut.
 | Story beat | Current location, people, objective, change, and result |
 | Picture evidence | Face, scar, object, sign, action, or reaction supporting the words |
 | Source range | Movie source in/out and verified source frame rate |
-| Mandatory source gap | 8–10 unused source seconds from the previous selected movie excerpt's OUT to this excerpt's IN, including section joins |
+| Mandatory source gap | Record the actual gap. Flag the approved hook boundaries. Otherwise check 8–10 unused source seconds from the previous OUT to this IN, including section joins. |
 | Film-audio window | Selected line or event, complete ending, and available quiet VO gap |
 | Timeline range | Local section in/out after any inserted time |
-| Mandatory duration / speed | Target 2–4 seconds, maximum 4 seconds after retiming and fades; record playback speed |
+| Mandatory duration / speed | Record finished duration and speed. Check hook slots against the hook plan and other shots against the 2–4-second rule, including fades. |
 | Text | Character label or film-dialogue subtitle and its timing |
 | Transition | Continuous action, scene change, time jump, or section handoff |
 | Review | Reason for the choice and any uncertainty requiring listening |
 
 Treat source-movie time, VO-file time, local section time, and Main Edit time as separate coordinates. Update the mapping after each insertion.
 
-Reference shot statistics describe a finished edit. Choose readable action and narration coverage within the mandatory 2–4-second duration and 8–10-second source-gap rules above.
+Plan the pre-narration hook separately. Choose readable narration coverage within the mandatory 2–4-second duration and 8–10-second source-gap rules above.
 
 ## 8. Create dedicated FilmCraft timelines
 
@@ -225,9 +225,13 @@ audio_time_seconds = sample_index / audio_sample_rate
 
 Keep frame indices and tick positions exact. Round only for display. Record timecodes with the sequence frame rate because `00:28:08` includes a frame field.
 
+### Build the Opening hook before laying in narration
+
+Follow [Opening hook](OPENING_HOOK.md) for the title sequence, sound, replacement footage and frame checks. Use the starter for a new project with matching settings. In an existing project, preserve the approved timelines and build the hook on a working copy. Keep the last PRF MOVIE card visible until the narrator and the first narrated picture enter together.
+
 ## 9. Cut the picture to the words and story
 
-First enforce the mandatory rules above for every selected movie excerpt: target 2–4 seconds, maximum 4 seconds in the edit, and an 8–10-second source gap from the previous excerpt. Preserve these constraints while applying the story and continuity guidance below.
+After the hook, enforce the mandatory rules above for every selected movie excerpt. Target 2–4 seconds, maximum 4 seconds in the edit, with an 8–10-second source gap between excerpts. Preserve these constraints while applying the story and continuity guidance below.
 
 1. Establish the place and people when a scene begins. Give a return to a familiar location enough visual evidence to be understood.
 2. Align named objects and characters with their first clear image. A spoken scar cue needs the scar to be visible. A speaker's name needs an identifiable face.
@@ -254,7 +258,7 @@ For each problem, choose the remedy that fits the scene.
 - Move the edit to a real source cut with enough time to read the new angle.
 - Select another useful reaction or detail shot.
 - Remove an accidental source-cut fragment at the selected range edge.
-- Use a motivated speed change when the picture benefits from it and the required original dialogue remains intelligible, while retaining the 4-second finished-duration maximum and the 8–10-second source gaps.
+- Only use slow motion if normal-speed coverage is insufficient. Keep original dialogue at normal speed and in sync.
 
 Check the result at normal playback speed. A dissolve or slow-motion setting still needs a suitable underlying shot choice.
 
@@ -290,7 +294,7 @@ Create captions only for the chosen source lines. Recalculate their local sequen
 
 The working style here used bold Arial around 42 px, white fill, black outline around 2.5 px, centered near the bottom, and approximately 8% margin. Preview at the actual sequence size and adjust for readability and existing graphics.
 
-For Opening, the owner requested no subtitles at this stage. Apply each section's current caption instructions.
+In the Opening hook, keep Indonesian dialogue subtitles within the action windows. Clear them before every PRF MOVIE card and before the narrator enters. Follow any film-specific caption instructions.
 
 ### Character labels
 
@@ -325,7 +329,7 @@ For a new agent's handoff, record what was changed, why, what was checked, and w
 
 - Check narration against the approved WAV and script, including all retained words and the last line.
 - Check every source cut, its neighboring frames, and the continuity of picture and film audio.
-- Check each selected movie excerpt's finished duration (target 2–4 seconds, maximum 4 seconds) and its 8–10-second source gap from the previous selection, including section joins. Record any violation; do not mark the section compliant while one remains.
+- Verify the [hook and narration handoff](OPENING_HOOK.md#review) separately. Check each remaining movie excerpt's finished duration (target 2–4 seconds, maximum 4 seconds) and its 8–10-second source gap from the previous selection, including section joins. Record any violation and resolve it before marking the section compliant.
 - Check that selected objects, faces, and reactions are readable at their narration cues.
 - Check every original film-dialogue window and subtitle interval for sync and narrator silence.
 - Check graphics, labels, images, black transitions, and the section's final action.
@@ -435,8 +439,10 @@ Record Python and package versions, the transcription model, and hardware requir
 - [ ] Approved individual WAV masters verified in `Final/`
 - [ ] Dedicated FilmCraft timelines cover every section
 - [ ] Faces, objects, evidence, and action match the narration
-- [ ] Every selected movie excerpt targets 2–4 seconds and is no longer than 4 seconds after retiming/fades
-- [ ] Consecutive movie excerpts have 8–10 seconds of unused source time between previous OUT and next IN, including Main section joins
+- [ ] No movie shot exceeds 100% speed and each slowdown fills a verified coverage shortage
+- [ ] The Opening uses the [PRF MOVIE hook](OPENING_HOOK.md) or the owner's chosen alternative. All action slots are filled, impacts align with the lettering and the full card holds until the VO.
+- [ ] Outside the documented hook exception, every selected movie excerpt targets 2–4 seconds and is no longer than 4 seconds after retiming/fades
+- [ ] Outside the documented hook exception, consecutive movie excerpts have 8–10 seconds of unused source time between previous OUT and next IN, including Main section joins
 - [ ] Slow motion used to extend narration coverage preserves VO timing, stays within 4 seconds per shot, and uses actual source ranges for the 8–10-second gap check
 - [ ] All sections checked for rough cuts and accidental brief angle changes
 - [ ] Film-dialogue windows preserve complete lines and speech sync

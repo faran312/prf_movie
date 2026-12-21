@@ -22,6 +22,17 @@
       "local_only": true,
       "required_by": [],
       "required_for_editing": false
+    },
+    {
+      "path": "Branding/Hook/unfa-braam-647712.flac",
+      "bytes": 450891,
+      "group": "Branding",
+      "role": "asset/archive",
+      "local_only": true,
+      "required_by": [
+        "Branding/Hook/PRF Movie Hook.fcproj"
+      ],
+      "required_for_editing": true
     }
   ],
   "projects": [
@@ -48,6 +59,14 @@
       "bytes": 3364585,
       "dependencies": [],
       "media_storage": "embedded native package"
+    },
+    {
+      "path": "Branding/Hook/PRF Movie Hook.fcproj",
+      "bytes": 77002,
+      "dependencies": [
+        "Branding/Hook/unfa-braam-647712.flac"
+      ],
+      "media_storage": "linked"
     }
   ],
   "external_references": []

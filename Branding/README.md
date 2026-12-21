@@ -2,6 +2,10 @@
 
 Channel-wide artwork is grouped here. Film-specific thumbnails remain inside their corresponding film directories.
 
+## Opening hook
+
+The [FilmCraft starter](Hook/PRF%20Movie%20Hook.fcproj) and [shared impact](Hook/unfa-braam-647712.flac) are a pair. Use the [global hook workflow](../workflow/OPENING_HOOK.md) to fill the ten marked ranges with each film's picture and sound. Save changes in the film's own project.
+
 ## Banner
 
 | Location | Contents |

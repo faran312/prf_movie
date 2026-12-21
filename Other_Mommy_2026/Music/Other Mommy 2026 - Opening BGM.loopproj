@@ -1,0 +1,1736 @@
+{
+  "version": 3,
+  "title": "Other Mommy (2026) • Opening",
+  "tempo": 78.687546,
+  "swing": 0.0,
+  "master_pitch": 0.0,
+  "beats_per_bar": 4,
+  "beat_unit": 4,
+  "channels": [
+    {
+      "id": 1,
+      "name": "Upright piano",
+      "color": [
+        168,
+        137,
+        114
+      ],
+      "plugin": {
+        "kind": "sound-font",
+        "params": [
+          0.0,
+          0.0,
+          0.005,
+          0.3,
+          0.7,
+          0.2
+        ],
+        "sample": "/Users/farid/Projects/Youtube/prf_movie/Other_Mommy_2026/Music/UprightPianoKW-20220221.sf2"
+      },
+      "volume": 0.75,
+      "pan": 0.0,
+      "pitch": 0.0,
+      "muted": false,
+      "solo": false,
+      "insert": 1,
+      "settings": {
+        "max_voices": 0.0,
+        "mono": 0.0,
+        "porta": 0.0,
+        "cut": 0.0,
+        "cut_by": 0.0,
+        "arp": 0.0,
+        "arp_range": 1.0,
+        "arp_rate": 4.0,
+        "arp_gate": 0.8,
+        "arp_repeat": 1.0,
+        "echoes": 0.0,
+        "echo_time": 6.0,
+        "echo_feedback": 0.6,
+        "echo_pitch": 0.0,
+        "echo_pan": 0.0,
+        "swing": 1.0,
+        "offset": 0.0,
+        "gate": 1.0,
+        "coarse": 0.0,
+        "fine": 0.0,
+        "vel_amount": 1.0,
+        "key_low": 0.0,
+        "key_high": 127.0,
+        "fixed_vel": 0.0,
+        "bend_range": 2.0,
+        "layer": []
+      },
+      "group": ""
+    }
+  ],
+  "patterns": [
+    {
+      "name": "Opening • Close-position piano",
+      "color": [
+        168,
+        137,
+        114
+      ],
+      "notes": {
+        "1": [
+          {
+            "start": 11,
+            "len": 340,
+            "key": 50,
+            "vel": 0.42,
+            "pan": 0.0,
+            "fine": 0.0,
+            "cutoff": 0.0,
+            "resonance": 0.0,
+            "muted": false,
+            "slide": false
+          },
+          {
+            "start": 28,
+            "len": 133,
+            "key": 65,
+            "vel": 0.52,
+            "pan": 0.0,
+            "fine": 0.0,
+            "cutoff": 0.0,
+            "resonance": 0.0,
+            "muted": false,
+            "slide": false
+          },
+          {
+            "start": 100,
+            "len": 93,
+            "key": 57,
+            "vel": 0.32,
+            "pan": 0.0,
+            "fine": 0.0,
+            "cutoff": 0.0,
+            "resonance": 0.0,
+            "muted": false,
+            "slide": false
+          },
+          {
+            "start": 166,
+            "len": 62,
+            "key": 64,
+            "vel": 0.46,
+            "pan": 0.0,
+            "fine": 0.0,
+            "cutoff": 0.0,
+            "resonance": 0.0,
+            "muted": false,
+            "slide": false
+          },
+          {
+            "start": 228,
+            "len": 116,
+            "key": 53,
+            "vel": 0.31,
+            "pan": 0.0,
+            "fine": 0.0,
+            "cutoff": 0.0,
+            "resonance": 0.0,
+            "muted": false,
+            "slide": false
+          },
+          {
+            "start": 233,
+            "len": 117,
+            "key": 62,
+            "vel": 0.5,
+            "pan": 0.0,
+            "fine": 0.0,
+            "cutoff": 0.0,
+            "resonance": 0.0,
+            "muted": false,
+            "slide": false
+          },
+          {
+            "start": 391,
+            "len": 328,
+            "key": 53,
+            "vel": 0.39,
+            "pan": 0.0,
+            "fine": 0.0,
+            "cutoff": 0.0,
+            "resonance": 0.0,
+            "muted": false,
+            "slide": false
+          },
+          {
+            "start": 400,
+            "len": 116,
+            "key": 62,
+            "vel": 0.48,
+            "pan": 0.0,
+            "fine": 0.0,
+            "cutoff": 0.0,
+            "resonance": 0.0,
+            "muted": false,
+            "slide": false
+          },
+          {
+            "start": 487,
+            "len": 111,
+            "key": 57,
+            "vel": 0.3,
+            "pan": 0.0,
+            "fine": 0.0,
+            "cutoff": 0.0,
+            "resonance": 0.0,
+            "muted": false,
+            "slide": false
+          },
+          {
+            "start": 522,
+            "len": 64,
+            "key": 60,
+            "vel": 0.44,
+            "pan": 0.0,
+            "fine": 0.0,
+            "cutoff": 0.0,
+            "resonance": 0.0,
+            "muted": false,
+            "slide": false
+          },
+          {
+            "start": 593,
+            "len": 131,
+            "key": 64,
+            "vel": 0.48,
+            "pan": 0.0,
+            "fine": 0.0,
+            "cutoff": 0.0,
+            "resonance": 0.0,
+            "muted": false,
+            "slide": false
+          },
+          {
+            "start": 621,
+            "len": 100,
+            "key": 50,
+            "vel": 0.33,
+            "pan": 0.0,
+            "fine": 0.0,
+            "cutoff": 0.0,
+            "resonance": 0.0,
+            "muted": false,
+            "slide": false
+          },
+          {
+            "start": 774,
+            "len": 327,
+            "key": 50,
+            "vel": 0.4,
+            "pan": 0.0,
+            "fine": 0.0,
+            "cutoff": 0.0,
+            "resonance": 0.0,
+            "muted": false,
+            "slide": false
+          },
+          {
+            "start": 787,
+            "len": 90,
+            "key": 58,
+            "vel": 0.46,
+            "pan": 0.0,
+            "fine": 0.0,
+            "cutoff": 0.0,
+            "resonance": 0.0,
+            "muted": false,
+            "slide": false
+          },
+          {
+            "start": 864,
+            "len": 125,
+            "key": 55,
+            "vel": 0.33,
+            "pan": 0.0,
+            "fine": 0.0,
+            "cutoff": 0.0,
+            "resonance": 0.0,
+            "muted": false,
+            "slide": false
+          },
+          {
+            "start": 883,
+            "len": 108,
+            "key": 62,
+            "vel": 0.51,
+            "pan": 0.0,
+            "fine": 0.0,
+            "cutoff": 0.0,
+            "resonance": 0.0,
+            "muted": false,
+            "slide": false
+          },
+          {
+            "start": 996,
+            "len": 109,
+            "key": 65,
+            "vel": 0.51,
+            "pan": 0.0,
+            "fine": 0.0,
+            "cutoff": 0.0,
+            "resonance": 0.0,
+            "muted": false,
+            "slide": false
+          },
+          {
+            "start": 1009,
+            "len": 86,
+            "key": 53,
+            "vel": 0.3,
+            "pan": 0.0,
+            "fine": 0.0,
+            "cutoff": 0.0,
+            "resonance": 0.0,
+            "muted": false,
+            "slide": false
+          },
+          {
+            "start": 1159,
+            "len": 333,
+            "key": 52,
+            "vel": 0.41,
+            "pan": 0.0,
+            "fine": 0.0,
+            "cutoff": 0.0,
+            "resonance": 0.0,
+            "muted": false,
+            "slide": false
+          },
+          {
+            "start": 1164,
+            "len": 111,
+            "key": 64,
+            "vel": 0.5,
+            "pan": 0.0,
+            "fine": 0.0,
+            "cutoff": 0.0,
+            "resonance": 0.0,
+            "muted": false,
+            "slide": false
+          },
+          {
+            "start": 1247,
+            "len": 113,
+            "key": 57,
+            "vel": 0.31,
+            "pan": 0.0,
+            "fine": 0.0,
+            "cutoff": 0.0,
+            "resonance": 0.0,
+            "muted": false,
+            "slide": false
+          },
+          {
+            "start": 1284,
+            "len": 73,
+            "key": 62,
+            "vel": 0.46,
+            "pan": 0.0,
+            "fine": 0.0,
+            "cutoff": 0.0,
+            "resonance": 0.0,
+            "muted": false,
+            "slide": false
+          },
+          {
+            "start": 1365,
+            "len": 119,
+            "key": 61,
+            "vel": 0.5,
+            "pan": 0.0,
+            "fine": 0.0,
+            "cutoff": 0.0,
+            "resonance": 0.0,
+            "muted": false,
+            "slide": false
+          },
+          {
+            "start": 1390,
+            "len": 103,
+            "key": 55,
+            "vel": 0.31,
+            "pan": 0.0,
+            "fine": 0.0,
+            "cutoff": 0.0,
+            "resonance": 0.0,
+            "muted": false,
+            "slide": false
+          },
+          {
+            "start": 1548,
+            "len": 323,
+            "key": 50,
+            "vel": 0.43,
+            "pan": 0.0,
+            "fine": 0.0,
+            "cutoff": 0.0,
+            "resonance": 0.0,
+            "muted": false,
+            "slide": false
+          },
+          {
+            "start": 1577,
+            "len": 133,
+            "key": 65,
+            "vel": 0.55,
+            "pan": 0.0,
+            "fine": 0.0,
+            "cutoff": 0.0,
+            "resonance": 0.0,
+            "muted": false,
+            "slide": false
+          },
+          {
+            "start": 1628,
+            "len": 127,
+            "key": 53,
+            "vel": 0.32,
+            "pan": 0.0,
+            "fine": 0.0,
+            "cutoff": 0.0,
+            "resonance": 0.0,
+            "muted": false,
+            "slide": false
+          },
+          {
+            "start": 1716,
+            "len": 53,
+            "key": 64,
+            "vel": 0.48,
+            "pan": 0.0,
+            "fine": 0.0,
+            "cutoff": 0.0,
+            "resonance": 0.0,
+            "muted": false,
+            "slide": false
+          },
+          {
+            "start": 1777,
+            "len": 104,
+            "key": 62,
+            "vel": 0.52,
+            "pan": 0.0,
+            "fine": 0.0,
+            "cutoff": 0.0,
+            "resonance": 0.0,
+            "muted": false,
+            "slide": false
+          },
+          {
+            "start": 1784,
+            "len": 93,
+            "key": 57,
+            "vel": 0.32,
+            "pan": 0.0,
+            "fine": 0.0,
+            "cutoff": 0.0,
+            "resonance": 0.0,
+            "muted": false,
+            "slide": false
+          },
+          {
+            "start": 1925,
+            "len": 329,
+            "key": 53,
+            "vel": 0.42,
+            "pan": 0.0,
+            "fine": 0.0,
+            "cutoff": 0.0,
+            "resonance": 0.0,
+            "muted": false,
+            "slide": false
+          },
+          {
+            "start": 1940,
+            "len": 106,
+            "key": 58,
+            "vel": 0.45,
+            "pan": 0.0,
+            "fine": 0.0,
+            "cutoff": 0.0,
+            "resonance": 0.0,
+            "muted": false,
+            "slide": false
+          },
+          {
+            "start": 2054,
+            "len": 79,
+            "key": 62,
+            "vel": 0.51,
+            "pan": 0.0,
+            "fine": 0.0,
+            "cutoff": 0.0,
+            "resonance": 0.0,
+            "muted": false,
+            "slide": false
+          },
+          {
+            "start": 2061,
+            "len": 70,
+            "key": 57,
+            "vel": 0.3,
+            "pan": 0.0,
+            "fine": 0.0,
+            "cutoff": 0.0,
+            "resonance": 0.0,
+            "muted": false,
+            "slide": false
+          },
+          {
+            "start": 2143,
+            "len": 117,
+            "key": 65,
+            "vel": 0.55,
+            "pan": 0.0,
+            "fine": 0.0,
+            "cutoff": 0.0,
+            "resonance": 0.0,
+            "muted": false,
+            "slide": false
+          },
+          {
+            "start": 2160,
+            "len": 103,
+            "key": 50,
+            "vel": 0.33,
+            "pan": 0.0,
+            "fine": 0.0,
+            "cutoff": 0.0,
+            "resonance": 0.0,
+            "muted": false,
+            "slide": false
+          },
+          {
+            "start": 2312,
+            "len": 192,
+            "key": 50,
+            "vel": 0.4,
+            "pan": 0.0,
+            "fine": 0.0,
+            "cutoff": 0.0,
+            "resonance": 0.0,
+            "muted": false,
+            "slide": false
+          },
+          {
+            "start": 2322,
+            "len": 129,
+            "key": 62,
+            "vel": 0.49,
+            "pan": 0.0,
+            "fine": 0.0,
+            "cutoff": 0.0,
+            "resonance": 0.0,
+            "muted": false,
+            "slide": false
+          },
+          {
+            "start": 2396,
+            "len": 245,
+            "key": 55,
+            "vel": 0.33,
+            "pan": 0.0,
+            "fine": 0.0,
+            "cutoff": 0.0,
+            "resonance": 0.0,
+            "muted": false,
+            "slide": false
+          },
+          {
+            "start": 2458,
+            "len": 48,
+            "key": 58,
+            "vel": 0.43,
+            "pan": 0.0,
+            "fine": 0.0,
+            "cutoff": 0.0,
+            "resonance": 0.0,
+            "muted": false,
+            "slide": false
+          },
+          {
+            "start": 2519,
+            "len": 122,
+            "key": 52,
+            "vel": 0.37,
+            "pan": 0.0,
+            "fine": 0.0,
+            "cutoff": 0.0,
+            "resonance": 0.0,
+            "muted": false,
+            "slide": false
+          },
+          {
+            "start": 2523,
+            "len": 124,
+            "key": 64,
+            "vel": 0.53,
+            "pan": 0.0,
+            "fine": 0.0,
+            "cutoff": 0.0,
+            "resonance": 0.0,
+            "muted": false,
+            "slide": false
+          },
+          {
+            "start": 2694,
+            "len": 219,
+            "key": 57,
+            "vel": 0.4,
+            "pan": 0.0,
+            "fine": 0.0,
+            "cutoff": 0.0,
+            "resonance": 0.0,
+            "muted": false,
+            "slide": false
+          },
+          {
+            "start": 2700,
+            "len": 112,
+            "key": 62,
+            "vel": 0.5,
+            "pan": 0.0,
+            "fine": 0.0,
+            "cutoff": 0.0,
+            "resonance": 0.0,
+            "muted": false,
+            "slide": false
+          },
+          {
+            "start": 2785,
+            "len": 243,
+            "key": 52,
+            "vel": 0.31,
+            "pan": 0.0,
+            "fine": 0.0,
+            "cutoff": 0.0,
+            "resonance": 0.0,
+            "muted": false,
+            "slide": false
+          },
+          {
+            "start": 2820,
+            "len": 76,
+            "key": 64,
+            "vel": 0.51,
+            "pan": 0.0,
+            "fine": 0.0,
+            "cutoff": 0.0,
+            "resonance": 0.0,
+            "muted": false,
+            "slide": false
+          },
+          {
+            "start": 2905,
+            "len": 119,
+            "key": 61,
+            "vel": 0.49,
+            "pan": 0.0,
+            "fine": 0.0,
+            "cutoff": 0.0,
+            "resonance": 0.0,
+            "muted": false,
+            "slide": false
+          },
+          {
+            "start": 2933,
+            "len": 90,
+            "key": 55,
+            "vel": 0.29,
+            "pan": 0.0,
+            "fine": 0.0,
+            "cutoff": 0.0,
+            "resonance": 0.0,
+            "muted": false,
+            "slide": false
+          },
+          {
+            "start": 3082,
+            "len": 324,
+            "key": 53,
+            "vel": 0.39,
+            "pan": 0.0,
+            "fine": 0.0,
+            "cutoff": 0.0,
+            "resonance": 0.0,
+            "muted": false,
+            "slide": false
+          },
+          {
+            "start": 3093,
+            "len": 130,
+            "key": 65,
+            "vel": 0.52,
+            "pan": 0.0,
+            "fine": 0.0,
+            "cutoff": 0.0,
+            "resonance": 0.0,
+            "muted": false,
+            "slide": false
+          },
+          {
+            "start": 3180,
+            "len": 108,
+            "key": 57,
+            "vel": 0.31,
+            "pan": 0.0,
+            "fine": 0.0,
+            "cutoff": 0.0,
+            "resonance": 0.0,
+            "muted": false,
+            "slide": false
+          },
+          {
+            "start": 3228,
+            "len": 63,
+            "key": 64,
+            "vel": 0.45,
+            "pan": 0.0,
+            "fine": 0.0,
+            "cutoff": 0.0,
+            "resonance": 0.0,
+            "muted": false,
+            "slide": false
+          },
+          {
+            "start": 3299,
+            "len": 119,
+            "key": 62,
+            "vel": 0.49,
+            "pan": 0.0,
+            "fine": 0.0,
+            "cutoff": 0.0,
+            "resonance": 0.0,
+            "muted": false,
+            "slide": false
+          },
+          {
+            "start": 3318,
+            "len": 98,
+            "key": 50,
+            "vel": 0.32,
+            "pan": 0.0,
+            "fine": 0.0,
+            "cutoff": 0.0,
+            "resonance": 0.0,
+            "muted": false,
+            "slide": false
+          },
+          {
+            "start": 3464,
+            "len": 310,
+            "key": 53,
+            "vel": 0.42,
+            "pan": 0.0,
+            "fine": 0.0,
+            "cutoff": 0.0,
+            "resonance": 0.0,
+            "muted": false,
+            "slide": false
+          },
+          {
+            "start": 3473,
+            "len": 94,
+            "key": 58,
+            "vel": 0.45,
+            "pan": 0.0,
+            "fine": 0.0,
+            "cutoff": 0.0,
+            "resonance": 0.0,
+            "muted": false,
+            "slide": false
+          },
+          {
+            "start": 3574,
+            "len": 94,
+            "key": 62,
+            "vel": 0.49,
+            "pan": 0.0,
+            "fine": 0.0,
+            "cutoff": 0.0,
+            "resonance": 0.0,
+            "muted": false,
+            "slide": false
+          },
+          {
+            "start": 3579,
+            "len": 95,
+            "key": 57,
+            "vel": 0.31,
+            "pan": 0.0,
+            "fine": 0.0,
+            "cutoff": 0.0,
+            "resonance": 0.0,
+            "muted": false,
+            "slide": false
+          },
+          {
+            "start": 3677,
+            "len": 61,
+            "key": 64,
+            "vel": 0.47,
+            "pan": 0.0,
+            "fine": 0.0,
+            "cutoff": 0.0,
+            "resonance": 0.0,
+            "muted": false,
+            "slide": false
+          },
+          {
+            "start": 3702,
+            "len": 97,
+            "key": 50,
+            "vel": 0.33,
+            "pan": 0.0,
+            "fine": 0.0,
+            "cutoff": 0.0,
+            "resonance": 0.0,
+            "muted": false,
+            "slide": false
+          },
+          {
+            "start": 3744,
+            "len": 55,
+            "key": 65,
+            "vel": 0.51,
+            "pan": 0.0,
+            "fine": 0.0,
+            "cutoff": 0.0,
+            "resonance": 0.0,
+            "muted": false,
+            "slide": false
+          },
+          {
+            "start": 3843,
+            "len": 336,
+            "key": 52,
+            "vel": 0.41,
+            "pan": 0.0,
+            "fine": 0.0,
+            "cutoff": 0.0,
+            "resonance": 0.0,
+            "muted": false,
+            "slide": false
+          },
+          {
+            "start": 3855,
+            "len": 107,
+            "key": 64,
+            "vel": 0.5,
+            "pan": 0.0,
+            "fine": 0.0,
+            "cutoff": 0.0,
+            "resonance": 0.0,
+            "muted": false,
+            "slide": false
+          },
+          {
+            "start": 3940,
+            "len": 118,
+            "key": 57,
+            "vel": 0.32,
+            "pan": 0.0,
+            "fine": 0.0,
+            "cutoff": 0.0,
+            "resonance": 0.0,
+            "muted": false,
+            "slide": false
+          },
+          {
+            "start": 3971,
+            "len": 76,
+            "key": 62,
+            "vel": 0.46,
+            "pan": 0.0,
+            "fine": 0.0,
+            "cutoff": 0.0,
+            "resonance": 0.0,
+            "muted": false,
+            "slide": false
+          },
+          {
+            "start": 4055,
+            "len": 123,
+            "key": 61,
+            "vel": 0.5,
+            "pan": 0.0,
+            "fine": 0.0,
+            "cutoff": 0.0,
+            "resonance": 0.0,
+            "muted": false,
+            "slide": false
+          },
+          {
+            "start": 4086,
+            "len": 94,
+            "key": 55,
+            "vel": 0.32,
+            "pan": 0.0,
+            "fine": 0.0,
+            "cutoff": 0.0,
+            "resonance": 0.0,
+            "muted": false,
+            "slide": false
+          },
+          {
+            "start": 4228,
+            "len": 261,
+            "key": 50,
+            "vel": 0.42,
+            "pan": 0.0,
+            "fine": 0.0,
+            "cutoff": 0.0,
+            "resonance": 0.0,
+            "muted": false,
+            "slide": false
+          },
+          {
+            "start": 4236,
+            "len": 112,
+            "key": 65,
+            "vel": 0.5,
+            "pan": 0.0,
+            "fine": 0.0,
+            "cutoff": 0.0,
+            "resonance": 0.0,
+            "muted": false,
+            "slide": false
+          },
+          {
+            "start": 4297,
+            "len": 88,
+            "key": 57,
+            "vel": 0.3,
+            "pan": 0.0,
+            "fine": 0.0,
+            "cutoff": 0.0,
+            "resonance": 0.0,
+            "muted": false,
+            "slide": false
+          },
+          {
+            "start": 4354,
+            "len": 55,
+            "key": 64,
+            "vel": 0.44,
+            "pan": 0.0,
+            "fine": 0.0,
+            "cutoff": 0.0,
+            "resonance": 0.0,
+            "muted": false,
+            "slide": false
+          },
+          {
+            "start": 4396,
+            "len": 68,
+            "key": 53,
+            "vel": 0.29,
+            "pan": 0.0,
+            "fine": 0.0,
+            "cutoff": 0.0,
+            "resonance": 0.0,
+            "muted": false,
+            "slide": false
+          },
+          {
+            "start": 4416,
+            "len": 89,
+            "key": 62,
+            "vel": 0.45,
+            "pan": 0.0,
+            "fine": 0.0,
+            "cutoff": 0.0,
+            "resonance": 0.0,
+            "muted": false,
+            "slide": false
+          }
+        ]
+      },
+      "bars": 12
+    }
+  ],
+  "tracks": [
+    {
+      "name": "Solo piano",
+      "color": [
+        168,
+        137,
+        114
+      ],
+      "muted": false,
+      "locked": false,
+      "height": 48.0
+    },
+    {
+      "name": "",
+      "color": [
+        86,
+        98,
+        108
+      ],
+      "muted": false,
+      "locked": false,
+      "height": 48.0
+    },
+    {
+      "name": "",
+      "color": [
+        86,
+        98,
+        108
+      ],
+      "muted": false,
+      "locked": false,
+      "height": 48.0
+    },
+    {
+      "name": "",
+      "color": [
+        86,
+        98,
+        108
+      ],
+      "muted": false,
+      "locked": false,
+      "height": 48.0
+    },
+    {
+      "name": "",
+      "color": [
+        86,
+        98,
+        108
+      ],
+      "muted": false,
+      "locked": false,
+      "height": 48.0
+    },
+    {
+      "name": "",
+      "color": [
+        86,
+        98,
+        108
+      ],
+      "muted": false,
+      "locked": false,
+      "height": 48.0
+    },
+    {
+      "name": "",
+      "color": [
+        86,
+        98,
+        108
+      ],
+      "muted": false,
+      "locked": false,
+      "height": 48.0
+    },
+    {
+      "name": "",
+      "color": [
+        86,
+        98,
+        108
+      ],
+      "muted": false,
+      "locked": false,
+      "height": 48.0
+    },
+    {
+      "name": "",
+      "color": [
+        86,
+        98,
+        108
+      ],
+      "muted": false,
+      "locked": false,
+      "height": 48.0
+    },
+    {
+      "name": "",
+      "color": [
+        86,
+        98,
+        108
+      ],
+      "muted": false,
+      "locked": false,
+      "height": 48.0
+    },
+    {
+      "name": "",
+      "color": [
+        86,
+        98,
+        108
+      ],
+      "muted": false,
+      "locked": false,
+      "height": 48.0
+    },
+    {
+      "name": "",
+      "color": [
+        86,
+        98,
+        108
+      ],
+      "muted": false,
+      "locked": false,
+      "height": 48.0
+    },
+    {
+      "name": "",
+      "color": [
+        86,
+        98,
+        108
+      ],
+      "muted": false,
+      "locked": false,
+      "height": 48.0
+    },
+    {
+      "name": "",
+      "color": [
+        86,
+        98,
+        108
+      ],
+      "muted": false,
+      "locked": false,
+      "height": 48.0
+    },
+    {
+      "name": "",
+      "color": [
+        86,
+        98,
+        108
+      ],
+      "muted": false,
+      "locked": false,
+      "height": 48.0
+    },
+    {
+      "name": "",
+      "color": [
+        86,
+        98,
+        108
+      ],
+      "muted": false,
+      "locked": false,
+      "height": 48.0
+    },
+    {
+      "name": "",
+      "color": [
+        86,
+        98,
+        108
+      ],
+      "muted": false,
+      "locked": false,
+      "height": 48.0
+    },
+    {
+      "name": "",
+      "color": [
+        86,
+        98,
+        108
+      ],
+      "muted": false,
+      "locked": false,
+      "height": 48.0
+    },
+    {
+      "name": "",
+      "color": [
+        86,
+        98,
+        108
+      ],
+      "muted": false,
+      "locked": false,
+      "height": 48.0
+    },
+    {
+      "name": "",
+      "color": [
+        86,
+        98,
+        108
+      ],
+      "muted": false,
+      "locked": false,
+      "height": 48.0
+    },
+    {
+      "name": "",
+      "color": [
+        86,
+        98,
+        108
+      ],
+      "muted": false,
+      "locked": false,
+      "height": 48.0
+    },
+    {
+      "name": "",
+      "color": [
+        86,
+        98,
+        108
+      ],
+      "muted": false,
+      "locked": false,
+      "height": 48.0
+    },
+    {
+      "name": "",
+      "color": [
+        86,
+        98,
+        108
+      ],
+      "muted": false,
+      "locked": false,
+      "height": 48.0
+    },
+    {
+      "name": "",
+      "color": [
+        86,
+        98,
+        108
+      ],
+      "muted": false,
+      "locked": false,
+      "height": 48.0
+    },
+    {
+      "name": "",
+      "color": [
+        86,
+        98,
+        108
+      ],
+      "muted": false,
+      "locked": false,
+      "height": 48.0
+    },
+    {
+      "name": "",
+      "color": [
+        86,
+        98,
+        108
+      ],
+      "muted": false,
+      "locked": false,
+      "height": 48.0
+    },
+    {
+      "name": "",
+      "color": [
+        86,
+        98,
+        108
+      ],
+      "muted": false,
+      "locked": false,
+      "height": 48.0
+    },
+    {
+      "name": "",
+      "color": [
+        86,
+        98,
+        108
+      ],
+      "muted": false,
+      "locked": false,
+      "height": 48.0
+    },
+    {
+      "name": "",
+      "color": [
+        86,
+        98,
+        108
+      ],
+      "muted": false,
+      "locked": false,
+      "height": 48.0
+    },
+    {
+      "name": "",
+      "color": [
+        86,
+        98,
+        108
+      ],
+      "muted": false,
+      "locked": false,
+      "height": 48.0
+    }
+  ],
+  "clips": [
+    {
+      "track": 0,
+      "start": 0,
+      "len": 4608,
+      "offset": 0,
+      "source": {
+        "type": "pattern",
+        "index": 0
+      },
+      "muted": false,
+      "group": 0,
+      "gain": 0.0,
+      "fade_in": 0,
+      "fade_out": 0,
+      "reversed": false,
+      "curve_in": "linear",
+      "curve_out": "linear",
+      "stretch": 1.0,
+      "transpose": 0.0,
+      "fine": 0.0,
+      "frozen": 0
+    }
+  ],
+  "automation": [],
+  "markers": [
+    {
+      "tick": 0,
+      "name": "Greeting",
+      "kind": "plain"
+    },
+    {
+      "tick": 1536,
+      "name": "Film title",
+      "kind": "plain"
+    },
+    {
+      "tick": 2688,
+      "name": "Premise and handoff",
+      "kind": "plain"
+    },
+    {
+      "tick": 4608,
+      "name": "Narration end",
+      "kind": "end"
+    }
+  ],
+  "info": {
+    "author": "",
+    "genre": "",
+    "comments": ""
+  },
+  "mixer": [
+    {
+      "name": "Master",
+      "color": [
+        87,
+        101,
+        116
+      ],
+      "volume": 1.0,
+      "pan": 0.0,
+      "invert": false,
+      "width": 1.0,
+      "muted": false,
+      "solo": false,
+      "effects": [],
+      "to_master": true,
+      "sends": []
+    },
+    {
+      "name": "Upright piano",
+      "color": [
+        167,
+        130,
+        108
+      ],
+      "volume": 0.121,
+      "pan": 0.0,
+      "invert": false,
+      "width": 1.0,
+      "muted": false,
+      "solo": false,
+      "effects": [
+        {
+          "plugin": {
+            "kind": "parametric-eq",
+            "params": [
+              69.0,
+              250.0,
+              1920.0,
+              4000.0,
+              5300.0,
+              -2.2,
+              0.0,
+              -2.3,
+              0.0,
+              -1.5,
+              0.7,
+              1.0,
+              0.85,
+              1.0,
+              0.7
+            ]
+          },
+          "enabled": true,
+          "mix": 1.0,
+          "smart_disable": false
+        }
+      ],
+      "to_master": true,
+      "sends": []
+    },
+    {
+      "name": "",
+      "color": [
+        87,
+        101,
+        116
+      ],
+      "volume": 1.0,
+      "pan": 0.0,
+      "invert": false,
+      "width": 1.0,
+      "muted": false,
+      "solo": false,
+      "effects": [],
+      "to_master": true,
+      "sends": []
+    },
+    {
+      "name": "",
+      "color": [
+        87,
+        101,
+        116
+      ],
+      "volume": 1.0,
+      "pan": 0.0,
+      "invert": false,
+      "width": 1.0,
+      "muted": false,
+      "solo": false,
+      "effects": [],
+      "to_master": true,
+      "sends": []
+    },
+    {
+      "name": "",
+      "color": [
+        87,
+        101,
+        116
+      ],
+      "volume": 1.0,
+      "pan": 0.0,
+      "invert": false,
+      "width": 1.0,
+      "muted": false,
+      "solo": false,
+      "effects": [],
+      "to_master": true,
+      "sends": []
+    },
+    {
+      "name": "",
+      "color": [
+        86,
+        98,
+        108
+      ],
+      "volume": 1.0,
+      "pan": 0.0,
+      "invert": false,
+      "width": 1.0,
+      "muted": false,
+      "solo": false,
+      "effects": [],
+      "to_master": true,
+      "sends": []
+    },
+    {
+      "name": "",
+      "color": [
+        86,
+        98,
+        108
+      ],
+      "volume": 1.0,
+      "pan": 0.0,
+      "invert": false,
+      "width": 1.0,
+      "muted": false,
+      "solo": false,
+      "effects": [],
+      "to_master": true,
+      "sends": []
+    },
+    {
+      "name": "",
+      "color": [
+        86,
+        98,
+        108
+      ],
+      "volume": 1.0,
+      "pan": 0.0,
+      "invert": false,
+      "width": 1.0,
+      "muted": false,
+      "solo": false,
+      "effects": [],
+      "to_master": true,
+      "sends": []
+    },
+    {
+      "name": "",
+      "color": [
+        86,
+        98,
+        108
+      ],
+      "volume": 1.0,
+      "pan": 0.0,
+      "invert": false,
+      "width": 1.0,
+      "muted": false,
+      "solo": false,
+      "effects": [],
+      "to_master": true,
+      "sends": []
+    },
+    {
+      "name": "",
+      "color": [
+        86,
+        98,
+        108
+      ],
+      "volume": 1.0,
+      "pan": 0.0,
+      "invert": false,
+      "width": 1.0,
+      "muted": false,
+      "solo": false,
+      "effects": [],
+      "to_master": true,
+      "sends": []
+    },
+    {
+      "name": "",
+      "color": [
+        86,
+        98,
+        108
+      ],
+      "volume": 1.0,
+      "pan": 0.0,
+      "invert": false,
+      "width": 1.0,
+      "muted": false,
+      "solo": false,
+      "effects": [],
+      "to_master": true,
+      "sends": []
+    },
+    {
+      "name": "",
+      "color": [
+        86,
+        98,
+        108
+      ],
+      "volume": 1.0,
+      "pan": 0.0,
+      "invert": false,
+      "width": 1.0,
+      "muted": false,
+      "solo": false,
+      "effects": [],
+      "to_master": true,
+      "sends": []
+    },
+    {
+      "name": "",
+      "color": [
+        86,
+        98,
+        108
+      ],
+      "volume": 1.0,
+      "pan": 0.0,
+      "invert": false,
+      "width": 1.0,
+      "muted": false,
+      "solo": false,
+      "effects": [],
+      "to_master": true,
+      "sends": []
+    },
+    {
+      "name": "",
+      "color": [
+        86,
+        98,
+        108
+      ],
+      "volume": 1.0,
+      "pan": 0.0,
+      "invert": false,
+      "width": 1.0,
+      "muted": false,
+      "solo": false,
+      "effects": [],
+      "to_master": true,
+      "sends": []
+    },
+    {
+      "name": "",
+      "color": [
+        86,
+        98,
+        108
+      ],
+      "volume": 1.0,
+      "pan": 0.0,
+      "invert": false,
+      "width": 1.0,
+      "muted": false,
+      "solo": false,
+      "effects": [],
+      "to_master": true,
+      "sends": []
+    },
+    {
+      "name": "",
+      "color": [
+        86,
+        98,
+        108
+      ],
+      "volume": 1.0,
+      "pan": 0.0,
+      "invert": false,
+      "width": 1.0,
+      "muted": false,
+      "solo": false,
+      "effects": [],
+      "to_master": true,
+      "sends": []
+    },
+    {
+      "name": "",
+      "color": [
+        86,
+        98,
+        108
+      ],
+      "volume": 1.0,
+      "pan": 0.0,
+      "invert": false,
+      "width": 1.0,
+      "muted": false,
+      "solo": false,
+      "effects": [],
+      "to_master": true,
+      "sends": []
+    },
+    {
+      "name": "",
+      "color": [
+        86,
+        98,
+        108
+      ],
+      "volume": 1.0,
+      "pan": 0.0,
+      "invert": false,
+      "width": 1.0,
+      "muted": false,
+      "solo": false,
+      "effects": [],
+      "to_master": true,
+      "sends": []
+    },
+    {
+      "name": "",
+      "color": [
+        86,
+        98,
+        108
+      ],
+      "volume": 1.0,
+      "pan": 0.0,
+      "invert": false,
+      "width": 1.0,
+      "muted": false,
+      "solo": false,
+      "effects": [],
+      "to_master": true,
+      "sends": []
+    },
+    {
+      "name": "",
+      "color": [
+        86,
+        98,
+        108
+      ],
+      "volume": 1.0,
+      "pan": 0.0,
+      "invert": false,
+      "width": 1.0,
+      "muted": false,
+      "solo": false,
+      "effects": [],
+      "to_master": true,
+      "sends": []
+    },
+    {
+      "name": "",
+      "color": [
+        86,
+        98,
+        108
+      ],
+      "volume": 1.0,
+      "pan": 0.0,
+      "invert": false,
+      "width": 1.0,
+      "muted": false,
+      "solo": false,
+      "effects": [],
+      "to_master": true,
+      "sends": []
+    }
+  ],
+  "controllers": [],
+  "surface": [],
+  "arrangements": [
+    {
+      "name": "Arrangement 1"
+    }
+  ],
+  "arrangement": 0,
+  "jumps": "none"
+}
